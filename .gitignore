@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+build/*.tmp.epub
+build/ocr-pack/
+
+# Full-resolution page images of the 1905 scan (over GitHub's file limit), from the Internet Archive item
+# cosmicconsciousn01buck (cosmicconsciousn01buck_jp2.zip). Used only for close-up crops.
+original/*page images.zip
+original/pages/
+
+# The 1923 fourth edition, used only to settle doubtful readings: Internet Archive item
+# cosmicconsciousn0000buck_r0n1. Its OCR text is kept; the scan is not.
+original/*1923, 4th ed.) - scan.pdf
+
+# The typeset PDF, rebuilt from the EPUB
+build/*.pdf
