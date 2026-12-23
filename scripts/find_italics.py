@@ -106,6 +106,9 @@ def main():
             if op == "equal" or (op == "replace" and i2 - i1 == j2 - j1):
                 for k in range(i2 - i1):
                     it[i1 + k] = scan_it[j1 + k] and not caps[i1 + k]   # small capitals lean too, a little
+            elif op == "replace" and i2 - i1 <= 3 and j2 - j1 <= 3 and all(scan_it[j1:j2]):
+                for k in range(i1, i2):     # words split or run together differently ("Threefoldlife", "intellect- ual")
+                    it[k] = not caps[k]
         # paragraphs set wholly in italic
         for m in re.finditer(r"[^\n](?:.|\n(?!\n))*", text):
             inside = [i for i, (_, a, b) in enumerate(ocr) if m.start() <= a and b <= m.end()]
