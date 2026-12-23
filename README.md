@@ -82,7 +82,7 @@ independent readings of the same scan, the Internet Archive's OCR and Apple Visi
 with the edition was checked against the scan, and so was every word that neither a dictionary nor the 1923 edition
 knows.
 
-- The corrections live in `scripts/build_epub.py`: 148 corrections checked against the scan in `PROOFREADING`.
+- The corrections live in `scripts/build_epub.py`: 157 corrections checked against the scan in `PROOFREADING`.
   Among them are passages the OCR had repeated, run together or left out, and side comments it had run into the text
   beside them. The OCR also changed some words into commoner ones, such as *receipts* for Bucke's *recepts*.
 - Obvious misprints are corrected: *Guatama*, *Bathlehem*, *etenrty*, *knashing* and others. Every one is listed in
@@ -92,6 +92,10 @@ knows.
 - [`proofreading/worklist.md`](proofreading/worklist.md), the word-by-word comparison, has no disagreements left. Its
   "missing" and "only in the edition" lists are words that sit elsewhere in the edition than on the page: comments
   joined up over a page break, and footnotes given whole.
+- The word-by-word comparison can't see a passage the OCR skipped when the same words occur elsewhere on the page,
+  so `scripts/find_dropped_text.py` also looks for runs of the scan's words that appear nowhere in the edition. It
+  found the end of a long footnote on Nirvâna, four side comments, a clause, and lines of St. Paul that run across
+  the page beside a note, which the OCR had read only as far as the note. All are restored.
 - The italics were found by measuring the slant of every word on the scan
   ([`proofreading/italics.md`](proofreading/italics.md)), checked on samples rather than row by row, so an occasional
   italic may be missing or wrong.
@@ -118,6 +122,7 @@ python3 scripts/build_epub.py       # the EPUB, in a few seconds
 python3 scripts/check_epub.py       # XML errors, broken links and leftovers
 python3 scripts/build_pdf.py        # the PDF (brew install weasyprint)
 python3 scripts/find_ocr_errors.py  # the proofreading worklist
+python3 scripts/find_dropped_text.py  # passages the OCR may have skipped
 epubcheck "build/Cosmic Consciousness.epub"   # the official validator (brew install epubcheck)
 ```
 
@@ -133,6 +138,7 @@ scripts/
   build_pdf.py         typesets the EPUB as a PDF
   check_epub.py        checks a build and counts known problems
   find_ocr_errors.py   the proofreading worklist: the edition against two other readings of the scan
+  find_dropped_text.py text on the scan that the edition may have lost
   read_scan.py         those two readings (the Internet Archive's OCR and Apple Vision)
   read_slant.py        measures how much every word on the scan leans
   find_italics.py      turns that into the list of italics

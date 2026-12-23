@@ -283,6 +283,10 @@ PROOFREADING = [
      "of the oncoming of Cosmic Consciousness.\n\n\n\nthee.”", "this day have I begotten thee.”"),
     (273, "[132 : 23].\n", "[132 : 23].\n\nNeeds no comment; is simply a statement of the definiteness of the new "
      "birth—that is, of the oncoming of Cosmic Consciousness.\n\n"),
+    (120, "Christ* Fourteen years ago (whether in the\n\nbody I know not; God knoweth) such a one\n\nI know such a man (whether in the body\n\nknoweth)",
+     "Christ* Fourteen years ago (whether in the body I know not or whether out of the\n\nbody I know not; God knoweth) "
+     "such a one caught up even to the third heaven. And\n\nI know such a man (whether in the body or apart from the body "
+     "I know not; God\n\nknoweth)"),
     (187, "There exist in that eternal world we see", "There exist in that eternal world the permanent realities of "
      "everything which we see"),
     (242, "I alone am dull and confused. I seem to be\n", "I alone am dull and confused. I seem to be\n\n\x10S“Behold "
