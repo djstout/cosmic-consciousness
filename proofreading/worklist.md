@@ -3,15 +3,15 @@
 Written by `scripts/find_ocr_errors.py`: the edition compared word by word with two other readings of the scan (the Internet Archive's OCR and Apple Vision). Check each against the scan. Fix the edition's mistakes in `PROOFREADING` in `scripts/build_epub.py`; record a reading that is right as printed in `proofreading/book-errors.md` as `Reading: word, p. N`.
 
 - Both readings disagree with the edition: **0**
-- Missing from the edition: **94**
-- Only in the edition: **595**
-- Words in another order (both readings have them elsewhere on the page; not listed): 621
+- Missing from the edition: **97**
+- Only in the edition: **690**
+- Words in another order (both readings have them elsewhere on the page; not listed): 654
 
 ## Both readings disagree with the edition (0)
 
 _None._
 
-## Missing from the edition (94)
+## Missing from the edition (97)
 
 - p. vii (scan 11): readings have `notice` before —  **it** will be observed that this
 - p. ix (scan 13): readings have `list of of the works quoted and referred to in this volume` before —  **reference** numbers in brackets in the
@@ -69,10 +69,10 @@ _None._
 - p. 127 (scan 151): readings have `summary in the case of` before — understanding all science transcending 208 **624** 5 summary a in the
 - p. 134 (scan 158): readings have `cosmic sense it does not seem very` before — since it marks the distinction **so** truly it cannot be that
 - p. 142 (scan 166): readings have `with with` before — sonnet xxxiii refers to the **intermittent** character of illumination which holds
-- p. 148 (scan 172): readings have `augmenting as thy mortal lovers wither` before — and thereby showest thyself constantly **augment** ing as thy mortal lovers
 - p. 155 (scan 179): readings have `suttas compare also carpenter 166willing` before — through thee thine own hearing **willing** and seeing hindereth thee that
 - p. 155 (scan 179): readings have `166willing and seeing hindereth thee that` before — suttas compare also carpenter 56 **166174** the cosmic sense a virgin
 - p. 160 (scan 184): readings have `obtain them` before — middle station on the mountain **was** what they could readily manage
+- p. 160 (scan 184): readings have `nor am sure says` before — composition was far more than **normally** o i am sure says
 - p. 161 (scan 185): readings have `divine am says whitman inside and` before — to the grandest antiques superior **it** cannot be for human power
 - p. 163 (scan 187): readings have `the animals` before — and eternal whereas the world **of** generation of vegetation is finite
 - p. 163 (scan 187): readings have `advent` before — last judgment is an overwhelming **of** bad art and science 95
@@ -85,6 +85,7 @@ _None._
 - p. 181 (scan 205): readings have `walt whitman` before —  **wore** shirts with very large turndown
 - p. 204 (scan 228): readings have `what` before — not appeared of no importance **whatever** an it is important to
 - p. 205 (scan 229): readings have `ever an` before —  **absolute** freedom from mortality accompanied by
+- p. 208 (scan 232): readings have `it to it come to others` before — the day of deliverance shall **come** to you in what place
 - p. 211 (scan 235): readings have `additionalsome of them lesser imperfect and doubtful instances chapter` before —  **the** twilight the main purpose of
 - p. 216 (scan 240): readings have `the` before — i send me isaiah 6 **1** 8 the case of li
 - p. 220 (scan 244): readings have `not the as he in it is curious that men with cosmic consciousness will not speak of it years ago when the writer was as intimate with walt whitman as he ever was with any of his brothers he tried hard to get whitman to tell him something about it for he knew well there was something special to tell and whitman knew that he knew but he could never extract word from the poet these men put it in their writings in an impersonal manner but will hardly ever speak face to face of their personal experiences these are too sacred to be dealt with in that manner` before — of others this is called **the** mysterious agreement such whosoever shall
@@ -97,7 +98,8 @@ _None._
 - p. 266 (scan 290): readings have `feeling are miracles and and` before — believe that it should be **increased** and made more beautiful by
 - p. 266 (scan 290): readings have `and out` before — and made more beautiful by **every** means 105 114 that the
 - p. 266 (scan 290): readings have `seeand the flesh and believe that it should be` before — the flesh and the appetites **seeing** hearing feeling are miracles and
-- p. 270 (scan 294): readings have `being enveloped swallowed up felt mysely` before — this volume i felt myself **going** losing myself then i was
+- p. 270 (scan 294): readings have `spiritual rearranging themselves as the in to what saw was in the not in and all in one with love that period of intense rapture not know might but came the the was was the` before — dozen times in this volume **order** to order this is the
+- p. 270 (scan 294): readings have `being enveloped swallowed up felt mysely` before — of whitman i felt myself **going** losing myself then i was
 - p. 270 (scan 294): readings have `the the the of the the of the of the the of of the of the of the of the of the the the the the of of the lapse of time` before — i was on the great **highway** the upward road which humanity
 - p. 271 (scan 295): readings have `him shall become in him well of water springing up unto eternal life our light affliction which is for the moment worketh for us more and more exceedingly an eternal weight of glory this describes an actual sensation the infinite love and seemed to really stream down over me like holy oil healing all my hurts and bruises how foolish how childish now seemed petulance and discontent` before — water that i shall give **content** in presence of that serene
 - p. 271 (scan 295): readings have `suffering is the price which must` before — learned the grand lesson that **suffer** him and he would have
@@ -106,9 +108,10 @@ _None._
 - p. 271 (scan 295): readings have `joy` before — to compare with it such **joyous** repose and sweet unconcern saying
 - p. 303 (scan 327): readings have `last words` before —  **i** many readers before they have
 - p. 304 (scan 328): readings have `piness` before —  **it** appeared as though all such
-- p. 304 (scan 328): readings have `imnatural movement existed no longer pulses` before — duties i give as living **impulses** shall i give the heart's
+- p. 304 (scan 328): readings have `what others give as duties give as living imnatural` before — appeared as though all such **natural** movement existed no longer a
+- p. 304 (scan 328): readings have `pulses shall give the action as duty` before — movement existed no longer a **higher** power had displaced and occupied
 
-## Only in the edition (595)
+## Only in the edition (690)
 
 - p. xvi (scan 20): `first` — in vol ii of 202 **first** words
 - p. xvi (scan 20): `words` — vol ii of 202 first **words** 
@@ -402,15 +405,33 @@ _None._
 - p. 144 (scan 168): `the` — occurred to him to examine **the** koran and the life of
 - p. 144 (scan 168): `koran` — to him to examine the **koran** and the life of mohammed
 - p. 144 (scan 168): `and` — him to examine the koran **and** the life of mohammed if
-- p. 144 (scan 168): `the` — to examine the koran and **the** life of mohammed if in
-- p. 144 (scan 168): `life` — examine the koran and the **life** of mohammed if in
-- p. 144 (scan 168): `of` — the koran and the life **of** mohammed if in
-- p. 144 (scan 168): `mohammed` — koran and the life of **mohammed** if in
-- p. 144 (scan 168): `if` — and the life of mohammed **if** in
-- p. 144 (scan 168): `in` — the life of mohammed if **in** 
-- p. 145 (scan 169): `deed` — worse have given admiring praise **deed** they were accessible to him
-- p. 148 (scan 172): `augment` — and thereby showest thyself constantly **augment** ing as thy mortal lovers
-- p. 148 (scan 172): `ing` — thereby showest thyself constantly augment **ing** as thy mortal lovers wither
+- p. 144 (scan 168): `the` — to examine the koran and **the** life of mohammed if indeed
+- p. 144 (scan 168): `life` — examine the koran and the **life** of mohammed if indeed they
+- p. 144 (scan 168): `of` — the koran and the life **of** mohammed if indeed they were
+- p. 144 (scan 168): `mohammed` — koran and the life of **mohammed** if indeed they were accessible
+- p. 144 (scan 168): `if` — and the life of mohammed **if** indeed they were accessible to
+- p. 144 (scan 168): `indeed` — the life of mohammed if **indeed** they were accessible to him
+- p. 144 (scan 168): `they` — life of mohammed if indeed **they** were accessible to him bacon
+- p. 144 (scan 168): `were` — of mohammed if indeed they **were** accessible to him bacon was
+- p. 144 (scan 168): `accessible` — mohammed if indeed they were **accessible** to him bacon was thus
+- p. 144 (scan 168): `to` — if indeed they were accessible **to** him bacon was thus probably
+- p. 144 (scan 168): `him` — indeed they were accessible to **him** bacon was thus probably entirely
+- p. 144 (scan 168): `bacon` — they were accessible to him **bacon** was thus probably entirely cut
+- p. 144 (scan 168): `was` — were accessible to him bacon **was** thus probably entirely cut off
+- p. 144 (scan 168): `thus` — accessible to him bacon was **thus** probably entirely cut off from
+- p. 144 (scan 168): `probably` — to him bacon was thus **probably** entirely cut off from any
+- p. 144 (scan 168): `entirely` — him bacon was thus probably **entirely** cut off from any knowledge
+- p. 144 (scan 168): `cut` — bacon was thus probably entirely **cut** off from any knowledge of
+- p. 144 (scan 168): `off` — was thus probably entirely cut **off** from any knowledge of other
+- p. 144 (scan 168): `from` — thus probably entirely cut off **from** any knowledge of other cases
+- p. 144 (scan 168): `any` — probably entirely cut off from **any** knowledge of other cases than
+- p. 144 (scan 168): `knowledge` — entirely cut off from any **knowledge** of other cases than his
+- p. 144 (scan 168): `of` — cut off from any knowledge **of** other cases than his own
+- p. 144 (scan 168): `other` — off from any knowledge of **other** cases than his own
+- p. 144 (scan 168): `cases` — from any knowledge of other **cases** than his own
+- p. 144 (scan 168): `than` — any knowledge of other cases **than** his own
+- p. 144 (scan 168): `his` — knowledge of other cases than **his** own
+- p. 144 (scan 168): `own` — of other cases than his **own** 
 - p. 155 (scan 179): `willing` — through thee thine own hearing **willing** and seeing hindereth thee that
 - p. 156 (scan 180): `god` — this world is foolishness with **god** 20 3 1819 the wisdom
 - p. 156 (scan 180): `the` — with god 20 3 1819 **the** wisdom of self consciousness is
@@ -479,8 +500,43 @@ _None._
 - p. 159 (scan 183): `to` — are they would have failed **to** obtain them
 - p. 159 (scan 183): `obtain` — they would have failed to **obtain** them
 - p. 159 (scan 183): `them` — would have failed to obtain **them** 
+- p. 160 (scan 184): `normally` — composition was far more than **normally** o i am sure says
 - p. 163 (scan 187): `consciousness` — the advent of universal cosmic **consciousness** specialism the cosmic sense opens
 - p. 163 (scan 187): `man` — the cosmic sense opens to **man** says balzac his true career
+- p. 163 (scan 187): `so` — illumination 56 166 et seq **so** carpenter asks knowing well the
+- p. 163 (scan 187): `carpenter` — 56 166 et seq so **carpenter** asks knowing well the answer
+- p. 163 (scan 187): `asks` — 166 et seq so carpenter **asks** knowing well the answer does
+- p. 163 (scan 187): `knowing` — et seq so carpenter asks **knowing** well the answer does there
+- p. 163 (scan 187): `well` — seq so carpenter asks knowing **well** the answer does there not
+- p. 163 (scan 187): `the` — so carpenter asks knowing well **the** answer does there not exist
+- p. 163 (scan 187): `answer` — carpenter asks knowing well the **answer** does there not exist in
+- p. 163 (scan 187): `does` — asks knowing well the answer **does** there not exist in truth
+- p. 163 (scan 187): `there` — knowing well the answer does **there** not exist in truth an
+- p. 163 (scan 187): `exist` — the answer does there not **exist** in truth an inner illumination
+- p. 163 (scan 187): `in` — answer does there not exist **in** truth an inner illumination by
+- p. 163 (scan 187): `truth` — does there not exist in **truth** an inner illumination by which
+- p. 163 (scan 187): `an` — there not exist in truth **an** inner illumination by which we
+- p. 163 (scan 187): `inner` — not exist in truth an **inner** illumination by which we can
+- p. 163 (scan 187): `illumination` — exist in truth an inner **illumination** by which we can ultimately
+- p. 163 (scan 187): `by` — in truth an inner illumination **by** which we can ultimately see
+- p. 163 (scan 187): `which` — truth an inner illumination by **which** we can ultimately see things
+- p. 163 (scan 187): `we` — an inner illumination by which **we** can ultimately see things as
+- p. 163 (scan 187): `can` — inner illumination by which we **can** ultimately see things as they
+- p. 163 (scan 187): `ultimately` — illumination by which we can **ultimately** see things as they are
+- p. 163 (scan 187): `see` — by which we can ultimately **see** things as they are beholding
+- p. 163 (scan 187): `things` — which we can ultimately see **things** as they are beholding all
+- p. 163 (scan 187): `as` — we can ultimately see things **as** they are beholding all creation
+- p. 163 (scan 187): `they` — can ultimately see things as **they** are beholding all creation in
+- p. 163 (scan 187): `are` — ultimately see things as they **are** beholding all creation in its
+- p. 163 (scan 187): `beholding` — see things as they are **beholding** all creation in its true
+- p. 163 (scan 187): `all` — things as they are beholding **all** creation in its true being
+- p. 163 (scan 187): `creation` — as they are beholding all **creation** in its true being and
+- p. 163 (scan 187): `in` — they are beholding all creation **in** its true being and order
+- p. 163 (scan 187): `its` — are beholding all creation in **its** true being and order 57
+- p. 163 (scan 187): `true` — beholding all creation in its **true** being and order 57 98
+- p. 163 (scan 187): `being` — all creation in its true **being** and order 57 98
+- p. 163 (scan 187): `and` — creation in its true being **and** order 57 98
+- p. 163 (scan 187): `order` — in its true being and **order** 57 98
 - p. 164 (scan 188): `iii` — even in sleep 193 324 **iii** summary a blake seems to
 - p. 164 (scan 188): `honore` — even probably a great case **honore** de balzac
 - p. 164 (scan 188): `de` — probably a great case honore **de** balzac
@@ -596,8 +652,31 @@ _None._
 - p. 176 (scan 200): `an` — start will be made on **an** as says dante even as
 - p. 177 (scan 201): `understanding` — to express it otherwise deed **understanding** love the instinctive desires deeds
 - p. 177 (scan 201): `iii` — having entered upon true life **iii** summary of the case of
+- p. 188 (scan 212): `so` — or to a similar experience **so** dante day seemed to be
+- p. 188 (scan 212): `dante` — to a similar experience so **dante** day seemed to be added
+- p. 188 (scan 212): `day` — a similar experience so dante **day** seemed to be added to
+- p. 188 (scan 212): `seemed` — similar experience so dante day **seemed** to be added to day
+- p. 188 (scan 212): `to` — experience so dante day seemed **to** be added to day as
+- p. 188 (scan 212): `be` — so dante day seemed to **be** added to day as if
+- p. 188 (scan 212): `added` — dante day seemed to be **added** to day as if he
+- p. 188 (scan 212): `to` — day seemed to be added **to** day as if he who
+- p. 188 (scan 212): `day` — seemed to be added to **day** as if he who is
+- p. 188 (scan 212): `as` — to be added to day **as** if he who is able
+- p. 188 (scan 212): `if` — be added to day as **if** he who is able had
+- p. 188 (scan 212): `he` — added to day as if **he** who is able had adorned
+- p. 188 (scan 212): `who` — to day as if he **who** is able had adorned the
+- p. 188 (scan 212): `is` — day as if he who **is** able had adorned the heavens
+- p. 188 (scan 212): `able` — as if he who is **able** had adorned the heavens with
+- p. 188 (scan 212): `had` — if he who is able **had** adorned the heavens with another
+- p. 188 (scan 212): `adorned` — he who is able had **adorned** the heavens with another sun
+- p. 188 (scan 212): `the` — who is able had adorned **the** heavens with another sun
+- p. 188 (scan 212): `heavens` — is able had adorned the **heavens** with another sun
+- p. 188 (scan 212): `with` — able had adorned the heavens **with** another sun
+- p. 188 (scan 212): `another` — had adorned the heavens with **another** sun
+- p. 188 (scan 212): `sun` — adorned the heavens with another **sun** 
 - p. 204 (scan 228): `whatever` — not appeared of no importance **whatever** an it is important to
 - p. 204 (scan 228): `an` — appeared of no importance whatever **an** it is important to notice
+- p. 208 (scan 232): `him` — what the cosmic sense shows **him** that day the day of
 - p. 235 (scan 259): `world` — creator and redeemer of the **world** i have chosen thee to
 - p. 235 (scan 259): `i` — and redeemer of the world **i** have chosen thee to unfold
 - p. 235 (scan 259): `have` — redeemer of the world i **have** chosen thee to unfold the
@@ -704,4 +783,23 @@ _None._
 - p. 302 (scan 326): `last` — most inadequate medium of expression **last** words
 - p. 302 (scan 326): `words` — inadequate medium of expression last **words** 
 - p. 303 (scan 327): `happiness` — to her amazement and unspeakable **happiness** these few words though not
-- p. 304 (scan 328): `impulses` — duties i give as living **impulses** shall i give the heart's
+- p. 303 (scan 327): `what` — nothing as duties says whitman **what** others give as duties i
+- p. 303 (scan 327): `others` — as duties says whitman what **others** give as duties i give
+- p. 303 (scan 327): `give` — duties says whitman what others **give** as duties i give as
+- p. 303 (scan 327): `as` — says whitman what others give **as** duties i give as living
+- p. 303 (scan 327): `duties` — whitman what others give as **duties** i give as living impulses
+- p. 303 (scan 327): `i` — what others give as duties **i** give as living impulses shall
+- p. 303 (scan 327): `give` — others give as duties i **give** as living impulses shall i
+- p. 303 (scan 327): `as` — give as duties i give **as** living impulses shall i give
+- p. 303 (scan 327): `living` — as duties i give as **living** impulses shall i give the
+- p. 303 (scan 327): `impulses` — duties i give as living **impulses** shall i give the heart's
+- p. 303 (scan 327): `shall` — i give as living impulses **shall** i give the heart's action
+- p. 303 (scan 327): `i` — give as living impulses shall **i** give the heart's action as
+- p. 303 (scan 327): `give` — as living impulses shall i **give** the heart's action as a
+- p. 303 (scan 327): `the` — living impulses shall i give **the** heart's action as a duty
+- p. 303 (scan 327): `heart's` — impulses shall i give the **heart's** action as a duty 193
+- p. 303 (scan 327): `action` — shall i give the heart's **action** as a duty 193 190
+- p. 303 (scan 327): `as` — i give the heart's action **as** a duty 193 190
+- p. 303 (scan 327): `a` — give the heart's action as **a** duty 193 190
+- p. 303 (scan 327): `duty` — the heart's action as a **duty** 193 190
+- p. 304 (scan 328): `natural` — appeared as though all such **natural** movement existed no longer a

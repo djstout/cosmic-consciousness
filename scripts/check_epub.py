@@ -73,6 +73,8 @@ def main():
     for n, t in text_files.items():
         if n.endswith(("table.xhtml", "title.xhtml", "contents.xhtml", "epigraphs.xhtml", "about.xhtml")):
             continue
+        t = re.sub(r'<div class="amulet".*?</div>', "", t, flags=re.S)          # Pascal's amulet: lines, not paragraphs
+        t = re.sub(r"</table>\s*</div>\s*<p", '</table></div><p class="after-table"', t)
         for cls, p in re.findall(r'<p( class="[^"]*")?>(.*?)</p>', t, re.S):
             paras.append((n, cls or "", plain(re.sub(r'<a class="fn-[^"]*"[^>]*>.*?</a>', "", p))))
     body = [p for _, c, p in paras if "figure" not in c and "scene-break" not in c]
@@ -93,6 +95,7 @@ def main():
         # a paragraph that ends mid-sentence, followed by one starting in lower case: split at a page end
         "split_para": [f"{a[:80]} … | {b[:60]}" for (fa, ca, a), (fb, cb, b) in zip(paras, paras[1:])
                        if fa == fb and "figure" not in ca + cb and "scene-break" not in ca + cb and "display" not in ca
+                       and "line" not in ca + cb and "after-table" not in cb
                        and re.search(r"[a-z,]$", a) and b[:1].islower()],
         "unused_images": unused_images,
         "unpaired_footnotes": unpaired,

@@ -545,7 +545,7 @@ DROPPED_FOOTNOTES = {
 SIZE = {(112, "This face"): "S", (132, "The suddenness"): "S", (132, "Insignificance of the merely"): "S",
         (199, "The world of ideas divides"): "M", (199, "The greater part of visible"): "M", (200, "Note that Balzac"): "S",
         (97, "That one (the self)"): "M", (97, "And he who beholds"): "M", (97, "\"The sense is a sense"): "S",
-        (243, '"In vain the speeding'): "S", (243, 'In vain objects stand'): "S", (243, '"I but use you'): "S", (243, 'Why do I need your paces'): "S", (243, 'Even as I stand or sit'): "S", (243, '"To see no possession'): "S", (243, 'To take the best of the farmer'): "S", (243, 'To gather the minds of men'): "S", (243, '"What is commonest'): "S", (243, "He who gets as his own"): "M", (186, "of which he tells us"): "S", (244, "“Whosoever would become"): "S", (327, "She describes herself"): "M", (328, "piness, it appeared"): "M", (328, "“What others give"): "S", (232, "A suggestion of what"): "S", (232, "As it came to him"): "S", (232, "The Cosmic Sense speaks"): "S", (167, "longer and more frequent"): "S",
+        (243, '"In vain the speeding'): "S", (243, 'In vain objects stand'): "S", (243, '"I but use you'): "S", (243, 'Why do I need your paces'): "S", (243, 'Even as I stand or sit'): "S", (243, '"To see no possession'): "S", (243, 'To take the best of the farmer'): "S", (243, 'To gather the minds of men'): "S", (243, '"What is commonest'): "S", (243, "He who gets as his own"): "M", (186, "of which he tells us"): "S", (244, "“Whosoever would become"): "S", (327, "She describes herself"): "M", (328, "piness, it appeared"): "M", (328, "“What others give"): "S", (232, "A suggestion of what"): "S", (232, "As it came to him"): "S", (232, "The Cosmic Sense speaks"): "S", (150, "or exaltations, battles"): "S", (150, "“What do you suppose"): "S", (184, "“He had not his knowledge"): "S", (184, "“O I am sure"): "S", (185, "Happiness is one of the marks"): "S", (185, "“Divine am I"): "S", (167, "longer and more frequent"): "S",
         (167, "Which time and thoughts"): "M", (167, "And that thou teachest"): "M", (167, "By praising him here"): "M", (186, "it can conceive it"): "S", (187, "who sat by his side"): "L", (187, "said afterwards"): "L", (187, "angel."): "L"}              # -> "L", "M" or "S"
 NOT_VERSE = set()      # lines taken for verse that are not
 VERSE = {(89, "When I undertake to tell"), (260, "We see into the life"),
@@ -1054,9 +1054,9 @@ def runs_on(prev, text):
 
 
 # a comment that stops on a comma or on a word no sentence ends with: its next block carries it on, whatever its case
-DANGLING = re.compile(r"(,|\b(the|a|an|of|to|and|or|nor|in|on|at|with|for|by|from|as|his|her|its|their|our|my|your|"
+DANGLING = re.compile(r"([,:]|\b(the|a|an|of|to|and|or|nor|in|on|at|with|for|by|from|as|his|her|its|their|our|my|your|"
                       r"that|which|who|whom|so|but|than|is|are|was|were|be|if|when|where|while))\s*$")
-UNFINISHED = re.compile(r"([A-Za-z,;—]|[a-z]\))(\x03[^\x04]*\x04|\s)*$")     # a paragraph that stops mid-sentence
+UNFINISHED = re.compile(r"([A-Za-z,;—-]|[a-z]\))(\x03[^\x04]*\x04|\s)*$")     # a paragraph that stops mid-sentence
 
 
 class Item:
@@ -1121,7 +1121,9 @@ class Section:
                     if re.search(r"[A-Za-z]-(\x03[^\x04]*\x04)*$", it.text.rstrip()):
                         return it
                     break
-        if not b.verse and (re.match(r"[a-z]", b.text) or ((side or b.size == "S") and self.open_comment())):
+        if not b.verse and (side or b.size == "S") and not re.match(r"[a-z]", b.text) and self.open_comment():
+            return self.open_comment()
+        if not b.verse and re.match(r"[a-z]", b.text):
             # a sentence broken off: it goes on in the latest paragraph left unfinished, a comment if this is set
             # beside the text or in small type, else one in the same size, else the paragraph just before
             open_ = []
@@ -1139,7 +1141,8 @@ class Section:
                     return found[0]
         if not b.lay and not listed(b, JOIN):
             last = self.items[-1] if self.items else None
-            return last if last and last.kind == "p" and not last.verse and runs_on(last.text, b.text) else None
+            return last if (last and last.kind == "p" and not last.verse and last.size == b.size
+                            and runs_on(last.text, b.text)) else None
         if not listed(b, JOIN) and (b.lay["indent"] > 0.015 or b.lay["centred"] or b.lay["right"]):
             return None
         for it in reversed(self.items):
