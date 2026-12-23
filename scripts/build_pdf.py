@@ -2,7 +2,7 @@
 """Typeset the Reader's Edition as a PDF: a 6 × 9 inch book with page numbers, running heads, a contents page with
 page numbers, and every footnote and index link working inside the PDF.
 
-    python3 scripts/build_pdf.py      # reads the built EPUB, writes build/Tertium Organum.pdf
+    python3 scripts/build_pdf.py      # reads the built EPUB, writes build/Cosmic Consciousness.pdf
 
 Needs WeasyPrint (brew install weasyprint). It reads the EPUB rather than the OCR, so the PDF always matches the
 EPUB: run scripts/build_epub.py first.
@@ -16,8 +16,8 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EPUB = ROOT / "build" / "Tertium Organum.epub"
-OUT = ROOT / "build" / "Tertium Organum.pdf"
+EPUB = ROOT / "build" / "Cosmic Consciousness.epub"
+OUT = ROOT / "build" / "Cosmic Consciousness.pdf"
 
 PRINT_CSS = """
 @page {
@@ -104,8 +104,8 @@ def main():
     css = (oebps / "style.css").read_text(encoding="utf-8")
     doc = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/>
-<title>Tertium Organum</title>
-<meta name="author" content="P. D. Ouspensky"/>
+<title>Cosmic Consciousness</title>
+<meta name="author" content="Richard Maurice Bucke"/>
 <meta name="description" content="Second edition (1929), Reader's Edition"/>
 <style>{css}</style><style>{PRINT_CSS}</style></head>
 <body>

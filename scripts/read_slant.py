@@ -22,7 +22,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-IMAGES = ROOT / "original" / "Tertium Organum (1922, 2nd American ed.) - page images.zip"
+IMAGES = ROOT / "original" / "Cosmic Consciousness (1905) - page images.zip"
 HELPER_SRC = ROOT / "scripts" / "tools" / "vision_words.swift"
 OUT = ROOT / "proofreading" / "readings" / "slant"
 SHEARS = (0.15, 0.2, 0.25, 0.3)

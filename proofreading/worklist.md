@@ -3,15 +3,15 @@
 Written by `scripts/find_ocr_errors.py`: the edition compared word by word with two other readings of the scan (the Internet Archive's OCR and Apple Vision). Check each against the scan. Fix the edition's mistakes in `PROOFREADING` in `scripts/build_epub.py`; record a reading that is right as printed in `proofreading/book-errors.md` as `Reading: word, p. N`.
 
 - Both readings disagree with the edition: **0**
-- Missing from the edition: **88**
-- Only in the edition: **130**
-- Words in another order (both readings have them elsewhere on the page; not listed): 650
+- Missing from the edition: **94**
+- Only in the edition: **595**
+- Words in another order (both readings have them elsewhere on the page; not listed): 621
 
 ## Both readings disagree with the edition (0)
 
 _None._
 
-## Missing from the edition (88)
+## Missing from the edition (94)
 
 - p. vii (scan 11): readings have `notice` before —  **it** will be observed that this
 - p. ix (scan 13): readings have `list of of the works quoted and referred to in this volume` before —  **reference** numbers in brackets in the
@@ -42,14 +42,18 @@ _None._
 - p. 96 (scan 120): readings have `to cosmic consciousness` before — that are alive that are **left** unto the coming of the
 - p. 97 (scan 121): readings have `the merely self conscious man cannot be the the` before — we have the mind of **christ** and i brethren could not
 - p. 97 (scan 121): readings have `but he that has the cosmic sense being nal` before — unto spiritual but as unto **carnal** as unto babes in christ
+- p. 97 (scan 121): readings have `mystery even the wisdom that hath been hidden which god forordained before the worlds unto our glory which none of the rulers of this world knoweth` before — has come now to him **paul** is informed not by the
 - p. 97 (scan 121): readings have `nal as unto babes christ you` before — has the cosmic sense being **of** course also self conscious is
 - p. 99 (scan 123): readings have `but though our is` before — up in victory 20 15 **51** 55 but though our outward
+- p. 99 (scan 123): readings have `of` before — be free and equal the **angel** borne upon the blast saith
 - p. 99 (scan 123): readings have `both` before — the likeness of sinful flesh **and** as offering for sin condemned
 - p. 100 (scan 124): readings have `for reckon that the sufferings` before — heirs of christ 19 8 **16** 17 for i reckon that
+- p. 107 (scan 131): readings have `enthere` before — any man or woman the **entrance** to all the gifts of
 - p. 108 (scan 132): readings have `the suddenness and unexpectedness of the onshall` before — the day when the crier **shall** cry from a near place
 - p. 108 (scan 132): readings have `coming of cosmic consciousness is noted in the` before — near place the day when **they** shall hear the shout in
 - p. 108 (scan 132): readings have `nearly all of those who have illumination that day` before — shout in truth that is **the** day of coming forth 153
-- p. 108 (scan 132): readings have `definiteness` before — entrance to immortality eternity the **suddenness** and unexpectedness of the oncoming
+- p. 108 (scan 132): readings have `onshall cry from near place the day when coming` before — suddenness and unexpectedness of the **oncoming** of cosmic consciousness is noted
+- p. 108 (scan 132): readings have `dethe day of coming liverance` before — that day the day of **deliverance** shall come to you in
 - p. 108 (scan 132): readings have `insignificance of the merely conscious life` before — of this world is but **a** sport and a play and
 - p. 113 (scan 137): readings have `beatrice the cosmic sense says to dante thou shalt be with me without end beatrice says to thou thyself` before — tongue of whitman 193 75 **dante** enters into equality with jesus
 - p. 113 (scan 137): readings have `paul heard unspeakable words and thing` before — glory of him who moves **everything** penetrates through the universe and
@@ -59,14 +63,15 @@ _None._
 - p. 114 (scan 138): readings have `effable` before — swoon one instant another sun **ineffable** full dazzles me 192 207
 - p. 117 (scan 141): readings have `las casas` before —  **he** that taketh away his neighbor's
 - p. 121 (scan 145): readings have `of and of and of of and of of cosmic consciousness of it cosmic and of of cosmic consciousness method of attainment of cosmic consciousness and general description of it` before — on the true way or **to** speak more correctly to pass
-- p. 122 (scan 146): readings have `consciousupon it and preserving to it by his ence its natural being yet for all this he` before — and the life of cosmic **consciousness** does not always communicate the
+- p. 122 (scan 146): readings have `consciousupon it and preserving to it` before — and the life of cosmic **consciousness** does not always communicate the
 - p. 124 (scan 148): readings have `to to to to to its will not be obedient to its organs become dumb man` before — relates to the creator the **other** to creatures and though both
 - p. 124 (scan 148): readings have `adverted to the divine effects of love sweetness the of are to the to whenever they are adverted` before — 8 18 whenever they are **advertised** to compare bacon so am
 - p. 127 (scan 151): readings have `summary in the case of` before — understanding all science transcending 208 **624** 5 summary a in the
+- p. 134 (scan 158): readings have `cosmic sense it does not seem very` before — since it marks the distinction **so** truly it cannot be that
+- p. 142 (scan 166): readings have `with with` before — sonnet xxxiii refers to the **intermittent** character of illumination which holds
 - p. 148 (scan 172): readings have `augmenting as thy mortal lovers wither` before — and thereby showest thyself constantly **augment** ing as thy mortal lovers
 - p. 155 (scan 179): readings have `suttas compare also carpenter 166willing` before — through thee thine own hearing **willing** and seeing hindereth thee that
 - p. 155 (scan 179): readings have `166willing and seeing hindereth thee that` before — suttas compare also carpenter 56 **166174** the cosmic sense a virgin
-- p. 157 (scan 181): readings have `thou thou art creature and art that is nature and creature then thou art` before — go to nirvana 156 86 **in** that eternal one which is
 - p. 160 (scan 184): readings have `obtain them` before — middle station on the mountain **was** what they could readily manage
 - p. 161 (scan 185): readings have `divine am says whitman inside and` before — to the grandest antiques superior **it** cannot be for human power
 - p. 163 (scan 187): readings have `the animals` before — and eternal whereas the world **of** generation of vegetation is finite
@@ -76,6 +81,7 @@ _None._
 - p. 163 (scan 187): readings have `of generation of vegetation is finite and temporal there exist in that eternal world the permanent realities of everything which we see reflected in this vegetable glass of nature we are in world of generation and death and this world we cast off if we would be artists such as raphael michael angelo and the ancient sculptors if we do not cast off this world we shall be only venetian painters who will be cast off and the is are are are and are not and in and the of the is of and the the the of nature be and is` before — have the animals 193 337 **the** world of self consciousness balzac
 - p. 163 (scan 187): readings have `last judgment` before — i am silent 193 31 **i** e it is the advent
 - p. 165 (scan 189): readings have `de balzac` before —  **i** born 1799 died 1850 perhaps
+- p. 176 (scan 200): readings have `cos` before — what we know him with **cosmic** consciousness he is as we
 - p. 181 (scan 205): readings have `walt whitman` before —  **wore** shirts with very large turndown
 - p. 204 (scan 228): readings have `what` before — not appeared of no importance **whatever** an it is important to
 - p. 205 (scan 229): readings have `ever an` before —  **absolute** freedom from mortality accompanied by
@@ -83,12 +89,9 @@ _None._
 - p. 216 (scan 240): readings have `the` before — i send me isaiah 6 **1** 8 the case of li
 - p. 220 (scan 244): readings have `not the as he in it is curious that men with cosmic consciousness will not speak of it years ago when the writer was as intimate with walt whitman as he ever was with any of his brothers he tried hard to get whitman to tell him something about it for he knew well there was something special to tell and whitman knew that he knew but he could never extract word from the poet these men put it in their writings in an impersonal manner but will hardly ever speak face to face of their personal experiences these are too sacred to be dealt with in that manner` before — of others this is called **the** mysterious agreement such whosoever shall
 - p. 220 (scan 244): readings have `consider and lives and teachings of gautama jesus paul whitman` before — appears to be inferior to **other** systems of teaching now it
-- p. 220 (scan 244): readings have `just its greatness it seem to be` before — nearly all the great cases **inferior** if it were like any
-- p. 227 (scan 251): readings have `lelut gives the exact words of the amulet their and as follows` before — life must be continual joy **l'an** de grace 1654 lundy 23e
 - p. 239 (scan 263): readings have `when seraph` before — (end of page)
 - p. 248 (scan 272): readings have `but new creature creature but another new creature` before — that there are two separate **and** distinct kinds of righteousness or
 - p. 250 (scan 274): readings have `the rock is of course the cosmic sense of the cosmic the of the of cosmic is is` before — were ministers of the new **covenant** which was based on this
-- p. 250 (scan 274): readings have `of on him who sees it its equipoise of it of of` before — to the cosmic vision the **brahmic** splendor existence as all true
 - p. 250 (scan 274): readings have `and and and and and and wholly and joyously blends them` before — and not by any external **signs** and wonders 132 1401 by
 - p. 266 (scan 290): readings have `the appetites seeand` before — heart in the body and **the** flesh and believe that it
 - p. 266 (scan 290): readings have `feeling are miracles and and` before — believe that it should be **increased** and made more beautiful by
@@ -96,13 +99,16 @@ _None._
 - p. 266 (scan 290): readings have `seeand the flesh and believe that it should be` before — the flesh and the appetites **seeing** hearing feeling are miracles and
 - p. 270 (scan 294): readings have `being enveloped swallowed up felt mysely` before — this volume i felt myself **going** losing myself then i was
 - p. 270 (scan 294): readings have `the the the of the the of the of the the of of the of the of the of the of the the the the the of of the lapse of time` before — i was on the great **highway** the upward road which humanity
-- p. 271 (scan 295): readings have `discontent in presence of that serene` before — childish now seemed petulance and **dising** content in presence of that
-- p. 271 (scan 295): readings have `suffering is the price which must` before — learned the grand lesson that **suffer** is the price which must
+- p. 271 (scan 295): readings have `him shall become in him well of water springing up unto eternal life our light affliction which is for the moment worketh for us more and more exceedingly an eternal weight of glory this describes an actual sensation the infinite love and seemed to really stream down over me like holy oil healing all my hurts and bruises how foolish how childish now seemed petulance and discontent` before — water that i shall give **content** in presence of that serene
+- p. 271 (scan 295): readings have `suffering is the price which must` before — learned the grand lesson that **suffer** him and he would have
+- p. 271 (scan 295): readings have `said unto her every one that drinketh of this water that is whoever seeks to quench by satisfying them the appetites passions and desires of the self shall thirst again for these cannot be satisfied and quieted by gratification but whosoever drinketh of the water the kingdom of heaven the cosmic sense that shall give him shall never thirst but the water that shall give` before — living water jesus answered and **him** shall become in him a
+- p. 271 (scan 295): readings have `discontent in presence of that serene majesty had learned the grand lesson that suffering` before — childish now seemed petulance and **dising** is the price which must
+- p. 271 (scan 295): readings have `joy` before — to compare with it such **joyous** repose and sweet unconcern saying
 - p. 303 (scan 327): readings have `last words` before —  **i** many readers before they have
 - p. 304 (scan 328): readings have `piness` before —  **it** appeared as though all such
 - p. 304 (scan 328): readings have `imnatural movement existed no longer pulses` before — duties i give as living **impulses** shall i give the heart's
 
-## Only in the edition (130)
+## Only in the edition (595)
 
 - p. xvi (scan 20): `first` — in vol ii of 202 **first** words
 - p. xvi (scan 20): `words` — vol ii of 202 first **words** 
@@ -115,6 +121,7 @@ _None._
 - p. 71 (scan 95): `words` — a man to become gautama's **words** beloved popular respected among his
 - p. 73 (scan 97): `vii` — upon modern civilization 191 10 **vii** the following lines are quoted
 - p. 73 (scan 97): `viii` — cannot be known 148 92 **viii** in the same connection read
+- p. 75 (scan 99): `x` —  **x** if now gautama had cosmic
 - p. 75 (scan 99): `xi` — is a name for it **xi** in further illustration of this
 - p. 75 (scan 99): `whose` — the gods even envy him **whose** senses like horses well broken
 - p. 75 (scan 99): `senses` — gods even envy him whose **senses** like horses well broken in
@@ -123,20 +130,112 @@ _None._
 - p. 86 (scan 110): `iii` — sometimes the kingdom of god **iii** the following quotations embrace all
 - p. 95 (scan 119): `i` — me and of things wherein **i** will appear unto thee delivering
 - p. 95 (scan 119): `will` — and of things wherein i **will** appear unto thee delivering thee
+- p. 96 (scan 120): `any` — with the teachings of jesus **any** to whom it comes from
+- p. 96 (scan 120): `whom` — teachings of jesus any to **whom** it comes from the curse
+- p. 96 (scan 120): `it` — of jesus any to whom **it** comes from the curse of
+- p. 96 (scan 120): `comes` — jesus any to whom it **comes** from the curse of the
+- p. 96 (scan 120): `i` — the curse of the law **i** e from the shame and
+- p. 96 (scan 120): `e` — curse of the law i **e** from the shame and fear
+- p. 96 (scan 120): `from` — of the law i e **from** the shame and fear and
+- p. 96 (scan 120): `the` — the law i e from **the** shame and fear and hate
+- p. 96 (scan 120): `shame` — law i e from the **shame** and fear and hate that
+- p. 96 (scan 120): `and` — i e from the shame **and** fear and hate that belong
+- p. 96 (scan 120): `fear` — e from the shame and **fear** and hate that belong to
+- p. 96 (scan 120): `and` — from the shame and fear **and** hate that belong to the
+- p. 96 (scan 120): `hate` — the shame and fear and **hate** that belong to the self
+- p. 96 (scan 120): `that` — shame and fear and hate **that** belong to the self conscious
+- p. 96 (scan 120): `belong` — and fear and hate that **belong** to the self conscious life
+- p. 96 (scan 120): `to` — fear and hate that belong **to** the self conscious life paul
+- p. 96 (scan 120): `the` — and hate that belong to **the** self conscious life paul seems
+- p. 96 (scan 120): `self` — hate that belong to the **self** conscious life paul seems to
+- p. 96 (scan 120): `conscious` — that belong to the self **conscious** life paul seems to suppose
+- p. 96 (scan 120): `life` — belong to the self conscious **life** paul seems to suppose a
+- p. 96 (scan 120): `paul` — to the self conscious life **paul** seems to suppose a baptism
+- p. 96 (scan 120): `seems` — the self conscious life paul **seems** to suppose a baptism into
+- p. 96 (scan 120): `to` — self conscious life paul seems **to** suppose a baptism into cosmic
+- p. 96 (scan 120): `suppose` — conscious life paul seems to **suppose** a baptism into cosmic consciousness
+- p. 96 (scan 120): `a` — life paul seems to suppose **a** baptism into cosmic consciousness christ
+- p. 96 (scan 120): `baptism` — paul seems to suppose a **baptism** into cosmic consciousness christ doubtless
+- p. 96 (scan 120): `into` — seems to suppose a baptism **into** cosmic consciousness christ doubtless there
+- p. 96 (scan 120): `cosmic` — to suppose a baptism into **cosmic** consciousness christ doubtless there is
+- p. 96 (scan 120): `consciousness` — suppose a baptism into cosmic **consciousness** christ doubtless there is such
+- p. 96 (scan 120): `doubtless` — baptism into cosmic consciousness christ **doubtless** there is such a baptism
+- p. 96 (scan 120): `there` — into cosmic consciousness christ doubtless **there** is such a baptism but
+- p. 96 (scan 120): `is` — cosmic consciousness christ doubtless there **is** such a baptism but where
+- p. 96 (scan 120): `such` — consciousness christ doubtless there is **such** a baptism but where is
+- p. 96 (scan 120): `a` — christ doubtless there is such **a** baptism but where is the
+- p. 96 (scan 120): `baptism` — doubtless there is such a **baptism** but where is the priesthood
+- p. 96 (scan 120): `but` — there is such a baptism **but** where is the priesthood which
+- p. 96 (scan 120): `where` — is such a baptism but **where** is the priesthood which is
+- p. 96 (scan 120): `priesthood` — baptism but where is the **priesthood** which is able to administer
+- p. 96 (scan 120): `which` — but where is the priesthood **which** is able to administer it
+- p. 96 (scan 120): `is` — where is the priesthood which **is** able to administer it might
+- p. 96 (scan 120): `able` — is the priesthood which is **able** to administer it might preach
+- p. 96 (scan 120): `to` — the priesthood which is able **to** administer it might preach him
+- p. 96 (scan 120): `administer` — priesthood which is able to **administer** it might preach him among
+- p. 96 (scan 120): `it` — which is able to administer **it** might preach him among the
 - p. 97 (scan 121): `carnal` — unto spiritual but as unto **carnal** as unto babes in christ
 - p. 97 (scan 121): `to` — things if presented appear foolish **to** him but he that has
 - p. 102 (scan 126): `porphyry` — three times as yet and **porphyry** plotinus as he tells us
+- p. 102 (scan 126): `periods` — intercourse that he had four **periods** making at least seven altogether
+- p. 102 (scan 126): `making` — that he had four periods **making** at least seven altogether it
+- p. 102 (scan 126): `at` — he had four periods making **at** least seven altogether it will
+- p. 102 (scan 126): `least` — had four periods making at **least** seven altogether it will be
+- p. 102 (scan 126): `seven` — four periods making at least **seven** altogether it will be noticed
+- p. 102 (scan 126): `altogether` — periods making at least seven **altogether** it will be noticed that
+- p. 102 (scan 126): `it` — making at least seven altogether **it** will be noticed that what
+- p. 102 (scan 126): `will` — at least seven altogether it **will** be noticed that what plotinus
+- p. 102 (scan 126): `be` — least seven altogether it will **be** noticed that what plotinus says
+- p. 102 (scan 126): `noticed` — seven altogether it will be **noticed** that what plotinus says as
+- p. 102 (scan 126): `that` — altogether it will be noticed **that** what plotinus says as to
+- p. 102 (scan 126): `what` — it will be noticed that **what** plotinus says as to what
+- p. 102 (scan 126): `plotinus` — will be noticed that what **plotinus** says as to what aids
+- p. 102 (scan 126): `says` — be noticed that what plotinus **says** as to what aids in
+- p. 102 (scan 126): `as` — noticed that what plotinus says **as** to what aids in the
+- p. 102 (scan 126): `to` — that what plotinus says as **to** what aids in the passage
+- p. 102 (scan 126): `what` — what plotinus says as to **what** aids in the passage to
+- p. 102 (scan 126): `aids` — plotinus says as to what **aids** in the passage to cosmic
+- p. 102 (scan 126): `in` — says as to what aids **in** the passage to cosmic consciousness
+- p. 102 (scan 126): `the` — as to what aids in **the** passage to cosmic consciousness is
+- p. 102 (scan 126): `passage` — to what aids in the **passage** to cosmic consciousness is precisely
+- p. 102 (scan 126): `to` — what aids in the passage **to** cosmic consciousness is precisely what
+- p. 102 (scan 126): `cosmic` — aids in the passage to **cosmic** consciousness is precisely what is
+- p. 102 (scan 126): `consciousness` — in the passage to cosmic **consciousness** is precisely what is taught
+- p. 102 (scan 126): `is` — the passage to cosmic consciousness **is** precisely what is taught by
+- p. 102 (scan 126): `precisely` — passage to cosmic consciousness is **precisely** what is taught by all
+- p. 102 (scan 126): `what` — to cosmic consciousness is precisely **what** is taught by all those
+- p. 102 (scan 126): `is` — cosmic consciousness is precisely what **is** taught by all those who
+- p. 102 (scan 126): `taught` — consciousness is precisely what is **taught** by all those who have
+- p. 102 (scan 126): `by` — is precisely what is taught **by** all those who have attained
+- p. 102 (scan 126): `all` — precisely what is taught by **all** those who have attained by
+- p. 102 (scan 126): `those` — what is taught by all **those** who have attained by gautama
+- p. 102 (scan 126): `who` — is taught by all those **who** have attained by gautama jesus
+- p. 102 (scan 126): `have` — taught by all those who **have** attained by gautama jesus paul
+- p. 102 (scan 126): `attained` — by all those who have **attained** by gautama jesus paul and
+- p. 102 (scan 126): `by` — all those who have attained **by** gautama jesus paul and the
+- p. 102 (scan 126): `gautama` — those who have attained by **gautama** jesus paul and the rest
+- p. 102 (scan 126): `jesus` — who have attained by gautama **jesus** paul and the rest
+- p. 102 (scan 126): `paul` — have attained by gautama jesus **paul** and the rest
+- p. 102 (scan 126): `and` — attained by gautama jesus paul **and** the rest
+- p. 102 (scan 126): `the` — by gautama jesus paul and **the** rest
+- p. 102 (scan 126): `rest` — gautama jesus paul and the **rest** 
 - p. 105 (scan 129): `god` — thou art the prophet of **god** and i am his angel
 - p. 105 (scan 129): `and` — art the prophet of god **and** i am his angel gabriel
 - p. 105 (scan 129): `i` — the prophet of god and **i** am his angel gabriel mohammed
-- p. 107 (scan 131): `i` — bestow it almost at will **i** bestow says whitman upon any
-- p. 107 (scan 131): `bestow` — it almost at will i **bestow** says whitman upon any man
+- p. 107 (scan 131): `almost` — the faculty can bestow it **almost** at will i bestow says
+- p. 107 (scan 131): `at` — faculty can bestow it almost **at** will i bestow says whitman
+- p. 107 (scan 131): `will` — can bestow it almost at **will** i bestow says whitman upon
 - p. 107 (scan 131): `entrance` — any man or woman the **entrance** to all the gifts of
+- p. 107 (scan 131): `to` — man or woman the entrance **to** all the gifts of the
+- p. 107 (scan 131): `all` — or woman the entrance to **all** the gifts of the universe
+- p. 107 (scan 131): `the` — woman the entrance to all **the** gifts of the universe there
+- p. 107 (scan 131): `gifts` — the entrance to all the **gifts** of the universe there is
+- p. 107 (scan 131): `of` — entrance to all the gifts **of** the universe there is a
+- p. 107 (scan 131): `the` — to all the gifts of **the** universe there is a sense
+- p. 107 (scan 131): `universe` — all the gifts of the **universe** there is a sense of
 - p. 107 (scan 131): `there` — the gifts of the universe **there** is a sense of course
 - p. 108 (scan 132): `shall` — the day when the crier **shall** cry from a near place
-- p. 108 (scan 132): `experiliverance` — all of those who have **experiliverance** shall enced illumination that day
-- p. 108 (scan 132): `shall` — of those who have experiliverance **shall** enced illumination that day the
-- p. 108 (scan 132): `detime` — that day the day of **detime** come to you in what
+- p. 108 (scan 132): `deliverance` — that day the day of **deliverance** shall come to you in
 - p. 110 (scan 134): `book` — course necessarily true of every **book** that springs from is dictated
 - p. 110 (scan 134): `that` — necessarily true of every book **that** springs from is dictated by
 - p. 110 (scan 134): `springs` — true of every book that **springs** from is dictated by the
@@ -158,38 +257,347 @@ _None._
 - p. 122 (scan 146): `consciousness` — and the life of cosmic **consciousness** does not always communicate the
 - p. 123 (scan 147): `experience` — words this is the universal **experience** so whitman tells us as
 - p. 124 (scan 148): `advertised` — 8 18 whenever they are **advertised** to compare bacon so am
+- p. 124 (scan 148): `he` — to his sweet uplocked treasure **he** tells of the passage from
+- p. 124 (scan 148): `tells` — his sweet uplocked treasure he **tells** of the passage from self
+- p. 124 (scan 148): `of` — sweet uplocked treasure he tells **of** the passage from self consciousness
+- p. 124 (scan 148): `the` — uplocked treasure he tells of **the** passage from self consciousness to
+- p. 124 (scan 148): `passage` — treasure he tells of the **passage** from self consciousness to cosmic
+- p. 124 (scan 148): `from` — he tells of the passage **from** self consciousness to cosmic consciousness
+- p. 124 (scan 148): `self` — tells of the passage from **self** consciousness to cosmic consciousness and
+- p. 124 (scan 148): `consciousness` — of the passage from self **consciousness** to cosmic consciousness and what
+- p. 124 (scan 148): `to` — the passage from self consciousness **to** cosmic consciousness and what it
+- p. 124 (scan 148): `cosmic` — passage from self consciousness to **cosmic** consciousness and what it is
+- p. 124 (scan 148): `consciousness` — from self consciousness to cosmic **consciousness** and what it is like
+- p. 124 (scan 148): `what` — consciousness to cosmic consciousness and **what** it is like to be
+- p. 124 (scan 148): `it` — to cosmic consciousness and what **it** is like to be in
+- p. 124 (scan 148): `is` — cosmic consciousness and what it **is** like to be in the
+- p. 124 (scan 148): `like` — consciousness and what it is **like** to be in the latter
+- p. 124 (scan 148): `to` — and what it is like **to** be in the latter condition
+- p. 124 (scan 148): `be` — what it is like to **be** in the latter condition
+- p. 124 (scan 148): `in` — it is like to be **in** the latter condition
+- p. 124 (scan 148): `the` — is like to be in **the** latter condition
+- p. 124 (scan 148): `latter` — like to be in the **latter** condition
+- p. 124 (scan 148): `condition` — to be in the latter **condition** 
 - p. 125 (scan 149): `who` — blessings within himself the images **who** grounded in the spiritual memory
+- p. 133 (scan 157): `if` — ostensible the self conscious bacon **if** the liquor strained from countless
+- p. 133 (scan 157): `the` — the self conscious bacon if **the** liquor strained from countless grapes
+- p. 133 (scan 157): `liquor` — self conscious bacon if the **liquor** strained from countless grapes is
+- p. 133 (scan 157): `strained` — conscious bacon if the liquor **strained** from countless grapes is not
+- p. 133 (scan 157): `from` — bacon if the liquor strained **from** countless grapes is not the
+- p. 133 (scan 157): `countless` — if the liquor strained from **countless** grapes is not the cosmic
+- p. 133 (scan 157): `grapes` — the liquor strained from countless **grapes** is not the cosmic sense
+- p. 133 (scan 157): `is` — liquor strained from countless grapes **is** not the cosmic sense it
+- p. 133 (scan 157): `not` — strained from countless grapes is **not** the cosmic sense it does
+- p. 133 (scan 157): `the` — from countless grapes is not **the** cosmic sense it does not
+- p. 133 (scan 157): `cosmic` — countless grapes is not the **cosmic** sense it does not seem
+- p. 133 (scan 157): `sense` — grapes is not the cosmic **sense** it does not seem very
+- p. 133 (scan 157): `it` — is not the cosmic sense **it** does not seem very clear
+- p. 133 (scan 157): `does` — not the cosmic sense it **does** not seem very clear what
+- p. 133 (scan 157): `not` — the cosmic sense it does **not** seem very clear what it
+- p. 133 (scan 157): `seem` — cosmic sense it does not **seem** very clear what it is
+- p. 133 (scan 157): `very` — sense it does not seem **very** clear what it is
+- p. 133 (scan 157): `clear` — it does not seem very **clear** what it is
+- p. 133 (scan 157): `what` — does not seem very clear **what** it is
+- p. 133 (scan 157): `it` — not seem very clear what **it** is
+- p. 133 (scan 157): `is` — seem very clear what it **is** 
 - p. 134 (scan 158): `partakers` — brows thou wilt make us **partakers** of thy vision and thy
 - p. 141 (scan 165): `sonnet` —  **sonnet** xvi but wherefore do not
 - p. 141 (scan 165): `xvi` — sonnet **xvi** but wherefore do not you
 - p. 142 (scan 166): `sonnet` —  **sonnet** xxxiii full many a glorious
 - p. 142 (scan 166): `xxxiii` — sonnet **xxxiii** full many a glorious morning
-- p. 142 (scan 166): `staineth` — may stain when heaven's sun **staineth** sonnet xxxiii refers to the
+- p. 142 (scan 166): `intermittent` — sonnet xxxiii refers to the **intermittent** character of illumination which holds
+- p. 142 (scan 166): `cheerlessness` — radiance it treats of the **cheerlessness** and barrenness of the intervals
+- p. 142 (scan 166): `intermittent` — so behmen referring to the **intermittent** character of his illumination says
+- p. 142 (scan 166): `understood` — i knew not nor well **understood** my own labor his own
 - p. 143 (scan 167): `lii` — 32 and so on sonnet **lii** so am i as the
+- p. 144 (scan 168): `the` — still he seems to reach **the** conclusion that few or none
+- p. 144 (scan 168): `conclusion` — he seems to reach the **conclusion** that few or none of
+- p. 144 (scan 168): `that` — seems to reach the conclusion **that** few or none of the
+- p. 144 (scan 168): `few` — to reach the conclusion that **few** or none of the great
+- p. 144 (scan 168): `or` — reach the conclusion that few **or** none of the great writers
+- p. 144 (scan 168): `none` — the conclusion that few or **none** of the great writers of
+- p. 144 (scan 168): `of` — conclusion that few or none **of** the great writers of the
+- p. 144 (scan 168): `the` — that few or none of **the** great writers of the past
+- p. 144 (scan 168): `great` — few or none of the **great** writers of the past experienced
+- p. 144 (scan 168): `writers` — or none of the great **writers** of the past experienced it
+- p. 144 (scan 168): `of` — none of the great writers **of** the past experienced it bacon
+- p. 144 (scan 168): `the` — of the great writers of **the** past experienced it bacon was
+- p. 144 (scan 168): `past` — the great writers of the **past** experienced it bacon was exceedingly
+- p. 144 (scan 168): `experienced` — great writers of the past **experienced** it bacon was exceedingly familiar
+- p. 144 (scan 168): `it` — writers of the past experienced **it** bacon was exceedingly familiar with
+- p. 144 (scan 168): `bacon` — of the past experienced it **bacon** was exceedingly familiar with the
+- p. 144 (scan 168): `was` — the past experienced it bacon **was** exceedingly familiar with the bible
+- p. 144 (scan 168): `exceedingly` — past experienced it bacon was **exceedingly** familiar with the bible and
+- p. 144 (scan 168): `familiar` — experienced it bacon was exceedingly **familiar** with the bible and therefore
+- p. 144 (scan 168): `with` — it bacon was exceedingly familiar **with** the bible and therefore with
+- p. 144 (scan 168): `the` — bacon was exceedingly familiar with **the** bible and therefore with the
+- p. 144 (scan 168): `bible` — was exceedingly familiar with the **bible** and therefore with the gospels
+- p. 144 (scan 168): `and` — exceedingly familiar with the bible **and** therefore with the gospels and
+- p. 144 (scan 168): `therefore` — familiar with the bible and **therefore** with the gospels and the
+- p. 144 (scan 168): `with` — with the bible and therefore **with** the gospels and the pauline
+- p. 144 (scan 168): `the` — the bible and therefore with **the** gospels and the pauline epistles
+- p. 144 (scan 168): `gospels` — bible and therefore with the **gospels** and the pauline epistles but
+- p. 144 (scan 168): `and` — and therefore with the gospels **and** the pauline epistles but his
+- p. 144 (scan 168): `the` — therefore with the gospels and **the** pauline epistles but his reverence
+- p. 144 (scan 168): `pauline` — with the gospels and the **pauline** epistles but his reverence for
+- p. 144 (scan 168): `epistles` — the gospels and the pauline **epistles** but his reverence for these
+- p. 144 (scan 168): `but` — gospels and the pauline epistles **but** his reverence for these writings
+- p. 144 (scan 168): `his` — and the pauline epistles but **his** reverence for these writings would
+- p. 144 (scan 168): `reverence` — the pauline epistles but his **reverence** for these writings would probably
+- p. 144 (scan 168): `for` — pauline epistles but his reverence **for** these writings would probably prevent
+- p. 144 (scan 168): `these` — epistles but his reverence for **these** writings would probably prevent his
+- p. 144 (scan 168): `writings` — but his reverence for these **writings** would probably prevent his comparing
+- p. 144 (scan 168): `would` — his reverence for these writings **would** probably prevent his comparing his
+- p. 144 (scan 168): `probably` — reverence for these writings would **probably** prevent his comparing his experience
+- p. 144 (scan 168): `prevent` — for these writings would probably **prevent** his comparing his experience to
+- p. 144 (scan 168): `his` — these writings would probably prevent **his** comparing his experience to that
+- p. 144 (scan 168): `comparing` — writings would probably prevent his **comparing** his experience to that of
+- p. 144 (scan 168): `his` — would probably prevent his comparing **his** experience to that of the
+- p. 144 (scan 168): `experience` — probably prevent his comparing his **experience** to that of the sacred
+- p. 144 (scan 168): `to` — prevent his comparing his experience **to** that of the sacred writers
+- p. 144 (scan 168): `that` — his comparing his experience to **that** of the sacred writers it
+- p. 144 (scan 168): `of` — comparing his experience to that **of** the sacred writers it does
+- p. 144 (scan 168): `the` — his experience to that of **the** sacred writers it does not
+- p. 144 (scan 168): `sacred` — experience to that of the **sacred** writers it does not seem
+- p. 144 (scan 168): `writers` — to that of the sacred **writers** it does not seem that
+- p. 144 (scan 168): `it` — that of the sacred writers **it** does not seem that he
+- p. 144 (scan 168): `does` — of the sacred writers it **does** not seem that he knew
+- p. 144 (scan 168): `not` — the sacred writers it does **not** seem that he knew much
+- p. 144 (scan 168): `seem` — sacred writers it does not **seem** that he knew much of
+- p. 144 (scan 168): `that` — writers it does not seem **that** he knew much of dante
+- p. 144 (scan 168): `he` — it does not seem that **he** knew much of dante and
+- p. 144 (scan 168): `knew` — does not seem that he **knew** much of dante and the
+- p. 144 (scan 168): `much` — not seem that he knew **much** of dante and the buddhistic
+- p. 144 (scan 168): `of` — seem that he knew much **of** dante and the buddhistic literature
+- p. 144 (scan 168): `dante` — that he knew much of **dante** and the buddhistic literature in
+- p. 144 (scan 168): `and` — he knew much of dante **and** the buddhistic literature in which
+- p. 144 (scan 168): `the` — knew much of dante and **the** buddhistic literature in which it
+- p. 144 (scan 168): `buddhistic` — much of dante and the **buddhistic** literature in which it is
+- p. 144 (scan 168): `literature` — of dante and the buddhistic **literature** in which it is fully
+- p. 144 (scan 168): `in` — dante and the buddhistic literature **in** which it is fully treated
+- p. 144 (scan 168): `which` — and the buddhistic literature in **which** it is fully treated was
+- p. 144 (scan 168): `it` — the buddhistic literature in which **it** is fully treated was an
+- p. 144 (scan 168): `is` — buddhistic literature in which it **is** fully treated was an absolutely
+- p. 144 (scan 168): `fully` — literature in which it is **fully** treated was an absolutely sealed
+- p. 144 (scan 168): `treated` — in which it is fully **treated** was an absolutely sealed book
+- p. 144 (scan 168): `was` — which it is fully treated **was** an absolutely sealed book to
+- p. 144 (scan 168): `an` — it is fully treated was **an** absolutely sealed book to englishmen
+- p. 144 (scan 168): `absolutely` — is fully treated was an **absolutely** sealed book to englishmen of
+- p. 144 (scan 168): `sealed` — fully treated was an absolutely **sealed** book to englishmen of his
+- p. 144 (scan 168): `book` — treated was an absolutely sealed **book** to englishmen of his time
+- p. 144 (scan 168): `to` — was an absolutely sealed book **to** englishmen of his time it
+- p. 144 (scan 168): `englishmen` — an absolutely sealed book to **englishmen** of his time it would
+- p. 144 (scan 168): `of` — absolutely sealed book to englishmen **of** his time it would never
+- p. 144 (scan 168): `his` — sealed book to englishmen of **his** time it would never have
+- p. 144 (scan 168): `time` — book to englishmen of his **time** it would never have occurred
+- p. 144 (scan 168): `it` — to englishmen of his time **it** would never have occurred to
+- p. 144 (scan 168): `would` — englishmen of his time it **would** never have occurred to him
+- p. 144 (scan 168): `never` — of his time it would **never** have occurred to him to
+- p. 144 (scan 168): `have` — his time it would never **have** occurred to him to examine
+- p. 144 (scan 168): `occurred` — time it would never have **occurred** to him to examine the
+- p. 144 (scan 168): `to` — it would never have occurred **to** him to examine the koran
+- p. 144 (scan 168): `him` — would never have occurred to **him** to examine the koran and
+- p. 144 (scan 168): `to` — never have occurred to him **to** examine the koran and the
+- p. 144 (scan 168): `examine` — have occurred to him to **examine** the koran and the life
+- p. 144 (scan 168): `the` — occurred to him to examine **the** koran and the life of
+- p. 144 (scan 168): `koran` — to him to examine the **koran** and the life of mohammed
+- p. 144 (scan 168): `and` — him to examine the koran **and** the life of mohammed if
+- p. 144 (scan 168): `the` — to examine the koran and **the** life of mohammed if in
+- p. 144 (scan 168): `life` — examine the koran and the **life** of mohammed if in
+- p. 144 (scan 168): `of` — the koran and the life **of** mohammed if in
+- p. 144 (scan 168): `mohammed` — koran and the life of **mohammed** if in
+- p. 144 (scan 168): `if` — and the life of mohammed **if** in
+- p. 144 (scan 168): `in` — the life of mohammed if **in** 
+- p. 145 (scan 169): `deed` — worse have given admiring praise **deed** they were accessible to him
 - p. 148 (scan 172): `augment` — and thereby showest thyself constantly **augment** ing as thy mortal lovers
 - p. 148 (scan 172): `ing` — thereby showest thyself constantly augment **ing** as thy mortal lovers wither
 - p. 155 (scan 179): `willing` — through thee thine own hearing **willing** and seeing hindereth thee that
+- p. 156 (scan 180): `god` — this world is foolishness with **god** 20 3 1819 the wisdom
+- p. 156 (scan 180): `the` — with god 20 3 1819 **the** wisdom of self consciousness is
+- p. 156 (scan 180): `wisdom` — god 20 3 1819 the **wisdom** of self consciousness is foolishness
+- p. 156 (scan 180): `of` — 20 3 1819 the wisdom **of** self consciousness is foolishness from
+- p. 156 (scan 180): `self` — 3 1819 the wisdom of **self** consciousness is foolishness from the
+- p. 156 (scan 180): `consciousness` — 1819 the wisdom of self **consciousness** is foolishness from the point
+- p. 156 (scan 180): `is` — the wisdom of self consciousness **is** foolishness from the point of
+- p. 156 (scan 180): `foolishness` — wisdom of self consciousness is **foolishness** from the point of view
+- p. 156 (scan 180): `of` — from the point of view **of** the cosmic sense
+- p. 156 (scan 180): `the` — the point of view of **the** cosmic sense
+- p. 156 (scan 180): `cosmic` — point of view of the **cosmic** sense
+- p. 156 (scan 180): `sense` — of view of the cosmic **sense** 
 - p. 159 (scan 183): `william` —  **william** blake f loss of the
 - p. 159 (scan 183): `blake` — william **blake** f loss of the fear
+- p. 159 (scan 183): `getting` — self conscious sphere and after **getting** it cannot hold it buddah
+- p. 159 (scan 183): `it` — conscious sphere and after getting **it** cannot hold it buddah jesus
+- p. 159 (scan 183): `cannot` — sphere and after getting it **cannot** hold it buddah jesus paul
+- p. 159 (scan 183): `hold` — and after getting it cannot **hold** it buddah jesus paul las
+- p. 159 (scan 183): `it` — after getting it cannot hold **it** buddah jesus paul las casas
+- p. 159 (scan 183): `buddah` — getting it cannot hold it **buddah** jesus paul las casas yepes
+- p. 159 (scan 183): `jesus` — it cannot hold it buddah **jesus** paul las casas yepes behmen
+- p. 159 (scan 183): `paul` — cannot hold it buddah jesus **paul** las casas yepes behmen and
+- p. 159 (scan 183): `las` — hold it buddah jesus paul **las** casas yepes behmen and whitman
+- p. 159 (scan 183): `casas` — it buddah jesus paul las **casas** yepes behmen and whitman were
+- p. 159 (scan 183): `yepes` — buddah jesus paul las casas **yepes** behmen and whitman were wise
+- p. 159 (scan 183): `behmen` — jesus paul las casas yepes **behmen** and whitman were wise they
+- p. 159 (scan 183): `and` — paul las casas yepes behmen **and** whitman were wise they saw
+- p. 159 (scan 183): `whitman` — las casas yepes behmen and **whitman** were wise they saw that
+- p. 159 (scan 183): `were` — casas yepes behmen and whitman **were** wise they saw that the
+- p. 159 (scan 183): `wise` — yepes behmen and whitman were **wise** they saw that the things
+- p. 159 (scan 183): `they` — behmen and whitman were wise **they** saw that the things of
+- p. 159 (scan 183): `saw` — and whitman were wise they **saw** that the things of the
+- p. 159 (scan 183): `that` — whitman were wise they saw **that** the things of the cosmic
+- p. 159 (scan 183): `the` — were wise they saw that **the** things of the cosmic sense
+- p. 159 (scan 183): `things` — wise they saw that the **things** of the cosmic sense were
+- p. 159 (scan 183): `of` — they saw that the things **of** the cosmic sense were enough
+- p. 159 (scan 183): `the` — saw that the things of **the** cosmic sense were enough and
+- p. 159 (scan 183): `cosmic` — that the things of the **cosmic** sense were enough and they
+- p. 159 (scan 183): `sense` — the things of the cosmic **sense** were enough and they simply
+- p. 159 (scan 183): `were` — things of the cosmic sense **were** enough and they simply put
+- p. 159 (scan 183): `enough` — of the cosmic sense were **enough** and they simply put by
+- p. 159 (scan 183): `and` — the cosmic sense were enough **and** they simply put by the
+- p. 159 (scan 183): `they` — cosmic sense were enough and **they** simply put by the things
+- p. 159 (scan 183): `simply` — sense were enough and they **simply** put by the things of
+- p. 159 (scan 183): `put` — were enough and they simply **put** by the things of self
+- p. 159 (scan 183): `by` — enough and they simply put **by** the things of self consciousness
+- p. 159 (scan 183): `the` — and they simply put by **the** things of self consciousness but
+- p. 159 (scan 183): `things` — they simply put by the **things** of self consciousness but had
+- p. 159 (scan 183): `of` — simply put by the things **of** self consciousness but had they
+- p. 159 (scan 183): `self` — put by the things of **self** consciousness but had they tried
+- p. 159 (scan 183): `consciousness` — by the things of self **consciousness** but had they tried for
+- p. 159 (scan 183): `but` — the things of self consciousness **but** had they tried for these
+- p. 159 (scan 183): `had` — things of self consciousness but **had** they tried for these the
+- p. 159 (scan 183): `they` — of self consciousness but had **they** tried for these the chances
+- p. 159 (scan 183): `tried` — self consciousness but had they **tried** for these the chances are
+- p. 159 (scan 183): `for` — consciousness but had they tried **for** these the chances are they
+- p. 159 (scan 183): `these` — but had they tried for **these** the chances are they would
+- p. 159 (scan 183): `the` — had they tried for these **the** chances are they would have
+- p. 159 (scan 183): `chances` — they tried for these the **chances** are they would have failed
+- p. 159 (scan 183): `are` — tried for these the chances **are** they would have failed to
+- p. 159 (scan 183): `they` — for these the chances are **they** would have failed to obtain
+- p. 159 (scan 183): `would` — these the chances are they **would** have failed to obtain them
+- p. 159 (scan 183): `have` — the chances are they would **have** failed to obtain them
+- p. 159 (scan 183): `failed` — chances are they would have **failed** to obtain them
+- p. 159 (scan 183): `to` — are they would have failed **to** obtain them
+- p. 159 (scan 183): `obtain` — they would have failed to **obtain** them
+- p. 159 (scan 183): `them` — would have failed to obtain **them** 
 - p. 163 (scan 187): `consciousness` — the advent of universal cosmic **consciousness** specialism the cosmic sense opens
 - p. 163 (scan 187): `man` — the cosmic sense opens to **man** says balzac his true career
 - p. 164 (scan 188): `iii` — even in sleep 193 324 **iii** summary a blake seems to
 - p. 164 (scan 188): `honore` — even probably a great case **honore** de balzac
 - p. 164 (scan 188): `de` — probably a great case honore **de** balzac
 - p. 164 (scan 188): `balzac` — a great case honore de **balzac** 
-- p. 177 (scan 201): `an` — start will be made on **an** other level man will enter
+- p. 175 (scan 199): `and` — am the way the truth **and** the life no one comes
+- p. 175 (scan 199): `the` — the way the truth and **the** life no one comes to
+- p. 175 (scan 199): `life` — way the truth and the **life** no one comes to god
+- p. 175 (scan 199): `no` — the truth and the life **no** one comes to god but
+- p. 175 (scan 199): `one` — truth and the life no **one** comes to god but by
+- p. 175 (scan 199): `comes` — and the life no one **comes** to god but by me
+- p. 175 (scan 199): `to` — the life no one comes **to** god but by me it
+- p. 175 (scan 199): `god` — life no one comes to **god** but by me it is
+- p. 175 (scan 199): `but` — no one comes to god **but** by me it is not
+- p. 175 (scan 199): `by` — one comes to god but **by** me it is not so
+- p. 175 (scan 199): `me` — comes to god but by **me** it is not so clear
+- p. 175 (scan 199): `it` — to god but by me **it** is not so clear how
+- p. 175 (scan 199): `is` — god but by me it **is** not so clear how self
+- p. 175 (scan 199): `not` — but by me it is **not** so clear how self consciousness
+- p. 175 (scan 199): `so` — by me it is not **so** clear how self consciousness bars
+- p. 175 (scan 199): `clear` — me it is not so **clear** how self consciousness bars the
+- p. 175 (scan 199): `how` — it is not so clear **how** self consciousness bars the way
+- p. 175 (scan 199): `self` — is not so clear how **self** consciousness bars the way to
+- p. 175 (scan 199): `consciousness` — not so clear how self **consciousness** bars the way to cosmic
+- p. 175 (scan 199): `bars` — so clear how self consciousness **bars** the way to cosmic consciousness
+- p. 175 (scan 199): `the` — clear how self consciousness bars **the** way to cosmic consciousness it
+- p. 175 (scan 199): `way` — how self consciousness bars the **way** to cosmic consciousness it seems
+- p. 175 (scan 199): `to` — self consciousness bars the way **to** cosmic consciousness it seems on
+- p. 175 (scan 199): `cosmic` — consciousness bars the way to **cosmic** consciousness it seems on the
+- p. 175 (scan 199): `consciousness` — bars the way to cosmic **consciousness** it seems on the contrary
+- p. 175 (scan 199): `it` — the way to cosmic consciousness **it** seems on the contrary the
+- p. 175 (scan 199): `seems` — way to cosmic consciousness it **seems** on the contrary the necessary
+- p. 175 (scan 199): `on` — to cosmic consciousness it seems **on** the contrary the necessary and
+- p. 175 (scan 199): `the` — cosmic consciousness it seems on **the** contrary the necessary and only
+- p. 175 (scan 199): `contrary` — consciousness it seems on the **contrary** the necessary and only road
+- p. 175 (scan 199): `the` — it seems on the contrary **the** necessary and only road which
+- p. 175 (scan 199): `necessary` — seems on the contrary the **necessary** and only road which could
+- p. 175 (scan 199): `and` — on the contrary the necessary **and** only road which could lead
+- p. 175 (scan 199): `only` — the contrary the necessary and **only** road which could lead there
+- p. 175 (scan 199): `road` — contrary the necessary and only **road** which could lead there many
+- p. 175 (scan 199): `which` — the necessary and only road **which** could lead there many of
+- p. 175 (scan 199): `could` — necessary and only road which **could** lead there many of the
+- p. 175 (scan 199): `lead` — and only road which could **lead** there many of the illuminated
+- p. 175 (scan 199): `there` — only road which could lead **there** many of the illuminated however
+- p. 175 (scan 199): `many` — road which could lead there **many** of the illuminated however take
+- p. 175 (scan 199): `of` — which could lead there many **of** the illuminated however take the
+- p. 175 (scan 199): `the` — could lead there many of **the** illuminated however take the same
+- p. 175 (scan 199): `illuminated` — lead there many of the **illuminated** however take the same view
+- p. 175 (scan 199): `however` — there many of the illuminated **however** take the same view as
+- p. 175 (scan 199): `take` — many of the illuminated however **take** the same view as balzac
+- p. 175 (scan 199): `the` — of the illuminated however take **the** same view as balzac and
+- p. 175 (scan 199): `same` — the illuminated however take the **same** view as balzac and they
+- p. 175 (scan 199): `view` — illuminated however take the same **view** as balzac and they ought
+- p. 175 (scan 199): `as` — however take the same view **as** balzac and they ought to
+- p. 175 (scan 199): `balzac` — take the same view as **balzac** and they ought to be
+- p. 175 (scan 199): `and` — the same view as balzac **and** they ought to be the
+- p. 175 (scan 199): `they` — same view as balzac and **they** ought to be the best
+- p. 175 (scan 199): `ought` — view as balzac and they **ought** to be the best judges
+- p. 175 (scan 199): `to` — as balzac and they ought **to** be the best judges
+- p. 175 (scan 199): `be` — balzac and they ought to **be** the best judges
+- p. 175 (scan 199): `the` — and they ought to be **the** best judges
+- p. 175 (scan 199): `best` — they ought to be the **best** judges
+- p. 175 (scan 199): `judges` — ought to be the best **judges** 
+- p. 176 (scan 200): `consciousness` — we know him with cosmic **consciousness** he is as we see
+- p. 176 (scan 200): `he` — know him with cosmic consciousness **he** is as we see him
+- p. 176 (scan 200): `is` — him with cosmic consciousness he **is** as we see him or
+- p. 176 (scan 200): `as` — with cosmic consciousness he is **as** we see him or rather
+- p. 176 (scan 200): `we` — cosmic consciousness he is as **we** see him or rather do
+- p. 176 (scan 200): `see` — consciousness he is as we **see** him or rather do not
+- p. 176 (scan 200): `him` — he is as we see **him** or rather do not see
+- p. 176 (scan 200): `or` — is as we see him **or** rather do not see him
+- p. 176 (scan 200): `rather` — as we see him or **rather** do not see him for
+- p. 176 (scan 200): `do` — we see him or rather **do** not see him for who
+- p. 176 (scan 200): `not` — see him or rather do **not** see him for who of
+- p. 176 (scan 200): `see` — him or rather do not **see** him for who of us
+- p. 176 (scan 200): `him` — or rather do not see **him** for who of us really
+- p. 176 (scan 200): `for` — rather do not see him **for** who of us really sees
+- p. 176 (scan 200): `who` — do not see him for **who** of us really sees these
+- p. 176 (scan 200): `of` — not see him for who **of** us really sees these men
+- p. 176 (scan 200): `us` — see him for who of **us** really sees these men in
+- p. 176 (scan 200): `really` — him for who of us **really** sees these men in jesus
+- p. 176 (scan 200): `sees` — for who of us really **sees** these men in jesus mohammed
+- p. 176 (scan 200): `these` — who of us really sees **these** men in jesus mohammed balzac
+- p. 176 (scan 200): `men` — of us really sees these **men** in jesus mohammed balzac whitman
+- p. 176 (scan 200): `in` — us really sees these men **in** jesus mohammed balzac whitman when
+- p. 176 (scan 200): `jesus` — really sees these men in **jesus** mohammed balzac whitman when the
+- p. 176 (scan 200): `mohammed` — sees these men in jesus **mohammed** balzac whitman when the race
+- p. 176 (scan 200): `balzac` — these men in jesus mohammed **balzac** whitman when the race shall
+- p. 176 (scan 200): `whitman` — men in jesus mohammed balzac **whitman** when the race shall have
+- p. 176 (scan 200): `when` — in jesus mohammed balzac whitman **when** the race shall have attained
+- p. 176 (scan 200): `the` — jesus mohammed balzac whitman when **the** race shall have attained to
+- p. 176 (scan 200): `race` — mohammed balzac whitman when the **race** shall have attained to cosmic
+- p. 176 (scan 200): `shall` — balzac whitman when the race **shall** have attained to cosmic consciousness
+- p. 176 (scan 200): `have` — whitman when the race shall **have** attained to cosmic consciousness as
+- p. 176 (scan 200): `attained` — when the race shall have **attained** to cosmic consciousness as in
+- p. 176 (scan 200): `to` — the race shall have attained **to** cosmic consciousness as in the
+- p. 176 (scan 200): `consciousness` — shall have attained to cosmic **consciousness** as in the far past
+- p. 176 (scan 200): `as` — have attained to cosmic consciousness **as** in the far past it
+- p. 176 (scan 200): `in` — attained to cosmic consciousness as **in** the far past it attained
+- p. 176 (scan 200): `the` — to cosmic consciousness as in **the** far past it attained to
+- p. 176 (scan 200): `far` — cosmic consciousness as in the **far** past it attained to self
+- p. 176 (scan 200): `past` — consciousness as in the far **past** it attained to self consciousness
+- p. 176 (scan 200): `it` — as in the far past **it** attained to self consciousness another
+- p. 176 (scan 200): `attained` — in the far past it **attained** to self consciousness another start
+- p. 176 (scan 200): `to` — the far past it attained **to** self consciousness another start will
+- p. 176 (scan 200): `self` — far past it attained to **self** consciousness another start will be
+- p. 176 (scan 200): `consciousness` — past it attained to self **consciousness** another start will be made
+- p. 176 (scan 200): `another` — it attained to self consciousness **another** start will be made on
+- p. 176 (scan 200): `start` — attained to self consciousness another **start** will be made on an
+- p. 176 (scan 200): `will` — to self consciousness another start **will** be made on an as
+- p. 176 (scan 200): `be` — self consciousness another start will **be** made on an as says
+- p. 176 (scan 200): `made` — consciousness another start will be **made** on an as says dante
+- p. 176 (scan 200): `on` — another start will be made **on** an as says dante even
+- p. 176 (scan 200): `an` — start will be made on **an** as says dante even as
 - p. 177 (scan 201): `understanding` — to express it otherwise deed **understanding** love the instinctive desires deeds
 - p. 177 (scan 201): `iii` — having entered upon true life **iii** summary of the case of
 - p. 204 (scan 228): `whatever` — not appeared of no importance **whatever** an it is important to
 - p. 204 (scan 228): `an` — appeared of no importance whatever **an** it is important to notice
-- p. 220 (scan 244): `whoseever` — shall be your minister and **whoseever** would be first among you
-- p. 227 (scan 251): `lelut` — joye je m'en suis separe **lelut** 112a 154 gives the exact
-- p. 227 (scan 251): `112a` — je m'en suis separe lelut **112a** 154 gives the exact words
-- p. 227 (scan 251): `form` — words of the amulet their **form** and arrangement as follows
-- p. 227 (scan 251): `and` — of the amulet their form **and** arrangement as follows
-- p. 227 (scan 251): `arrangement` — the amulet their form and **arrangement** as follows
-- p. 227 (scan 251): `as` — amulet their form and arrangement **as** follows
-- p. 227 (scan 251): `follows` — their form and arrangement as **follows** 
 - p. 235 (scan 259): `world` — creator and redeemer of the **world** i have chosen thee to
 - p. 235 (scan 259): `i` — and redeemer of the world **i** have chosen thee to unfold
 - p. 235 (scan 259): `have` — redeemer of the world i **have** chosen thee to unfold the
@@ -197,9 +605,16 @@ _None._
 - p. 239 (scan 263): `a` — through a gloomy forest when **a** sixwinged seraph dante's dark forest
 - p. 239 (scan 263): `sixwinged` — a gloomy forest when a **sixwinged** seraph dante's dark forest in
 - p. 239 (scan 263): `seraph` — gloomy forest when a sixwinged **seraph** dante's dark forest in which
+- p. 240 (scan 264): `omitting` — referring thereto neither could he **omitting** that be here referring to
+- p. 240 (scan 264): `that` — thereto neither could he omitting **that** be here referring to other
+- p. 240 (scan 264): `be` — neither could he omitting that **be** here referring to other experiences
+- p. 240 (scan 264): `here` — could he omitting that be **here** referring to other experiences the
+- p. 240 (scan 264): `referring` — he omitting that be here **referring** to other experiences the dazed
+- p. 240 (scan 264): `to` — omitting that be here referring **to** other experiences the dazed condition
+- p. 240 (scan 264): `other` — that be here referring to **other** experiences the dazed condition which
+- p. 240 (scan 264): `experiences` — be here referring to other **experiences** the dazed condition which is
 - p. 240 (scan 264): `intellectual` — is so common following illumination **intellectual** illumination
 - p. 240 (scan 264): `illumination` — so common following illumination intellectual **illumination** 
-- p. 241 (scan 265): `experiences` — be here referring to other **experiences** these passages show how deep
 - p. 242 (scan 266): `equippoise` — in a state of calm **equippoise** the loss of personality if
 - p. 245 (scan 269): `nothing` — i cannot be awake for **nothing** looks to me as it
 - p. 246 (scan 270): `j` — wondering at it 193 31 **j** b born 1821 entered cosmic
@@ -212,16 +627,72 @@ _None._
 - p. 249 (scan 273): `a` — needs no comment is simply **a** statement of the definiteness of
 - p. 249 (scan 273): `statement` — no comment is simply a **statement** of the definiteness of the
 - p. 249 (scan 273): `of` — comment is simply a statement **of** the definiteness of the new
+- p. 250 (scan 274): `brahmic` — to the cosmic vision the **brahmic** splendor existence as all true
+- p. 250 (scan 274): `splendor` — the cosmic vision the brahmic **splendor** existence as all true and
 - p. 266 (scan 290): `filled` — enjoyment of the entire universe **filled** me 105 182 i want
 - p. 266 (scan 290): `seeing` — the flesh and the appetites **seeing** hearing feeling are miracles and
 - p. 266 (scan 290): `out` — divine am i inside and **out** of the body may be
-- p. 271 (scan 295): `uruality` — had become shadowy this shadowy **uruality** of external things this shadowy
-- p. 271 (scan 295): `of` — become shadowy this shadowy uruality **of** external things this shadowy unreality
-- p. 271 (scan 295): `external` — shadowy this shadowy uruality of **external** things this shadowy unreality of
-- p. 271 (scan 295): `things` — this shadowy uruality of external **things** this shadowy unreality of external
-- p. 271 (scan 295): `dising` — childish now seemed petulance and **dising** content in presence of that
-- p. 271 (scan 295): `content` — now seemed petulance and dising **content** in presence of that serene
-- p. 271 (scan 295): `suffer` — learned the grand lesson that **suffer** is the price which must
+- p. 269 (scan 293): `whitman` — leads to the infinite so **whitman** what do you seek he
+- p. 269 (scan 293): `what` — to the infinite so whitman **what** do you seek he says
+- p. 269 (scan 293): `do` — the infinite so whitman what **do** you seek he says do
+- p. 269 (scan 293): `you` — infinite so whitman what do **you** seek he says do you
+- p. 269 (scan 293): `seek` — so whitman what do you **seek** he says do you think
+- p. 269 (scan 293): `he` — whitman what do you seek **he** says do you think it
+- p. 269 (scan 293): `says` — what do you seek he **says** do you think it is
+- p. 269 (scan 293): `do` — do you seek he says **do** you think it is love
+- p. 269 (scan 293): `you` — you seek he says do **you** think it is love yes
+- p. 269 (scan 293): `think` — seek he says do you **think** it is love yes he
+- p. 269 (scan 293): `it` — he says do you think **it** is love yes he continues
+- p. 269 (scan 293): `is` — says do you think it **is** love yes he continues love
+- p. 269 (scan 293): `love` — do you think it is **love** yes he continues love is
+- p. 269 (scan 293): `yes` — you think it is love **yes** he continues love is great
+- p. 269 (scan 293): `he` — think it is love yes **he** continues love is great but
+- p. 269 (scan 293): `continues` — it is love yes he **continues** love is great but he
+- p. 269 (scan 293): `love` — is love yes he continues **love** is great but he says
+- p. 269 (scan 293): `is` — love yes he continues love **is** great but he says referring
+- p. 269 (scan 293): `great` — yes he continues love is **great** but he says referring to
+- p. 269 (scan 293): `but` — he continues love is great **but** he says referring to the
+- p. 269 (scan 293): `he` — continues love is great but **he** says referring to the cosmic
+- p. 269 (scan 293): `says` — love is great but he **says** referring to the cosmic sense
+- p. 269 (scan 293): `referring` — is great but he says **referring** to the cosmic sense there
+- p. 269 (scan 293): `to` — great but he says referring **to** the cosmic sense there is
+- p. 269 (scan 293): `the` — but he says referring to **the** cosmic sense there is something
+- p. 269 (scan 293): `cosmic` — he says referring to the **cosmic** sense there is something else
+- p. 269 (scan 293): `sense` — says referring to the cosmic **sense** there is something else very
+- p. 269 (scan 293): `there` — referring to the cosmic sense **there** is something else very great
+- p. 269 (scan 293): `is` — to the cosmic sense there **is** something else very great it
+- p. 269 (scan 293): `something` — the cosmic sense there is **something** else very great it makes
+- p. 269 (scan 293): `else` — cosmic sense there is something **else** very great it makes the
+- p. 269 (scan 293): `very` — sense there is something else **very** great it makes the whole
+- p. 269 (scan 293): `great` — there is something else very **great** it makes the whole coincide
+- p. 269 (scan 293): `it` — is something else very great **it** makes the whole coincide it
+- p. 269 (scan 293): `makes` — something else very great it **makes** the whole coincide it magnificent
+- p. 269 (scan 293): `the` — else very great it makes **the** whole coincide it magnificent beyond
+- p. 269 (scan 293): `whole` — very great it makes the **whole** coincide it magnificent beyond materials
+- p. 269 (scan 293): `coincide` — great it makes the whole **coincide** it magnificent beyond materials with
+- p. 269 (scan 293): `it` — it makes the whole coincide **it** magnificent beyond materials with continuous
+- p. 269 (scan 293): `magnificent` — makes the whole coincide it **magnificent** beyond materials with continuous hands
+- p. 269 (scan 293): `beyond` — the whole coincide it magnificent **beyond** materials with continuous hands sweeps
+- p. 269 (scan 293): `materials` — whole coincide it magnificent beyond **materials** with continuous hands sweeps and
+- p. 269 (scan 293): `with` — coincide it magnificent beyond materials **with** continuous hands sweeps and provides
+- p. 269 (scan 293): `continuous` — it magnificent beyond materials with **continuous** hands sweeps and provides for
+- p. 269 (scan 293): `hands` — magnificent beyond materials with continuous **hands** sweeps and provides for all
+- p. 269 (scan 293): `sweeps` — beyond materials with continuous hands **sweeps** and provides for all if
+- p. 269 (scan 293): `and` — materials with continuous hands sweeps **and** provides for all if you
+- p. 269 (scan 293): `provides` — with continuous hands sweeps and **provides** for all if you have
+- p. 269 (scan 293): `for` — continuous hands sweeps and provides **for** all if you have that
+- p. 269 (scan 293): `all` — hands sweeps and provides for **all** if you have that you
+- p. 269 (scan 293): `if` — sweeps and provides for all **if** you have that you want
+- p. 269 (scan 293): `you` — and provides for all if **you** have that you want nothing
+- p. 269 (scan 293): `have` — provides for all if you **have** that you want nothing else
+- p. 269 (scan 293): `that` — for all if you have **that** you want nothing else
+- p. 269 (scan 293): `you` — all if you have that **you** want nothing else
+- p. 269 (scan 293): `want` — if you have that you **want** nothing else
+- p. 269 (scan 293): `nothing` — you have that you want **nothing** else
+- p. 269 (scan 293): `else` — have that you want nothing **else** 
+- p. 271 (scan 295): `content` — water that i shall give **content** in presence of that serene
+- p. 271 (scan 295): `suffer` — learned the grand lesson that **suffer** him and he would have
+- p. 271 (scan 295): `dising` — childish now seemed petulance and **dising** is the price which must
 - p. 274 (scan 298): `completely` — the character of my preaching **completely** changed the old popularity has
 - p. 274 (scan 298): `changed` — character of my preaching completely **changed** the old popularity has waned
 - p. 274 (scan 298): `the` — of my preaching completely changed **the** old popularity has waned but

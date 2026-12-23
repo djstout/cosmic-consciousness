@@ -11,7 +11,7 @@ release, raise EDITION, rebuild, commit and push, then run this.
 It rebuilds the EPUB, the worklist and the PDF, runs check_epub.py and EPUBCheck, and stops if anything fails, if
 the worklist is not at zero, if the tag exists already, or if the working tree differs from what is committed and
 pushed (the release is tagged at the pushed main). Then it attaches the files under the names the README's download
-links use (Tertium.Organum.epub, Tertium.Organum.pdf).
+links use (Cosmic.Consciousness.epub, Cosmic.Consciousness.pdf).
 
 The notes file is the release description, in Markdown. Its "Files" list should give the PDF's page count, which this
 script prints.
@@ -29,8 +29,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "build"
-NAME = "Tertium Organum"                      # build/NAME.epub
-ASSET = "Tertium.Organum"                    # the file names on the release
+NAME = "Cosmic Consciousness"                      # build/NAME.epub
+ASSET = "Cosmic.Consciousness"                    # the file names on the release
 STEPS = ["find_ocr_errors.py", "compare_retyped.py"]                      # scripts that write committed files, run after the EPUB is built
 WORKLISTS = ["proofreading/worklist.md", "proofreading/retyped.md"]              # proofreading lists that must be at zero
 EXTRA = []                      # further build files attached to the release, by extension

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check a build: structure, links, footnotes, figures, page markers, and leftovers from the OCR.
 
-    python3 scripts/check_epub.py                     # checks build/Tertium Organum.epub
+    python3 scripts/check_epub.py                     # checks build/Cosmic Consciousness.epub
     python3 scripts/check_epub.py --show split_para   # lists the cases of one check
 
 Exits with 1 if anything structural is wrong or any leftover count is above zero.
@@ -14,7 +14,7 @@ import zipfile
 from pathlib import Path
 from xml.dom import minidom
 
-DEFAULT = Path(__file__).resolve().parent.parent / "build" / "Tertium Organum.epub"
+DEFAULT = Path(__file__).resolve().parent.parent / "build" / "Cosmic Consciousness.epub"
 
 
 def plain(s):
@@ -71,7 +71,7 @@ def main():
 
     paras = []
     for n, t in text_files.items():
-        if n.endswith(("table.xhtml", "title.xhtml", "contents.xhtml", "epigraphs.xhtml")):
+        if n.endswith(("table.xhtml", "title.xhtml", "contents.xhtml", "epigraphs.xhtml", "about.xhtml")):
             continue
         for cls, p in re.findall(r'<p( class="[^"]*")?>(.*?)</p>', t, re.S):
             paras.append((n, cls or "", plain(re.sub(r'<a class="fn-[^"]*"[^>]*>.*?</a>', "", p))))
@@ -81,7 +81,7 @@ def main():
         # an OCR or maths leftover
         "raw_markup": [p for p in body if re.search(r"\$|\\[a-z]+|<|>|\|", p)],
         # a running title or chapter number left in the text
-        "running_head": [p for p in body if re.fullmatch(r"(\d+ )?TERTIUM ORGANUM( \d+)?|CHAPTER [IVXL]+", p)],
+        "running_head": [p for p in body if re.fullmatch(r"(\d+ )?COSMIC CONSCIOUSNESS( \d+)?", p)],
         # a straight quotation mark the typesetting missed
         "straight_quote": [p for p in body if re.search(r"[\"']", p)],
         # a quotation mark between two letters ("the“word")

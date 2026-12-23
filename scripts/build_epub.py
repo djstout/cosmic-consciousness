@@ -194,6 +194,89 @@ PROOFREADING = [
      'The perfection of the inward'),
     (102, "'l'etat de celui qui\n",
      "'l'etat de celui qui est affranchi de la douleur,' ou 'l' etat dans lequel on se trouve quand on est ainsi affranchi'\" [29 : 17].\n"),
+    (67, '<div style="text-align: center;">PSYCHOGENESIS OF MAN—ILLUSTRATED BY A FEW FACULTIES</div>',
+     "# PSYCHOGENESIS OF MAN—ILLUSTRATED BY A FEW FACULTIES"),
+    (91, "Age at Illumina-tion", "Age at Illumination"),
+    (99, ' Guatama had', ' Gautama had'),
+    (116, 'Guatama', 'Gautama'),
+    (294, 'Guatama', 'Gautama'),
+    (334, 'Guatama', 'Gautama'),
+    (119, 'there shown from', 'there shone from'),
+    (115, 'gathering were', 'gathering where'),
+    (120, 'not’ be obedient', 'not be obedient'),
+    (132, "The suddenness and unexpectedness of the on-\n\ncoming of Cosmic Consciousness is noted in the\n\nwritings of nearly all of those who have experi-\n\nenced illumination. \"That day—the day of de-\n\nliverance—shall come to you in what place you\n\nknow not; it shall come, but you know not the\n\ntime. In the pulpit",
+     "The suddenness and unexpectedness of the oncoming of Cosmic Consciousness is noted in the writings of nearly all of those who have experienced illumination. \"That day—the day of deliverance—shall come to you in what place you know not; it shall come, but you know not the time. In the pulpit"),
+    (132, "and an adornment, and Insignificance of the merely self conscious life.\n\nsomething to boast", "and an adornment, and something to boast"),
+    (132, "then they become but grit [153 : 268].", "then they become but grit [153 : 268].\n\nInsignificance of the merely self conscious life."),
+    # Pascal's amulet (a footnote over pp. 227-228): one note, laid out line by line by amulet_html()
+    (251, '* Lelut [112a : 154] gives the exact words of the amulet, their form and arrangement, as follows\n\n<div style="text-align: center;"><img src="https://files.linnk.ai/translated/f3a56146-177a-4e37-9af9-084427104318/images/1f7038a2_img_in_image_box_437_753_520_838.jpg" alt="Image" width="8%" /></div>\n\n\nL\'an de grace 1654\n\nLundy 23ᵉ novbre jour de St Clement\n\nPape et m. et autres au martirologe Romain\n\nveille de St. Crisogone m. et autres, etc. . .\n\nDepuis environ dix heures et demi du soir\n\njusques environ minuit et demi.\n\nFEU\n\nDieu d\'Abraham. Dieu d\'Isaac. Dieu de Jacob\n\nnon des philosophes et des savans\n\nCertitude joye certitude, sentiment, veue joye paix.\n\nDieu de Jésus christ\n\nDeum meum et Deum vestrum\n\nDeum meum et Deum vestrum\n\nJeh. 20. 17.\n\nTon Dieu sera mon Dieu. Ruth.\n\nOubly du monde et de tout hormis Dieu\n\nIl ne se trouve que par les voyes enseignées\n\ndans l\'Evangile. Grandeur de l\'ame humaine.\n\nPère juste, le monde ne t\'a point\n\nconnu. mais je t\'ai connu. Jeh. 17\n\nJoye, joye, joye, et pleurs de joye\n\nJe m\'en suis separé',
+     "* Lelut [112a : 154] gives the exact words of the amulet, their form and arrangement, as follows\x0b+\x1d=c L'an de grace 1654\x1dLundy 23ᵉ novᵇʳᵉ jour de Sᵗ Clement\x1dPape et m. et autres au martirologe Romain\x1dveille de St. Crisogone m. et autres, etc. . .\x1dDepuis environ dix heures et demi du soir\x1djusques environ minuit et demi.\x1d=f FEU\x1dDieu d'Abraham. Dieu d'Isaac. Dieu de Jacob\x1d=i non des philosophes et des savans\x1dCertitude joye certitude, sentiment, veue joye paix.\x1d=i ^Dieu de Jésus christ^\x1dDeum meum et Deum vestrum\x1d=I Jeh. 20. 17.\x1dTon Dieu sera mon Dieu. Ruth.\x1dOubly du monde et de tout hormis ^Dieu^\x1d=o Il ne se trouve que par les voyes enseignées\x1ddans l'Evangile. ^Grandeur de l'ame humaine.^\x1d=o Père juste, le monde ne t'a point\x1d=I connu. mais je t'ai connu. Jeh. 17\x1dJoye, joye, joye, et pleurs de joye_\x1dJe m'en suis separé_\x1dDereliquerunt me fontem aquæ vivæ_\x1dmon Dieu me quitterez vous_\x1dque je n'en sois pas separé éternellement.\x1d-\x1dCette est la vie éternelle qu'ils te connaissent\x1dSeul vray Dieu et celuy que tu as envoyé\x1d^Jésus christ^_\x1d^Jésus christ^_\x1dJe m'en suis separé {je l'ay fuy renoncé, crucifé,}\x1dque je n'en sois jamais separé_\x1dIl ne se conserve que par les voyes ensignées\x1ddans l'Evangile\x1d^Renonciation totale et douce^_\x1dSoûmission totale à ^Jésus christ^ et à mon ^Directeur.^\x1déternellement en joye pour un jour d'exercice sur la terre\x1dnon obliviscar sermones tuos. Amen.\x1d+r"),
+    (252, "Dereliquerunt me fontem aquæ vivæ\n\nmon Dieu me quitterez vous\n\nque je n'en sois pas separé éternellement.\n\nCette est la vie éternelle qu'ils te connaissent\n\nSeul vray Dieu et celuy que tu as envoyé\n\nJésus christ\n\nJésus christ\n\nJe m'en suis separé je l'ay fuy renoncé, crucifé,\n\nque je n'en sois jamais separé\n\nIl ne se conserve que par les voyes ensignées\n\ndans l'Evangile\n\nRenonciation totale et douce\n\nSoûmission totale à Jésus christ et à mon Directeur.\n\néternellement en joye pour un jour d'exercice sur la terre\n\nnon obliviscar sermones tuos. Amen.\n\n𭛘", ""),
+    (126, 'will agee with', 'will agree with'),
+    (126, 'whose steam flows', 'whose stream flows'),
+    (97, 'That one (the self), though never stirring, is swifter than thought. The senses never\n\nreached it, it walked before them. Though standing still, it overtakes the others who\n\nare running. The moving spirit bestows powers upon it. It stirs and it stirs not. It is\n\nfar and likewise near. It is inside of all\n\nthis and it is outside of all this. "The sense is a sense that one is those objects\n\nthis and it is outside of all this.\n\nAnd he who beholds all beings in the\n\nself and the self in all beings, he never\n\nturns away from it. When to a man who\n\n“The sense is a sense that one is those objects\n\nand things and persons, that one perceives, and\n\nthe whole universe” [62].\n\nunderstands, the self has become all things, what sorrow, what trouble can there be to him who once beheld that unity [150 : 311]?',
+     'That one (the self), though never stirring, is swifter than thought. The senses never reached it, it walked before them. Though standing still, it overtakes the others who are running. The moving spirit bestows powers upon it. It stirs and it stirs not. It is far and likewise near. It is inside of all this and it is outside of all this.\n\nAnd he who beholds all beings in the self and the self in all beings, he never turns away from it. When to a man who understands, the self has become all things, what sorrow, what trouble can there be to him who once beheld that unity [150 : 311]?\n\n"The sense is a sense that one is those objects and things and persons, that one perceives, and the whole universe" [62].'),
+    (243, '"In vain the speeding or shyness,\n\nIn vain objects stand leagues off and assume manifold shapes” [193 : 54].\n\n"I but use you a minute, then I resign you,\n\nstallion,\n\nWhy do I need your paces when I myself out-gallon them?\n\nEven as I stand or sit passing faster than you"\n\n[193:55].\n\n"What is commonest, cheapest, meanest, easiest, is Me" [193 : 39].\n\n"Will you seek afar off? You surely come back at last" [193 : 175].\n\nHe who gets as his own all under heaven does so by giving himself no trouble (with that end). If one takes trouble (with that end) he is not equal to getting as his own all under heaven [166:90].\n\n“To see no possession but you may possess it, enjoying all without labor or purchase, abstracting the feast yet not abstracting one particle of it,\n\n\n\nTo take the best of the farmer\'s farm and the rich\n\nman\'s elegant villa, and the chaste blessings\n\nof the well married couple, and the fruits of\n\norchards and the flowers of gardens,\n\nTo gather the minds of men out of their brains,\n\nthe love out of their hearts” [193 : 127].',
+     '"In vain the speeding or shyness,\n\nIn vain objects stand leagues off and assume manifold shapes" [193 : 54].\n\n"I but use you a minute, then I resign you, stallion,\n\nWhy do I need your paces when I myself out-gallop them?\n\nEven as I stand or sit passing faster than you" [193 : 55].\n\n"What is commonest, cheapest, meanest, easiest, is Me" [193 : 39]. "Will you seek afar off? You surely come back at last" [193 : 175].\n\nHe who gets as his own all under heaven does so by giving himself no trouble (with that end). If one takes trouble (with that end) he is not equal to getting as his own all under heaven [166 : 90].\n\n"To see no possession but you may possess it, enjoying all without labor or purchase, abstracting the feast yet not abstracting one particle of it,\n\nTo take the best of the farmer\'s farm and the rich man\'s elegant villa, and the chaste blessings of the well married couple, and the fruits of orchards and the flowers of gardens,\n\nTo gather the minds of men out of their brains, the love out of their hearts" [193 : 127].'),
+    (168, "What is your substance, whereof are you made, That millions of strange shadows on you tend? Since every one hath, every one, one shade, And you, but one, can every shadow lend. Describe Adonis, and the counterfeit Is poorly imitated after you; On Helen's cheek all art of beauty set, And you in Grecian tires are painted new: Speak of the spring, and foison of the year; The one doth shadow of your beauty show, The other as your bounty doth appear; And you in every blessed shape we know.\n\nIn all external grace you have some part,\n\nBut you like none, none you, for constant heart.",
+     "\x10MWhat is your substance, whereof are you made,\nThat millions of strange shadows on you tend?\nSince every one hath, every one, one shade,\nAnd you, but one, can every shadow lend.\nDescribe Adonis, and the counterfeit\nIs poorly imitated after you;\nOn Helen's cheek all art of beauty set,\nAnd you in Grecian tires are painted new:\nSpeak of the spring, and foison of the year;\nThe one doth shadow of your beauty show,\nThe other as your bounty doth appear;\nAnd you in every blessed shape we know.\n\x0fIn all external grace you have some part,\n\x0fBut you like none, none you, for constant heart."),
+    (168, "If there be nothing new, but that which is Hath been before, how are our brains beguil'd, Which, laboring for invention, bears amiss The second burden of a former child! O that record could with a backward look, Even of five hundred courses of the sun, Show me your image in some antique book, Since mind at first in character was done! That I might see what the old world could say",
+     "\x10MIf there be nothing new, but that which is\nHath been before, how are our brains beguil'd,\nWhich, laboring for invention, bears amiss\nThe second burden of a former child!\nO that record could with a backward look,\nEven of five hundred courses of the sun,\nShow me your image in some antique book,\nSince mind at first in character was done!\nThat I might see what the old world could say"),
+    (169, 'To this composed wonder of your frame; Whether we are mended, or whether better they, Or whether revolution be the same.\n\nO, sure I am, the wits of former days\n\nTo subjects worse have given admiring praise.',
+     "\x10MTo this composed wonder of your frame;\nWhether we are mended, or whether better they,\nOr whether revolution be the same.\n\x0fO, sure I am, the wits of former days\n\x0fTo subjects worse have given admiring praise."),
+    (244, 'So it is that the “Whosoever would become great among you shall be your minister; and whoseever would be first among you shall be your servant” [14 : 20 : 26].',
+     'So it is that the\n\n“Whosoever would become great among you shall be your minister; and whosoever would be first among you shall be your servant” [14 : 20 : 26].'),
+    (115, "can a man be born when he is old? Can he enter a second time into his mother's",
+     ''),
+    (115, "Nicodemus saith unto Him: How can a man be born when he is old? Can", "Nicodemus saith unto Him: How can a man be born when he is old? Can he enter a second time into his mother's"),
+    (116, 'towards Cosmic Consciouness', 'towards Cosmic Consciousness'),
+    (262, 'alound', 'aloud'),
+    (55, 'assersion', 'assertion'),
+    (154, 'Balac', 'Balzac'),
+    (106, 'Bathlehem', 'Bethlehem'),
+    (133, 'Boccacchio', 'Boccaccio'),
+    (285, 'bossibly', 'possibly'),
+    (48, 'circumstrnces', 'circumstances'),
+    (26, 'cosciousness', 'consciousness'),
+    (79, 'delares', 'declares'),
+    (320, 'derison', 'derision'),
+    (227, 'fourth-dimentional', 'fourth-dimensional'),
+    (48, 'eleborately', 'elaborately'),
+    (132, 'etenrty', 'eternity'),
+    (121, 'forordained', 'foreordained'),
+    (139, 'Hispanolia', 'Hispaniola'),
+    (78, 'occurred iis', 'occurred is'),
+    (304, 'inevitabe', 'inevitable'),
+    (110, 'knashing', 'gnashing'),
+    (160, 'Macauley', 'Macaulay'),
+    (298, 'Ningara', 'Niagara'),
+    (118, 'occurence', 'occurrence'),
+    (218, 'Optomist', 'Optimist'),
+    (191, 'pseudonymn', 'pseudonym'),
+    (183, 'Rothchilds', 'Rothschilds'),
+    (224, 'seemep', 'seemed'),
+    (227, 'uncerimoniously', 'unceremoniously'),
+    (220, 'vickar', 'vicar'),
+    (122, 'wisnom', 'wisdom'),
+    (99, 'withold', 'withhold'),
+    (99, 'copius', 'copious'),
+    (290, 'acceticism', 'asceticism'),
+    (290, 'Gautaman', 'Gautama'),
+    (55, 'Hohngren’s', 'Holmgren’s'),
+    (14, 'Deuziene', 'Deuxième'),
+    (295, 'joyus', 'joyous'),
+    (111, 'arbitor', 'arbiter'),
+    (123, 'nct', 'not'),
+    (310, 'Trubel', 'Traubel'),
+    (81, 'Shake-peare', 'Shakespeare'),
+    (200, 'exemps', 'exempts'),
+    (122, 'profiteh', 'profiteth'),
+    (64, 'Thouands', 'Thousands'),
+    (125, 'prisonhouse', 'prison-house'),
+    (102, "Beal's compre", "Beal's compre-"),
+    (187, 'I do not behold out-', 'I do not behold out-'),
+    (188, 'behold outward creation', 'ward creation'),
+    (295, 'This shadowy�uruality of external things.', ''),
 ]
 
 # Passages to take out, from the first text to the second, both included
@@ -247,12 +330,71 @@ MISPRINTS = [
     (136, 'Shakespeare', 'Seakespeare'),
     (33, 'accommodated', 'accomo-dated'),
     (139, 'descended', 'dscended'),
+    (99, 'Gautama had', 'Guatama had'),
+    (116, 'of Gautama, were', 'of Guatama, were'),
+    (294, 'of Gautama, the', 'of Guatama, the'),
+    (334, 'of Gautama or', 'of Guatama or'),
+    (119, 'there shone from', 'there shown from'),
+    (115, 'gathering where', 'gathering were'),
+    (126, 'will agree with', 'will agee with'),
+    (126, 'whose stream flows', 'whose steam flows'),
+    (244, "and whosoever would be first", "and whosever would be first"),
+    (116, 'towards Cosmic Consciousness', 'towards Cosmic Consciouness'),
+    (262, 'wept aloud like', 'wept alound like'),
+    (55, 'assertion', 'assersion'),
+    (154, 'Balzac', 'Balac'),
+    (106, 'Bethlehem', 'Bathlehem'),
+    (133, 'Boccaccio', 'Boccacchio'),
+    (285, 'possibly', 'bossibly'),
+    (48, 'circumstances', 'circumstrnces'),
+    (26, 'self consciousness is built', 'self cosciousness is built'),
+    (79, 'declares', 'delares'),
+    (320, 'derision', 'derison'),
+    (227, 'fourth-dimensional', 'fourth-dimentional'),
+    (48, 'elaborately', 'eleborately'),
+    (132, 'of eternity!', 'of etenrty!'),
+    (121, 'foreordained', 'forordained'),
+    (139, 'Hispaniola', 'Hispanolia'),
+    (78, 'occurred is', 'occurred iis'),
+    (304, 'and inevitable end', 'and inevitabe end'),
+    (110, 'gnashing', 'knashing'),
+    (160, 'Macaulay', 'Macauley'),
+    (298, 'Niagara', 'Ningara'),
+    (118, 'occurrence', 'occurence'),
+    (218, 'Optimist', 'Optomist'),
+    (191, 'the pseudonym of', 'the pseudonymn of'),
+    (183, 'Rothschilds', 'Rothchilds'),
+    (224, 'seemed', 'seemep'),
+    (227, 'unceremoniously', 'uncerimoniously'),
+    (220, 'vicar', 'vickar'),
+    (122, 'For the wisdom of this', 'For the wisnom of this'),
+    (99, 'withhold', 'withold'),
+    (99, 'copious', 'copius'),
+    (290, 'asceticism', 'acceticism'),
+    (290, 'Gautama', 'Gautaman'),
+    (55, 'Holmgren’s', 'Hohngren’s'),
+    (14, 'Deuxième', 'Deuziene'),
+    (295, 'joyous', 'joyus'),
+    (111, 'arbiter', 'arbitor'),
+    (123, 'saith not ‘Ye dead', 'saith nct ‘Ye dead'),
+    (310, 'Horace Traubel', 'Horace Trubel'),
+    (81, 'Shakespeare', 'Shake-peare'),
+    (188, "I do not behold outward creation", "I do not behold out- / behold outward creation"),
+    (64, "Thousands of years", "Thouands of years"),
 ]
 
 # Words the OCR hyphenated or joined wrongly
 WORD_FIXES = {
     "receipts": "recepts",         # Romanes's word for a simple idea, which the OCR took for "receipts"
     "pageination": "pagination", "plagination": "pagination", "paginaion": "pagination",
+    # words broken at a line end and left apart where a column break fell
+    "compre hensive": "comprehensive", "commo-tion": "commotion", "composi-tions": "compositions",
+    "cir cumstances": "circumstances", "equa-ble": "equable", "re-flected": "reflected", "jug glers": "jugglers",
+    "potenti ality": "potentiality", "recogniz able": "recognizable", "separa tion": "separation",
+    "unsub stantial": "unsubstantial", "as surance": "assurance", "thomp son": "thompson",
+    "unappre-hended": "unapprehended", "varia-bility": "variability", "philo sophical": "philosophical",
+    "con-sciousnes": "consciousness", "con-sciousness": "consciousness", "kuntz-schmann": "kuntzschmann",
+    "dronken-shyp": "dronkenshyp", "magnif- cent": "magnificent", "magnifcent": "magnificent",
 }
 WORD_FIX = re.compile(r"\b(" + "|".join(re.escape(w) for w in WORD_FIXES) + r")\b", re.I) if WORD_FIXES else None
 
@@ -340,7 +482,7 @@ DROPPED_FOOTNOTES = {
                 "\"The nearest approach to a sound conclusion is, in fact, supplied by the statement that Herod was "
                 "alive for some time after Christ was born. The infant Redeemer must have been six weeks old when "
                 "presented in the temple, and the visit of the Magi fell we do not know how much later. That the "
-                "massacre of all the children at Bathlehem from two years old and under presupposes that the Magi must "
+                "massacre of all the children at Bethlehem from two years old and under presupposes that the Magi must "
                 "have come to Jerusalem a long time after the birth of the expected King, for there would have been no "
                 "sense in killing children two years old if Christ had been born only a few weeks or even months "
                 "before. That there was a massacre, as told in the Gospel, is confirmed by a reference to it in a Satire "
@@ -396,9 +538,14 @@ DROPPED_FOOTNOTES = {
 }
 
 # Layout the hOCR gets wrong, by (scan page, words the block begins with)
-SIZE = {(112, "This face"): "S"}              # -> "L", "M" or "S"
+SIZE = {(112, "This face"): "S", (132, "The suddenness"): "S", (132, "Insignificance of the merely"): "S",
+        (199, "The world of ideas divides"): "M", (199, "The greater part of visible"): "M", (200, "Note that Balzac"): "S",
+        (97, "That one (the self)"): "M", (97, "And he who beholds"): "M", (97, "\"The sense is a sense"): "S",
+        (243, '"In vain the speeding'): "S", (243, 'In vain objects stand'): "S", (243, '"I but use you'): "S", (243, 'Why do I need your paces'): "S", (243, 'Even as I stand or sit'): "S", (243, '"To see no possession'): "S", (243, 'To take the best of the farmer'): "S", (243, 'To gather the minds of men'): "S", (243, '"What is commonest'): "S", (243, "He who gets as his own"): "M", (186, "of which he tells us"): "S", (244, "“Whosoever would become"): "S", (167, "longer and more frequent"): "S",
+        (167, "Which time and thoughts"): "M", (167, "And that thou teachest"): "M", (167, "By praising him here"): "M", (186, "it can conceive it"): "S", (187, "who sat by his side"): "L", (187, "said afterwards"): "L", (187, "angel."): "L"}              # -> "L", "M" or "S"
 NOT_VERSE = set()      # lines taken for verse that are not
-VERSE = {(89, "When I undertake to tell"), (260, "We see into the life")}          # lines of verse the build did not find
+VERSE = {(89, "When I undertake to tell"), (260, "We see into the life"),
+         (169, "Then thou alone kingdoms"), (167, "Which time and thoughts"), (167, "And that thou teachest"), (167, "By praising him here"), (167, "Which time and thoughts"), (167, "And that thou teachest"), (167, "By praising him here"), (243, '"In vain the speeding'), (243, 'In vain objects stand'), (243, '"I but use you'), (243, 'Why do I need your paces'), (243, 'Even as I stand or sit'), (243, '"To see no possession'), (243, 'To take the best of the farmer'), (243, 'To gather the minds of men')}          # lines of verse the build did not find
 NEW_PARAGRAPH = set()  # blocks that begin a paragraph though set flush
 JOIN = set()           # blocks that carry on the paragraph before though set in
 
@@ -410,6 +557,7 @@ JOIN = set()           # blocks that carry on the paragraph before though set in
 ITALICS = ROOT / "proofreading" / "italics.md"
 VERSE_LINE = "\x0e"       # a line break inside a paragraph, put in by PROOFREADING
 VERSE_INDENT = "\x0f"     # a line of verse set in
+POEM = "\x10"             # "\x10M" + lines: a poem retyped by PROOFREADING, in that size; a blank line, a new stanza
 BLACK_OPEN, BLACK_CLOSE = "\x17", "\x18"   # words the book sets in blackletter (artwork/fonts)
 FONTS = ROOT / "artwork" / "fonts"
 
@@ -444,6 +592,24 @@ def apply_italics(pages):
     return done
 
 
+# Figures, cropped from the scan's page images into artwork/figures: {scan page: (image, description)}. A figure
+# page's own text is the figure; on another page the figure takes the place of the OCR's picture.
+FIGURE_PAGES = {
+    49: ("evolution-tables.jpg", "Four tables of descent, set out as branching brackets: 1. the nebula of the astral "
+         "system, through the solar system and the planets, to Jupiter's moons; 2. the horse, from Eohippus "
+         "(Eocene, the size of a fox) through Mesohippus, Anchitherium and Miohippus to Equus and its breeds; "
+         "3. the Aryan languages, through Latin and the others to the Romance tongues and dialects; 4. the "
+         "pre-Aryan root SPAC, through Latin specio, Greek skeptomai, Sanscrit pas and Old High German spehan, to "
+         "some fifty English words from expect and spectacle to spy and spectre."),
+}
+FIGURE_IN_PAGE = {
+    54: ("colour-sense.jpg", "A branching diagram of the colour sense: a primitive colour divides into red and "
+         "black; red into yellow and white, then red, yellow and white; black into green, then green, blue and "
+         "black."),
+}
+FIG_OPEN, FIG_CLOSE = "\x15", "\x16"
+
+
 # Pages the OCR read as tables that are not: text in two columns, or a poem. Their cells become paragraphs again.
 TEXT_TABLES = {121, 137, 187, 312}
 
@@ -474,6 +640,12 @@ def load_pages(italics=True):
         pages[pdf] = pages[pdf].replace(right, printed)
     for pdf in TEXT_TABLES:
         pages[pdf] = re.sub(r"<table.*?</table>", untable, pages[pdf], flags=re.S)
+    for pdf, (img, _) in FIGURE_PAGES.items():
+        pages[pdf] = f"\n{FIG_OPEN}{img}{FIG_CLOSE}\n"
+    for pdf, (img, _) in FIGURE_IN_PAGE.items():
+        if len(IMG.findall(pages[pdf])) != 1:
+            sys.exit(f"FIGURE_IN_PAGE: scan page {pdf} has {len(IMG.findall(pages[pdf]))} pictures, not one")
+        pages[pdf] = IMG.sub(f"\n\n{FIG_OPEN}{img}{FIG_CLOSE}\n\n", pages[pdf])
     for pdf, t in pages.items():
         t = re.sub(r"\$\s*\^\{?([*†‡§¶])\}?\s*\$", r"\1", t)          # marks the OCR set as LaTeX: $ ^{*} $
         t = re.sub(r"(?<= )\|\|(?=[ A-Za-z])|^\|\|", "‖", t, flags=re.M)  # the parallel mark, read as two bars
@@ -493,7 +665,7 @@ PART_RX = re.compile(r"^PART\s+([IVX]+)\.?$")
 SECTION_RX = re.compile(r"^([IVXL]+)\.?$")
 NOTE_RX = re.compile(r"^(\*\*|\*|†|‡|§|‖|¶)\s*(?![*\s])(.+)", re.S)
 REF = re.compile(r"(?:(?<=[\w.,;:!?”’\"')\]])|(?<=</i>))\s?(\*\*|\*|†|‡|§|‖|¶)(?=[\s”’\"—,.;:)\]\x03<]|$)")
-DATES = re.compile(r"^[\d\s–\-?().,]+$")
+DATES = re.compile(r"^([\d\s–\-?().,]+|Born \d{4}; died \d{4}\.)$")
 
 
 def roman_value(r):
@@ -535,8 +707,25 @@ def blocks_of(pdf, text):
         if TABLE.match(raw):
             out.append(Block("table", raw, lay))
             continue
+        if raw.startswith(FIG_OPEN):
+            out.append(Block("figure", raw.strip(FIG_OPEN + FIG_CLOSE), lay))
+            continue
         raw = IMG.sub("", raw).strip()
         if not raw:
+            continue
+        if raw.startswith(POEM):
+            # a poem retyped by PROOFREADING: one line of verse to a line, in the size given after the marker
+            size, top = raw[1], 0
+            for line in raw[2:].strip().split("\n"):
+                top += 1 + (not line.strip())
+                if not line.strip():
+                    continue
+                lay = {"size": size, "lines": 1, "indent": 0.04 if line.startswith(VERSE_INDENT) else 0.0,
+                       "gap": 0.2, "hang": False, "centred": False, "right": False, "side": False, "top": top,
+                       "pitch": 1.0, "width": 0.6, "samples": 99}
+                bl = Block("p", line.replace(VERSE_INDENT, "").strip(), lay)
+                bl.poem = True
+                out.append(bl)
             continue
         m = CENTRED.match(raw)
         if m:
@@ -580,7 +769,7 @@ def smooth_sizes(blocks):
             votes[b.size] += b.lay["samples"]
         for j in range(max(0, i - 4), min(len(flow), i + 5)):
             o = flow[j]
-            if j != i and o.lay and o.lay["side"] == side:
+            if j != i and o.lay and o.lay["side"] == side and not getattr(o, "poem", False):
                 votes[o.size] += o.lay["samples"] / (1 + abs(i - j))
         if any(votes.values()):
             b.size = max(votes, key=votes.get)
@@ -589,7 +778,7 @@ def smooth_sizes(blocks):
 def verse_candidate(b):
     if b.kind != "p" or listed(b, NOT_VERSE):
         return False
-    if listed(b, VERSE):
+    if listed(b, VERSE) or getattr(b, "poem", False):
         return True
     lay = b.lay
     if not lay or lay["centred"] or lay["right"]:
@@ -778,7 +967,7 @@ def typeset(s):
     s = s.replace("'", "’")
     s = re.sub(r"‘\s+", "‘", s)
     s = re.sub(r"\s+’(?=[\s,.;:—”)]|$)", "’", s)
-    s = re.sub(r"\[(\d{1,3}a?\s*:[^\[\]]*)\]", ref_spacing, s)
+    s = re.sub(r"\[(\d{1,3}[a-d]?\s*:[^\[\]]*)\]", ref_spacing, s)
     s = re.sub(r"\s{2,}", " ", s).strip()
     s = re.sub(r"\s*" + VERSE_LINE + r"\s*", "<br/>", s)
     s = s.replace(VERSE_INDENT, '<span class="verse-indent"></span>')
@@ -836,7 +1025,7 @@ def title_case(s):
         elif i and w.lower() in small:
             out.append(w.lower())
         else:
-            out.append(w[:1].upper() + w[1:].lower())
+            out.append(re.sub(r"(?<=—)(\w)", lambda m: m.group(1).upper(), w[:1].upper() + w[1:].lower()))
     return " ".join(out)
 
 
@@ -857,6 +1046,12 @@ def runs_on(prev, text):
     if prev.endswith("-") and not prev.endswith("--"):
         return True
     return bool(re.search(r"[A-Za-z0-9,;]$", prev)) and bool(re.match(r"(<i>)?[a-z]", text))
+
+
+# a comment that stops on a comma or on a word no sentence ends with: its next block carries it on, whatever its case
+DANGLING = re.compile(r"(,|\b(the|a|an|of|to|and|or|nor|in|on|at|with|for|by|from|as|his|her|its|their|our|my|your|"
+                      r"that|which|who|whom|so|but|than|is|are|was|were|be|if|when|where|while))\s*$")
+UNFINISHED = re.compile(r"([A-Za-z,;—]|[a-z]\))(\x03[^\x04]*\x04|\s)*$")     # a paragraph that stops mid-sentence
 
 
 class Item:
@@ -899,6 +1094,15 @@ class Section:
                 self.items.append(Item("marks", "", marks="".join(self.pending)))
             self.pending = []
 
+    def open_comment(self):
+        """A comment left unfinished among the last few items, which the next comment must carry on."""
+        for it in reversed(self.items[-12:]):
+            if it.kind != "p":
+                return None
+            if not it.verse and (it.side or it.size == "S") and DANGLING.search(re.sub(r"\x03[^\x04]*\x04", "", it.text)):
+                return it
+        return None
+
     def continues(self, b):
         """The paragraph this block carries on, if it does: set flush with its column, in the same size of type, after
         a paragraph (skipping back over a comment set beside it)."""
@@ -912,6 +1116,22 @@ class Section:
                     if re.search(r"[A-Za-z]-(\x03[^\x04]*\x04)*$", it.text.rstrip()):
                         return it
                     break
+        if not b.verse and (re.match(r"[a-z]", b.text) or ((side or b.size == "S") and self.open_comment())):
+            # a sentence broken off: it goes on in the latest paragraph left unfinished, a comment if this is set
+            # beside the text or in small type, else one in the same size, else the paragraph just before
+            open_ = []
+            for it in reversed(self.items[-12:]):
+                if it.kind != "p":
+                    break
+                if not it.verse and UNFINISHED.search(it.text):
+                    open_.append(it)
+            comment = side or b.size == "S"
+            for test in (lambda it: (it.side or it.size == "S") == comment and it.size == b.size,
+                         lambda it: (it.side or it.size == "S") == comment,
+                         lambda it: it is self.items[-1] and not side):
+                found = [it for it in open_ if test(it)]
+                if found:
+                    return found[0]
         if not b.lay and not listed(b, JOIN):
             last = self.items[-1] if self.items else None
             return last if last and last.kind == "p" and not last.verse and runs_on(last.text, b.text) else None
@@ -936,6 +1156,15 @@ class Section:
                 self.items.append(it)
                 return
             target = self.continues(b)
+            if target and target is not self.items[-1] and (target.side or target.size == "S"):
+                # a comment carried over the page or past the text beside it: the comment is joined up whole
+                left = target.text.rstrip()
+                if left.endswith("-") and not left.endswith("--"):
+                    joined = join_hyphen(left, b.text)
+                    target.text = joined[:len(left) - 1] + marks + joined[len(left) - 1:]
+                else:
+                    target.text = left + " " + marks + b.text
+                return
             if target and target is not self.items[-1]:
                 # the paragraph goes on past a comment set beside it: it carries on after the comment, unindented, so
                 # that each page's text stays on its page (a word broken at the page end is mended first)
@@ -1181,6 +1410,12 @@ def render_items(sec, level=2):
             end_poem()
             out.append(clean_table(it.text, marks))
             continue
+        if it.kind == "figure":
+            end_poem()
+            alt = dict(FIGURE_PAGES.values()).get(it.text) or dict(FIGURE_IN_PAGE.values())[it.text]
+            out.append(f'<div class="figure">{marks}<p class="figure-img"><img src="images/{it.text}" '
+                       f'alt="{html.escape(alt)}"/></p></div>')
+            continue
         if it.kind == "sec":
             end_poem()
             out.append(f'<h{level} class="section-number">{marks}{it.text.upper()}</h{level}>')
@@ -1207,6 +1442,39 @@ def render_items(sec, level=2):
     return out, refs
 
 
+AMULET = "\x1d"
+AMULET_CLASS = {"=c": "a-centre", "=i": "a-indent", "=I": "a-far", "=o": "a-out"}
+
+
+def amulet_html(text):
+    """Pascal's amulet, as Lelut prints it: lines separated by AMULET. A line may begin with a code from AMULET_CLASS
+    (=f: FEU between rules); "-" is a rule, "+" (or "+r", to the right) the cross; ^...^ is larger type, {...} the
+    words written above the line, and a closing _ the rule that runs on to the end of the line."""
+    out = []
+    for line in text.split(AMULET):
+        if line in ("+", "+r"):
+            cls = "a-cross right" if line == "+r" else "a-cross"
+            out.append(f'<p class="{cls}"><img src="images/amulet-cross.jpg" alt="A cross in rays"/></p>')
+            continue
+        if line == "-":
+            out.append('<hr class="a-rule"/>')
+            continue
+        code, cls = line[:2], ""
+        if code in AMULET_CLASS or code == "=f":
+            line = line[3:]
+            cls = AMULET_CLASS.get(code, "a-feu")
+        lead = line.endswith("_")
+        t = typeset(line.rstrip("_"))
+        t = re.sub(r"\^(.+?)\^", r'<span class="a-big">\1</span>', t)
+        t = re.sub(r"\{(.+?)\}", r'<span class="a-above">\1</span>', t)
+        if cls == "a-feu":
+            t = f'<span class="a-lead"></span> {t} <span class="a-lead"></span>'
+        elif lead:
+            t += '<span class="a-lead"></span>'
+        out.append(f'<p class="{cls}">{t}</p>' if cls else f"<p>{t}</p>")
+    return '<div class="amulet" lang="fr" xml:lang="fr">' + "".join(out) + "</div>"
+
+
 def notes_html(sec, refs):
     if len(sec.notes) != len(refs) or None in sec.notes:
         have = [n.sym for n in sec.notes if n]
@@ -1218,11 +1486,14 @@ def notes_html(sec, refs):
     for k, n in enumerate(sec.notes, 1):
         if n.sym != refs[k - 1]:
             sys.exit(f"{sec.file}: note {k} on scan {n.pdf} is marked {n.sym}, its marker in the text {refs[k - 1]}")
-        paras = [small_caps_runs(typeset(t)) for t in re.split(r"\n\n|\x0b", n.text)]
+        paras = [amulet_html(t) if AMULET in t else small_caps_runs(typeset(t)) for t in re.split(r"\n\n|\x0b", n.text)]
         paras[0] = f'<a class="fn-back" href="#ref{k}" title="Back to the text">{n.sym}</a> ' + paras[0]
-        paras[-1] += f' <span class="fn-page">(p. {page_label(n.pdf)})</span>'
+        if paras[-1].startswith("<div"):
+            paras[0] += f' <span class="fn-page">(pp. {page_label(n.pdf)}–{page_label(n.pdf + 1)})</span>'
+        else:
+            paras[-1] += f' <span class="fn-page">(p. {page_label(n.pdf)})</span>'
         asides.append(f'<aside class="footnote" epub:type="footnote" role="doc-footnote" id="note{k}">'
-                      + "".join(f"<p>{t}</p>" for t in paras) + "</aside>")
+                      + "".join(t if t.startswith("<div") else f"<p>{t}</p>" for t in paras) + "</aside>")
     return ('<section class="footnotes" epub:type="footnotes" role="doc-endnotes">'
             '<h2 class="footnotes-heading">Notes</h2>' + "\n".join(asides) + "</section>")
 
@@ -1287,7 +1558,14 @@ def dedication_page():
     paras = []
     if DEDICATION.exists():
         paras = [p.strip() for p in DEDICATION.read_text(encoding="utf-8").split("\n\n")[1:] if p.strip()]
-    body = "".join(f"<p>{typeset(p).replace(chr(10), '<br/>')}</p>" for p in paras)
+    cls = {"=c ": "centre", "=r ": "right", "=n ": "first"}
+    body = ""
+    for p in paras:
+        c = cls.get(p[:3])
+        t = typeset(p[3:] if c else p)
+        if c and re.fullmatch(r"[A-Z][A-Z .,—:-]+", p[3:]):
+            t = f'<span class="sc">{title_case(p[3:])}</span>'
+        body += f'<p class="{c}">{t}</p>' if c else f"<p>{t}</p>"
     return page_doc("Dedication", f'<div class="dedication-page" epub:type="dedication">{pb("v")}{body}{pb("vi")}'
                     '<p class="readers-note">The dedication is missing from the copy of the 1905 printing that was '
                     'scanned. It is given here as the Dutton printings reprint it, “from the first edition.”</p></div>')
@@ -1299,7 +1577,7 @@ def notice_page(pages):
                     + front_marks(12))
 
 
-WORK = re.compile(r"^(\d{1,3}a?)\.\s+(.*)$", re.S)
+WORK = re.compile(r"^(\d{1,3}[a-d]?)\.\s+(.*)$", re.S)
 
 
 def works_list(pages):
@@ -1333,7 +1611,7 @@ def works_page(pages, cited):
             marks = pb(page_label(pdf))
             seen.add(pdf)
         t = typeset(text)
-        t = re.sub(r"\b((?:in|of|to)\s+(?:Vol\. [IV]+ of\s+)?)(\d{1,3}a?)\b(?=[.,;)\s]|$)(?!\s*[,.]\s*\d)",
+        t = re.sub(r"\b((?:in|of|to)\s+(?:Vol\. [IV]+ of\s+)?)(\d{1,3}[a-d]?)\b(?=[.,;)\s]|$)(?!\s*[,.]\s*\d)",
                    lambda m: m.group(1) + (f'<a class="xref" href="#w{m.group(2)}">{m.group(2)}</a>'
                                            if m.group(2) in nums else m.group(2)), t)
         t = re.sub(r"\((\d{1,3}) supra\)", lambda m: f'(<a class="xref" href="#w{m.group(1)}">{m.group(1)}</a> supra)', t)
@@ -1357,13 +1635,14 @@ def link_references(docs, files, works, starts=None):
         marks = [(m.start(), m.group(1)) for m in re.finditer(r'<span class="pb" id="p([^"]+)"', x)]
         pos = [p for p, _ in marks]
         out, last = [], 0
-        for m in re.finditer(r"\[((?:\d{1,3}a? : [^\[\];<]*;\s*)*\d{1,3}a? : [^\[\];<]*)\]", x):
+        for m in re.finditer(r"\[((?:\d{1,3}[a-d]? ?: [^\[\];<]*;\s*)*\d{1,3}[a-d]? ?: [^\[\];<]*)\]", x):
             parts = re.split(r"(;\s*)", m.group(1))
             k = bisect_right(pos, m.start()) - 1
             label = marks[k][1] if k >= 0 else (starts or {}).get(f, "?")
             new = []
             for p in parts:
-                mm = re.match(r"(\d{1,3}a?)( : .*)", p)
+                mm = re.match(r"(\d{1,3}[a-d]?) ?(: .*)", p)
+                mm = mm and re.match(r"(\d{1,3}[a-d]?)( : .*)", f"{mm.group(1)} {mm.group(2)}")
                 if mm and mm.group(1) in known:
                     n = len(cited.setdefault(mm.group(1), [])) + 1
                     rid = f"c{mm.group(1)}-{n}"
@@ -1373,7 +1652,7 @@ def link_references(docs, files, works, starts=None):
                 else:
                     if mm:
                         unknown.append((f, label, mm.group(1)))
-                    new.append(p)
+                    new.append(f"{mm.group(1)}{mm.group(2)}" if mm else p)
             out.append(x[last:m.start()] + "[" + "".join(new) + "]")
             last = m.end()
         out.append(x[last:])

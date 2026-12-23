@@ -94,7 +94,7 @@ def edition_pages():
         notes = re.findall(r'<aside class="footnote".*?</aside>', x, flags=re.S)
         x = re.sub(r'<section class="footnotes".*?</section>', "", x, flags=re.S)
         for n in notes:
-            m = re.search(r'\(p\. ([^)]+)\)</span>', n)
+            m = re.search(r'\(pp?\. ([^)–]+)(?:–[^)]+)?\)</span>', n)
             foot[m.group(1)] += "\x1e" + re.sub(r"<[^>]+>", " ", n.replace(m.group(0), ""))
         x = re.sub(r'<a class="fn-ref"[^>]*>[*†‡]</a>', "", x)
         x = x[x.find("<body"):]
@@ -205,9 +205,9 @@ OLDSTYLE = str.maketrans("ilo", "110")
 # Footnotes that run on to the foot of the next page. The edition gives each note whole, on the page its marker is on,
 # so the end of the note is "only in the edition" there and "missing" from the next page: long runs on these pages
 # are not listed.
-CONTINUED = {63, 102, 105, 110, 121, 328}
+CONTINUED = {63, 102, 105, 110, 121, 251, 328}   # 251: Pascal's amulet
 # Tables and pictures, which the readings take column by column; checked by hand against the scan.
-TABLES = {48, 49, 54, 67, 91}
+TABLES = {48, 49, 54, 67, 91}   # 49 and 54 are figures
 
 
 def context(ed, i, n=5):
