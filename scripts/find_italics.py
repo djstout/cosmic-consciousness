@@ -28,7 +28,7 @@ SLANT = ROOT / "proofreading" / "readings" / "slant"
 OUT = ROOT / "proofreading" / "italics.md"
 
 # The scores of words of five letters or more fall in two groups, upright around 0.9 and italic around 1.15, with
-# the valley between at 1.03–1.04 (Dunne's book, in another face, needed 1.12).
+# the valley between at 1.03–1.04 (as in Tertium Organum; in this book upright words stop at 0.97 and italic ones start at 1.07).
 HIGH = 1.06        # italic on its own (words of three letters or more)
 LOW = 1.02         # italic next to an italic word in the same sentence
 WORD = re.compile(r"[A-Za-z0-9]+")
@@ -82,7 +82,7 @@ def main():
     rows, paras = [], []
     unplaced = 0
     for pdf in sorted(pages):
-        if not (pdf in (9, 10) or 17 <= pdf <= 356):     # the title pages and the contents are rebuilt
+        if not (11 <= pdf <= 20 or 25 <= pdf <= 342):    # the title pages and the contents are rebuilt
             continue
         words = read_slant(pdf)
         if not words:
@@ -95,21 +95,18 @@ def main():
                 scan_tok.append(t.lower())
                 scan_it.append(f)
         text = full = pages[pdf]
-        if pdf in {p for _, p in build_epub.CHAPTER_STARTS}:
-            # the chapter's summary is italic by its style: compare only from the opening of the text
-            blocks = list(re.finditer(r"[^\n](?:.|\n(?!\n))*", text))
-            start = next((m.start() for m in blocks if not m.group().startswith("#")
-                          and build_epub.opens_text(m.group())), 0)
-            text = " " * start + text[start:]          # blanked, so that offsets still match the page
         ocr = [(m.group().lower(), m.start(), m.end()) for m in WORD.finditer(text)]
         caps = [len(m.group()) > 1 and m.group().isupper() for m in WORD.finditer(text)]
+        # headings and tables: the edition styles them itself
+        styled = [(m.start(), m.end()) for m in re.finditer(r"(?m)^#[^\n]*|<table.*?</table>|<div.*?</div>|^\|[^\n]*", text, re.S)]
+        caps = [c or any(a <= m.start() < b for a, b in styled) for c, m in zip(caps, WORD.finditer(text))]
         it = [False] * len(ocr)
         sm = SequenceMatcher(None, [t for t, _, _ in ocr], scan_tok, autojunk=False)
         for op, i1, i2, j1, j2 in sm.get_opcodes():
             if op == "equal" or (op == "replace" and i2 - i1 == j2 - j1):
                 for k in range(i2 - i1):
                     it[i1 + k] = scan_it[j1 + k] and not caps[i1 + k]   # small capitals lean too, a little
-        # paragraphs set wholly in italic (quotations, and the chapter summaries, which the build sets in italics anyway)
+        # paragraphs set wholly in italic
         for m in re.finditer(r"[^\n](?:.|\n(?!\n))*", text):
             inside = [i for i, (_, a, b) in enumerate(ocr) if m.start() <= a and b <= m.end()]
             if len(inside) >= 8 and sum(it[i] for i in inside) >= 0.85 * len(inside) and "<" not in m.group() and not m.group().startswith("#"):

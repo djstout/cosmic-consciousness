@@ -274,6 +274,43 @@ PROOFREADING = [
     (64, 'Thouands', 'Thousands'),
     (125, 'prisonhouse', 'prison-house'),
     (102, "Beal's compre", "Beal's compre-"),
+    # side comments the OCR left out, and a clause it dropped
+    (185, "Happiness is one of the marks of the Cosmic Sense.\n\n“Divine am I,” says Whitman, “inside and out” [193 : 49].",
+     "“Divine am I,” says Whitman, “inside and out” [193 : 49].\n\n“I conned old times,” says Whitman; “I sat studying "
+     "at the feet of the great masters, now if eligible O that the great masters might return and study me” [193 : 20]."
+     "\n\nHappiness is one of the marks of the Cosmic Sense."),
+    (273, "this day have I begotten Needs no comment; is simply a statement of the definiteness of the new birth—that is, "
+     "of the oncoming of Cosmic Consciousness.\n\n\n\nthee.”", "this day have I begotten thee.”"),
+    (273, "[132 : 23].\n", "[132 : 23].\n\nNeeds no comment; is simply a statement of the definiteness of the new "
+     "birth—that is, of the oncoming of Cosmic Consciousness.\n\n"),
+    (187, "There exist in that eternal world we see", "There exist in that eternal world the permanent realities of "
+     "everything which we see"),
+    (242, "I alone am dull and confused. I seem to be\n", "I alone am dull and confused. I seem to be\n\n\x10S“Behold "
+     "this swarthy face, these gray eyes,\nThis beard, the white wool unclipt upon my neck,\nMy brown hands and the "
+     "silent manner of me without charm” [193 : 105].\n"),
+    (272, "which two states are as separate and distinct from each other as sheep are from goats [132 : 13].\n",
+     "which two states are as separate and distinct from each other as sheep are from goats [132 : 13].\n\nThe same "
+     "misconception is universal, or almost universal, to-day. To every man who has had the smallest flash of Cosmic "
+     "Consciousness this is as clear as day. “Unless your righteousness,” says Jesus, “shall exceed the righteousness "
+     "of the scribes and Pharisees.” And he does not mean to exceed in degree, but in kind. “Except a man be born "
+     "anew.” “If any man is in Christ he is a new creature”—not the old creature bettered, but another, a new, "
+     "creature.\n\n"),
+    (272, "consciously crying “Father” with certitude [132 : 19].\n", "consciously crying “Father” with certitude "
+     "[132 : 19].\n\nHere again is a distinct and absolute mark proving the writer to have had the Cosmic Sense. No "
+     "merely self conscious man knows of God as he knows of mundane matters of fact. Every Cosmic Conscious man does "
+     "so. He knows by actual inward vision just as he knows (by self consciousness) that he is a distinct entity.\n"),
+    # the rest of the footnote on Nirvâna, which the OCR left out (ten lines across the foot of the page)
+    (102, "the knowledge of the law after\n", "the knowledge of the law after the attaining of Nirvâna [164 : 125]. And again: "
+     "\"Nirvâna is a consequence of understanding that all things are equal\" [164 : 129]. Once more: \"There is no real "
+     "Nirvâna without all-knowingness (Cosmic Consciousness); try to reach this\" [164 : 140]. Also, Gautama speaks of "
+     "himself as having explained in this world the perfect law, of having conducted to Nirvâna innumerable persons "
+     "[30 : 179]. If he explained the perfect law and conducted to Nirvâna while still living he must certainly have "
+     "reached Nirvâna himself during his life. Gautama also addresses himself to men who have reached Nirvâna. How "
+     "could he do so if Nirvâna was annihilation? The words of Burnouf's translation are: \"Je m'adresse á tous ces "
+     "Çravakas, aux hommes qui sont parvenus á l'etat de Pratyêkabuddha, á ceux qui ont éte établis par moi dans le "
+     "Nirvâna, á ceux qui sont entièrement délivrés de la succession incessante des douleurs\" [30 : 22]. So, too, "
+     "Sariputra, thanking and praising Gautama, says: \"To-day I have reached Nirvâna\"—\"Aujour d'hui ô Bhagavat, j'ai "
+     "acquis le Nirvâna.\" Nirvâna, therefore, is certainly something which a man may acquire and still go on living.\n"),
     (187, 'I do not behold out-', 'I do not behold out-'),
     (188, 'behold outward creation', 'ward creation'),
     (295, 'This shadowy�uruality of external things.', ''),
@@ -545,7 +582,7 @@ DROPPED_FOOTNOTES = {
 SIZE = {(112, "This face"): "S", (132, "The suddenness"): "S", (132, "Insignificance of the merely"): "S",
         (199, "The world of ideas divides"): "M", (199, "The greater part of visible"): "M", (200, "Note that Balzac"): "S",
         (97, "That one (the self)"): "M", (97, "And he who beholds"): "M", (97, "\"The sense is a sense"): "S",
-        (243, '"In vain the speeding'): "S", (243, 'In vain objects stand'): "S", (243, '"I but use you'): "S", (243, 'Why do I need your paces'): "S", (243, 'Even as I stand or sit'): "S", (243, '"To see no possession'): "S", (243, 'To take the best of the farmer'): "S", (243, 'To gather the minds of men'): "S", (243, '"What is commonest'): "S", (243, "He who gets as his own"): "M", (186, "of which he tells us"): "S", (244, "“Whosoever would become"): "S", (327, "She describes herself"): "M", (328, "piness, it appeared"): "M", (328, "“What others give"): "S", (232, "A suggestion of what"): "S", (232, "As it came to him"): "S", (232, "The Cosmic Sense speaks"): "S", (150, "or exaltations, battles"): "S", (150, "“What do you suppose"): "S", (184, "“He had not his knowledge"): "S", (184, "“O I am sure"): "S", (185, "Happiness is one of the marks"): "S", (185, "“Divine am I"): "S", (167, "longer and more frequent"): "S",
+        (243, '"In vain the speeding'): "S", (243, 'In vain objects stand'): "S", (243, '"I but use you'): "S", (243, 'Why do I need your paces'): "S", (243, 'Even as I stand or sit'): "S", (243, '"To see no possession'): "S", (243, 'To take the best of the farmer'): "S", (243, 'To gather the minds of men'): "S", (243, '"What is commonest'): "S", (243, "He who gets as his own"): "M", (186, "of which he tells us"): "S", (244, "“Whosoever would become"): "S", (327, "She describes herself"): "M", (328, "piness, it appeared"): "M", (328, "“What others give"): "S", (232, "A suggestion of what"): "S", (232, "As it came to him"): "S", (232, "The Cosmic Sense speaks"): "S", (150, "or exaltations, battles"): "S", (150, "“What do you suppose"): "S", (185, "“I conned old times"): "S", (272, "The same misconception"): "S", (272, "Here again is a distinct"): "S", (273, "Needs no comment"): "S", (273, "God is the father of each"): "S", (184, "“He had not his knowledge"): "S", (184, "“O I am sure"): "S", (185, "Happiness is one of the marks"): "S", (185, "“Divine am I"): "S", (167, "longer and more frequent"): "S",
         (167, "Which time and thoughts"): "M", (167, "And that thou teachest"): "M", (167, "By praising him here"): "M", (186, "it can conceive it"): "S", (187, "who sat by his side"): "L", (187, "said afterwards"): "L", (187, "angel."): "L"}              # -> "L", "M" or "S"
 NOT_VERSE = set()      # lines taken for verse that are not
 VERSE = {(89, "When I undertake to tell"), (260, "We see into the life"),

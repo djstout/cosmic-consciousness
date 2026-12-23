@@ -3,15 +3,15 @@
 Written by `scripts/find_ocr_errors.py`: the edition compared word by word with two other readings of the scan (the Internet Archive's OCR and Apple Vision). Check each against the scan. Fix the edition's mistakes in `PROOFREADING` in `scripts/build_epub.py`; record a reading that is right as printed in `proofreading/book-errors.md` as `Reading: word, p. N`.
 
 - Both readings disagree with the edition: **0**
-- Missing from the edition: **97**
-- Only in the edition: **690**
-- Words in another order (both readings have them elsewhere on the page; not listed): 654
+- Missing from the edition: **98**
+- Only in the edition: **682**
+- Words in another order (both readings have them elsewhere on the page; not listed): 658
 
 ## Both readings disagree with the edition (0)
 
 _None._
 
-## Missing from the edition (97)
+## Missing from the edition (98)
 
 - p. vii (scan 11): readings have `notice` before —  **it** will be observed that this
 - p. ix (scan 13): readings have `list of of the works quoted and referred to in this volume` before —  **reference** numbers in brackets in the
@@ -92,6 +92,7 @@ _None._
 - p. 220 (scan 244): readings have `consider and lives and teachings of gautama jesus paul whitman` before — appears to be inferior to **other** systems of teaching now it
 - p. 239 (scan 263): readings have `when seraph` before — (end of page)
 - p. 248 (scan 272): readings have `but new creature creature but another new creature` before — that there are two separate **and** distinct kinds of righteousness or
+- p. 249 (scan 273): readings have `of is of` before — him which was the spiritual **mind** that the spirit of truth
 - p. 250 (scan 274): readings have `the rock is of course the cosmic sense of the cosmic the of the of cosmic is is` before — were ministers of the new **covenant** which was based on this
 - p. 250 (scan 274): readings have `and and and and and and wholly and joyously blends them` before — and not by any external **signs** and wonders 132 1401 by
 - p. 266 (scan 290): readings have `the appetites seeand` before — heart in the body and **the** flesh and believe that it
@@ -111,7 +112,7 @@ _None._
 - p. 304 (scan 328): readings have `what others give as duties give as living imnatural` before — appeared as though all such **natural** movement existed no longer a
 - p. 304 (scan 328): readings have `pulses shall give the action as duty` before — movement existed no longer a **higher** power had displaced and occupied
 
-## Only in the edition (690)
+## Only in the edition (682)
 
 - p. xvi (scan 20): `first` — in vol ii of 202 **first** words
 - p. xvi (scan 20): `words` — vol ii of 202 first **words** 
@@ -698,14 +699,6 @@ _None._
 - p. 245 (scan 269): `nothing` — i cannot be awake for **nothing** looks to me as it
 - p. 246 (scan 270): `j` — wondering at it 193 31 **j** b born 1821 entered cosmic
 - p. 246 (scan 270): `b` — at it 193 31 j **b** born 1821 entered cosmic consciousness
-- p. 249 (scan 273): `needs` — this day have i begotten **needs** no comment is simply a
-- p. 249 (scan 273): `no` — day have i begotten needs **no** comment is simply a statement
-- p. 249 (scan 273): `comment` — have i begotten needs no **comment** is simply a statement of
-- p. 249 (scan 273): `is` — i begotten needs no comment **is** simply a statement of the
-- p. 249 (scan 273): `simply` — begotten needs no comment is **simply** a statement of the definiteness
-- p. 249 (scan 273): `a` — needs no comment is simply **a** statement of the definiteness of
-- p. 249 (scan 273): `statement` — no comment is simply a **statement** of the definiteness of the
-- p. 249 (scan 273): `of` — comment is simply a statement **of** the definiteness of the new
 - p. 250 (scan 274): `brahmic` — to the cosmic vision the **brahmic** splendor existence as all true
 - p. 250 (scan 274): `splendor` — the cosmic vision the brahmic **splendor** existence as all true and
 - p. 266 (scan 290): `filled` — enjoyment of the entire universe **filled** me 105 182 i want

@@ -152,6 +152,9 @@ def column_breaks(pdf, text, run=10):
         if len(before) >= run - 1 and len(after) >= run - 1 and all(c == col[k - 1] for c in before) \
                 and all(c == col[k] for c in after) and "\n\n" not in text[words[k - 1][1]:words[k][1]]:
             at = words[k][1]
+            para = text.rfind("\n\n", 0, at)
+            if len(re.findall(r"\w+", text[para + 1:at])) < 3:
+                continue                # a word or two into a paragraph: the OCR's word order, not a comment
             while at > 0 and text[at - 1] in "“‘\"'(":       # an opening quotation mark goes with the comment
                 at -= 1
             out.append(at)
