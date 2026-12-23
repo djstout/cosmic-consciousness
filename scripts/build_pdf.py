@@ -38,9 +38,11 @@ body { padding: 0; margin: 0; }
 section.chapter { page-break-before: always; }
 section.cover-page { page: cover; }
 section.front { page: front; }
-.chapter-header h1 { string-set: chapter content(); bookmark-level: 1; }
+.chapter-header h1, .chapter-header .chapter-title, .part-header.solo .part-title { string-set: chapter content(); bookmark-level: 1; }
 h2, h3, h4 { bookmark-level: none; }
 .cover-page img { display: block; width: 6in; height: 9in; object-fit: cover; }
+.frontispiece-page { page-break-before: always; text-align: center; }
+.frontispiece-page img { display: block; margin: 0.2in auto 0.15in auto; max-height: 6.3in; max-width: 100%; width: auto; }
 
 /* the contents gets page numbers */
 .toc-list a::after { content: leader('.') " " target-counter(attr(href), page); }
