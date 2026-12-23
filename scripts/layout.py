@@ -28,7 +28,7 @@ LINE = re.compile(r'class="ocr_line"[^>]*bbox (\d+) (\d+) (\d+) (\d+); x_size ([
 # of the width of the text. The small type measures about 20, the medium 24, the large 28. (The hOCR's own x_size is
 # averaged over whole blocks of text, which mix the sizes.)
 SMALL_BELOW, MEDIUM_BELOW = 22.0, 26.0
-FULL = re.compile(r"(?=.*[A-Zbdfhklt])(?=.*[gjpqy]).{3,}")
+FULL = re.compile(r"(?=.*[A-Zbdfhkl])(?=.*[gjpqy]).{3,}")
 
 _pages = None
 
@@ -86,7 +86,8 @@ def columns(lines):
     """The text block's edges, and, on a page set in two columns, where the right-hand column starts."""
     left, width = lines[0]["page_left"], lines[0]["page_width"]
     right = left + width
-    rcol = [l["x0"] for l in lines if l["x0"] > left + 0.45 * width]
+    # lines of a side column start right of the middle and run to the right margin (a centred heading does not)
+    rcol = [l["x0"] for l in lines if l["x0"] > left + 0.45 * width and l["x1"] > right - 0.08 * width]
     split = sorted(rcol)[len(rcol) // 10] if len(rcol) >= 3 else None
     lcol_right = right
     if split:
@@ -100,15 +101,15 @@ def size_class(xs, width):
     return "S" if v < 20.0 else "M" if v < 23.5 else "L"
 
 
-def block_layout(pdf, text, blocks):
-    """For each block of a page (a (start, end) span of `text`), its layout as a dict, or None where the hOCR has no
-    matching words."""
+def word_lines(pdf, text):
+    """The words of the OCR text of a page, [(word, offset)], and for each the printed line it is on (an index into
+    hocr_pages()[pdf]), or None."""
     lines = hocr_pages().get(pdf) or []
-    if not lines:
-        return [None] * len(blocks)
-    left, right, width, split, lcol_right = columns(lines)
     words = [(m.group(1).lower(), m.start()) for m in WORD.finditer(text) if m.group(1)]
     line_of = [None] * len(words)
+    if not lines:
+        return words, line_of
+    left, right, width, split, lcol_right = columns(lines)
     # the columns are matched one at a time: the OCR may give a side column's lines anywhere among the main text's
     streams = [[i for i, l in enumerate(lines) if not split or l["x0"] < split - 0.02 * width],
                [i for i, l in enumerate(lines) if split and l["x0"] >= split - 0.02 * width]]
@@ -125,6 +126,46 @@ def block_layout(pdf, text, blocks):
                 for k in range(i2 - i1):
                     if line_of[i1 + k] is None:
                         line_of[i1 + k] = own[j1 + k]
+    return words, line_of
+
+
+def column_breaks(pdf, text, run=10):
+    """Offsets in the OCR text of a page where its words pass, within one paragraph, between the main text and the
+    side column: the OCR sometimes runs a comment set beside the text into the paragraph it stands beside."""
+    lines = hocr_pages().get(pdf) or []
+    if not lines:
+        return []
+    split, width = columns(lines)[3], columns(lines)[2]
+    if not split:
+        return []
+    words, line_of = word_lines(pdf, text)
+    col = [None if l is None else lines[l]["x0"] >= split - 0.02 * width for l in line_of]
+    out = []
+    for k in range(1, len(words)):
+        if col[k] is None or col[k - 1] is None or col[k] == col[k - 1]:
+            continue
+        before = [c for c in col[max(0, k - run):k] if c is not None]
+        after = [c for c in col[k:k + run] if c is not None]
+        a, b = lines[line_of[k - 1]], lines[line_of[k]]
+        if abs(a["y0"] - b["y0"]) < 1.5 * (a["y1"] - a["y0"]):
+            continue                    # the two halves of one printed line, cut at a wide space
+        if len(before) >= run - 1 and len(after) >= run - 1 and all(c == col[k - 1] for c in before) \
+                and all(c == col[k] for c in after) and "\n\n" not in text[words[k - 1][1]:words[k][1]]:
+            at = words[k][1]
+            while at > 0 and text[at - 1] in "“‘\"'(":       # an opening quotation mark goes with the comment
+                at -= 1
+            out.append(at)
+    return out
+
+
+def block_layout(pdf, text, blocks):
+    """For each block of a page (a (start, end) span of `text`), its layout as a dict, or None where the hOCR has no
+    matching words."""
+    lines = hocr_pages().get(pdf) or []
+    if not lines:
+        return [None] * len(blocks)
+    left, right, width, split, lcol_right = columns(lines)
+    words, line_of = word_lines(pdf, text)
     out = []
     k = 0
     for start, end in blocks:
@@ -144,17 +185,27 @@ def block_layout(pdf, text, blocks):
         keep = sorted((i for i in counts if counts[i] >= 2 or len(counts) <= 2), key=lambda i: lines[i]["y0"])
         if not keep:
             keep = sorted(counts, key=lambda i: lines[i]["y0"])
+        if split is not None:
+            # the column most of the block's words are in (the OCR may have run a line of the other into it)
+            right_words = sum(n for i, n in counts.items() if lines[i]["x0"] >= split - 0.02 * width)
+            in_right = right_words * 2 > sum(counts.values())
+            same = [i for i in keep if (lines[i]["x0"] >= split - 0.02 * width) == in_right]
+            keep = same or keep
         first, last = lines[keep[0]], lines[keep[-1]]
         in_right = split is not None and first["x0"] >= split - 0.02 * width
         col_left = split if in_right else left
         col_right = right if in_right or not split or last["x1"] > lcol_right + 0.02 * width else lcol_right
         heights = sorted(h for i in keep for h in lines[i]["heights"])
+        sizes = [size_class(lines[i]["xs"], width) for i in keep]
+        by_xsize = max("LMS", key=sizes.count)
         if heights:
+            # each measure misreads some pages (clipped word boxes; an x_size averaged with the other column): the
+            # larger of the two is taken
             v = heights[len(heights) // 2]
-            size = "S" if v < SMALL_BELOW else "M" if v < MEDIUM_BELOW else "L"
+            by_height = "S" if v < SMALL_BELOW else "M" if v < MEDIUM_BELOW else "L"
+            size = min(by_height, by_xsize, key="LMS".index)
         else:
-            sizes = [size_class(lines[i]["xs"], width) for i in idx]
-            size = max("LMS", key=sizes.count)
+            size = by_xsize
         indent = (first["x0"] - col_left) / width
         gap = (col_right - last["x1"]) / width
         rest = [lines[i]["x0"] for i in keep[1:]]

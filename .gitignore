@@ -15,3 +15,6 @@ original/*1923, 4th ed.) - scan.pdf
 
 # The typeset PDF, rebuilt from the EPUB
 build/*.pdf
+
+# Scan crops handed to Antigravity as cover references
+build/cover-ref/

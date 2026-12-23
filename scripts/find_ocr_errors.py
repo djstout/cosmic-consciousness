@@ -73,11 +73,21 @@ def edition_pages():
     items = dict(re.findall(r'<item id="([^"]+)" href="([^"]+)"', opf))
     spine = [items[i] for i in re.findall(r'<itemref idref="([^"]+)"', opf)]
     pages, foot = defaultdict(str), defaultdict(str)
+    last = None
     for f in spine:
+        if f in ("about.xhtml", "nav.xhtml", "contents.xhtml"):
+            continue                  # the edition's own pages
         x = z.read(f"OEBPS/{f}").decode()
-        x = re.sub(r'<div class="(chapter|part)-header[^"]*">.*?</div>', "", x, flags=re.S)
+        x = re.sub(r'<div class="(chapter|part)-header[^"]*">.*?</div>',
+                   lambda m: "".join(re.findall(r'<span[^>]*class="pb"[^>]*></span>', m.group()))
+                   + "\x11" + " ".join(re.findall(r'<h\d class="(?:part|chapter)-title">(.*?)</h\d>', m.group()))
+                   + " " + " ".join(re.findall(r'<p class="chapter-dates">(.*?)</p>', m.group())) + "</p>\x12", x, flags=re.S)
+        # a title whose page marker comes after it, in the first paragraph, is on that page
+        x = re.sub(r'\x11([^\x12]*)\x12(\s*<p[^>]*>)(<span[^>]*class="pb"[^>]*></span>)', r"\2\3\1 ", x)
+        x = x.replace("\x11", "").replace("\x12", "")
         x = re.sub(r'<p class="readers-note">.*?</p>', "", x, flags=re.S)
         x = re.sub(r'<p class="(readers-note|az-bar)[^"]*">.*?</p>', "", x, flags=re.S)
+        x = re.sub(r'<span class="cited">.*?</span>', "", x, flags=re.S)
         x = re.sub(r'<h2 class="idx-letter"[^>]*>(<span class="pb"[^>]*></span>)*[^<]*</h2>',
                    lambda m: m.group(1) or "", x)
         # footnotes go back to the page they are printed on
@@ -89,8 +99,13 @@ def edition_pages():
         x = re.sub(r'<a class="fn-ref"[^>]*>[*†‡]</a>', "", x)
         x = x[x.find("<body"):]
         parts = re.split(r'<span class="pb" id="p([^"]+)"[^>]*></span>', x)
+        parts = [None, last] + parts        # text before a file's first marker is on the page the last file ended on
         for k in range(1, len(parts), 2):
-            pages[parts[k]] += "\n" + html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"</(p|h\d|aside|div)>", "\x1e", parts[k + 1])))
+            if parts[k] is not None:
+                pages[parts[k]] += "\n" + html.unescape(re.sub(r"<[^>]+>", " ",
+                                                               re.sub(r"</(p|h\d|aside|div)>", "\x1e", parts[k + 1])))
+        if len(parts) > 2:
+            last = parts[-2]
     for label, t in foot.items():                     # footnotes are printed at the foot of the page
         pages[label] += "\n" + html.unescape(t)
     return pages
@@ -190,7 +205,7 @@ OLDSTYLE = str.maketrans("ilo", "110")
 # Footnotes that run on to the foot of the next page. The edition gives each note whole, on the page its marker is on,
 # so the end of the note is "only in the edition" there and "missing" from the next page: long runs on these pages
 # are not listed.
-CONTINUED = {63, 105, 328}
+CONTINUED = {63, 102, 105, 110, 121, 328}
 # Tables and pictures, which the readings take column by column; checked by hand against the scan.
 TABLES = {48, 49, 54, 67, 91}
 
@@ -205,6 +220,7 @@ def main():
     pages = edition_pages()
     done = settled()
     disagree, missing, only = [], [], []
+    moved = 0                       # words both readings have elsewhere on the page: text the columns put in another order
     for pdf in [11, *range(13, 21), *range(25, 343)]:     # the title page and the contents are rebuilt
         label = page_label(pdf)
         if label not in pages:
@@ -220,6 +236,13 @@ def main():
             ma, ia = align(ed, a)
             mb, ib = align(ed, b)
         where = f"p. {label} (scan {pdf})"
+        grams = lambda ws: {tuple(ws[k:k + 4]) for k in range(len(ws) - 3)}
+        ga, gb, ge = grams(a), grams(b), grams(ed)
+
+        def elsewhere(ws, i, theirs):
+            """Whether the four words around ws[i] stand together somewhere in each of `theirs`."""
+            return any(all(tuple(ws[k:k + 4]) in g for g in theirs) for k in range(max(0, i - 3), i + 1)
+                       if k + 4 <= len(ws))
         run = [0] * len(ed)                               # length of the run of words neither reading has
         for i in range(len(ed)):
             if ma[i] == "" and mb[i] == "":
@@ -238,10 +261,16 @@ def main():
             if x and y and x == y and x != w and not (x.startswith(w) and re.fullmatch(r"[0-9il]+", x[len(w):])):
                 disagree.append((where, w, x, context(ed, i)))
             elif x == "" and y == "" and not w.isdigit() and w != "fig":    # captions: the readings garble "FIG."
-                only.append((where, w, context(ed, i)))
+                if elsewhere(ed, i, (ga, gb)):
+                    moved += 1
+                else:
+                    only.append((where, w, context(ed, i)))
         for i in sorted(set(ia) & set(ib)):
             common = [w for w in ia[i] if w in ib[i] and not re.fullmatch(r"[0-9il]+|[a-z]", w)]   # single letters: labels in a figure
             if (pdf - 1 in CONTINUED and len(common) >= 8) or pdf in TABLES:
+                continue
+            if len(common) >= 4 and all(tuple(common[k:k + 4]) in ge for k in range(len(common) - 3)):
+                moved += len(common)
                 continue
             if common and not all((label, w) in done for w in common):
                 missing.append((where, " ".join(common), context(ed, i) if i < len(ed) else "(end of page)"))
@@ -253,7 +282,8 @@ def main():
              "`proofreading/book-errors.md` as `Reading: word, p. N`.", "",
              f"- Both readings disagree with the edition: **{len(disagree)}**",
              f"- Missing from the edition: **{len(missing)}**",
-             f"- Only in the edition: **{len(only)}**", ""]
+             f"- Only in the edition: **{len(only)}**",
+             f"- Words in another order (both readings have them elsewhere on the page; not listed): {moved}", ""]
     lines += [f"## Both readings disagree with the edition ({len(disagree)})", ""]
     lines += [f"- {p}: edition `{w}`, readings `{x}` — {c}" for p, w, x, c in disagree] or ["_None._"]
     lines += ["", f"## Missing from the edition ({len(missing)})", ""]

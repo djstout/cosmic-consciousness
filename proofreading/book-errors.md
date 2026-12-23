@@ -31,6 +31,7 @@ these were also corrected in the 1923 printing.
 | p. 108 | `selt` | *self* |
 | p. 112 | `then` | *than* |
 | p. 112 | `Seakespeare` | *Shakespeare* |
+| p. 115 | `origin, dscended from` | *descended* |
 | p. 116 | `hohorable` | *honorable* |
 | p. 131 | `(epecially the` | *especially* |
 | p. 164 | `altimately` | *ultimately* |
@@ -90,3 +91,5 @@ right. `scripts/find_ocr_errors.py` does not list them again.
 | Reading: remains, p. 234 | The same. |
 | Reading: pioneer, p. 284 | *pio-neer*, broken at the line end. |
 | Reading: significant, p. 286 | *significant*, as printed. |
+| Reading: 110a, p. xii | *110a*, which the readings take for *iioa*. |
+| Reading: of, p. 220 | *of*, its *f* lost in the gutter of the scan. |

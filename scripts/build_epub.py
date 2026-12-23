@@ -175,6 +175,25 @@ PROOFREADING = [
     (136, 'Seakespeare', 'Shakespeare'),
     (33, 'accom- dated', 'accommodated'),
     (33, 'ge- erally', 'generally'),
+    (240, 'moulderied', 'mouldered'),
+    (26, 'pos- sessed', 'possessed'),
+    (26, 'fac- ulty', 'faculty'),
+    (96, 'births; his births in many an eon of renovation; in many an eon of both\n\nforty, fifty, a hundred, a thousand or a hun\n\neon of renovation ; in many an eon of both\n\n',
+     'births; his births in many an eon of renovation ; in many an eon of both\n\n'),
+    (100, '(Sammaparibbājanīva Sutta).\n\nNirvâna (Sammaparibbajaniya Sutta). What',
+     '(Sammaparibbājanīya Sutta).\n\nWhat'),
+    (100, 'summum bonum, which is a blissful holy state.\n\nmum bonum, which is a blissful holy state, a moral',
+     'summum bonum, which is a blissful holy state, a moral'),
+    (125, 'from my retire-\n\nalone I am unable to debar from my retirement.',
+     'from my retirement.'),
+    (179, 'will be re-\n\nMaster.—When thou standest still from hearing, seeing and speaking will be revealed',
+     'will be revealed'),
+    (187, 'science [95 : 176]. nite dawns upon him ” [5 : 144]. “The audit of nature, though delayed, must be answered, and her quietus is to render thee ” [Cosmic Consciousness] [176 : 126].</td>',
+     'science [95 : 176].</td>'),
+    (200, 'The perfection of\n\nstanding of others. The perfection of the inward',
+     'The perfection of the inward'),
+    (102, "'l'etat de celui qui\n",
+     "'l'etat de celui qui est affranchi de la douleur,' ou 'l' etat dans lequel on se trouve quand on est ainsi affranchi'\" [29 : 17].\n"),
 ]
 
 # Passages to take out, from the first text to the second, both included
@@ -227,6 +246,7 @@ MISPRINTS = [
     (132, 'self', 'selt'),
     (136, 'Shakespeare', 'Seakespeare'),
     (33, 'accommodated', 'accomo-dated'),
+    (139, 'descended', 'dscended'),
 ]
 
 # Words the OCR hyphenated or joined wrongly
@@ -503,6 +523,8 @@ def listed(bl, table):
 
 def blocks_of(pdf, text):
     """Split a page into blocks, each with its layout."""
+    for at in reversed(layout.column_breaks(pdf, text)):
+        text = text[:at].rstrip() + "\n\n" + text[at:]
     spans = [(m.start(), m.end()) for m in BLOCK.finditer(text) if m.group().strip()]
     lays = layout.block_layout(pdf, text, spans)
     out = []
@@ -850,6 +872,13 @@ class Section:
         if listed(b, NEW_PARAGRAPH):
             return None
         side = bool(b.lay and b.lay.get("side"))
+        if re.match(r"[a-z]", b.text):
+            # a word broken at the end of the paragraph before: whatever the layout says, the paragraph goes on
+            for it in reversed(self.items):
+                if it.kind == "p" and (it.side == side or not b.lay):
+                    if re.search(r"[A-Za-z]-(\x03[^\x04]*\x04)*$", it.text.rstrip()):
+                        return it
+                    break
         if not b.lay and not listed(b, JOIN):
             last = self.items[-1] if self.items else None
             return last if last and last.kind == "p" and not last.verse and runs_on(last.text, b.text) else None
@@ -911,6 +940,26 @@ class Section:
         return f"{self.number}. {re.sub(r'<[^>]+>', '', self.title)}"
 
 
+def attach_note_lines(blocks):
+    """The OCR may give each line of a note set beside the text as a block of its own: a block that follows a note,
+    in its column and its type, and set back from the note's first line as a turned-over line is, or that carries on
+    a word the note breaks, belongs to the note."""
+    out, note = [], None
+    for b in blocks:
+        if note is not None and b.kind == "p":
+            broken = re.match(r"[a-z]", b.text) and note.text.rstrip().endswith("-")
+            flush = (b.lay and note.lay and b.lay["side"] == note.lay["side"] and b.size == note.size
+                     and b.lay["indent"] < note.lay["indent"] - 0.01 and not b.lay["centred"])
+            if broken or flush:
+                left = note.text.rstrip()
+                note.text = join_hyphen(left, b.text) if left.endswith("-") and not left.endswith("--") \
+                    else left + " " + b.text
+                continue
+        note = b if b.kind == "note" else None
+        out.append(b)
+    return out
+
+
 def order_notes(blocks):
     """The page's notes in the order of their markers in its text: each marker takes the first note with its mark not
     yet taken (a page may use a mark twice)."""
@@ -953,12 +1002,13 @@ def build_sections(pages):
         if pdf not in pages:                     # a blank page
             current.page(page_label(pdf))
             continue
-        blocks = blocks_of(pdf, pages[pdf])
+        blocks = attach_note_lines(blocks_of(pdf, pages[pdf]))
         expected = list(starts.get(pdf, []))
         notes = order_notes(blocks) + [Block("note", t, None, sym=s) for s, t in DROPPED_FOOTNOTES.get(pdf, [])]
         for nb in notes:
             nb.pdf = pdf
         page_marked = False
+        side_seen = False
         first = True
         i = 0
         while i < len(blocks):
@@ -1004,6 +1054,20 @@ def build_sections(pages):
             i += 1
             if b.kind == "note":
                 continue
+            if (b.kind == "p" and b.lay and b.lay["side"] and not side_seen and current.notes
+                    and re.match(r"[“\"‘'(]?[a-z]", b.text)
+                    and current.notes[-1] is not None
+                    and current.notes[-1].pdf == max(q for q in pages if q < pdf)
+                    and not re.search(r"[.!?:;][”\"’)\]]*$", current.notes[-1].text.rstrip())):
+                # a note carried over the page: its last line ends without a stop
+                last = current.notes[-1]
+                left = last.text.rstrip()
+                last.text = join_hyphen(left, b.text) if left.endswith("-") and not left.endswith("--") \
+                    else left + " " + b.text
+                side_seen = True
+                continue
+            if b.lay and b.lay["side"]:
+                side_seen = True
             if first and b.kind in ("h", "p") and len(b.text) < 60 and running_head(b, current):
                 first = False
                 continue
