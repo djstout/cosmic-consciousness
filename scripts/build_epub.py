@@ -398,7 +398,7 @@ DROPPED_FOOTNOTES = {
 # Layout the hOCR gets wrong, by (scan page, words the block begins with)
 SIZE = {(112, "This face"): "S"}              # -> "L", "M" or "S"
 NOT_VERSE = set()      # lines taken for verse that are not
-VERSE = set()          # lines of verse the build did not find
+VERSE = {(89, "When I undertake to tell"), (260, "We see into the life")}          # lines of verse the build did not find
 NEW_PARAGRAPH = set()  # blocks that begin a paragraph though set flush
 JOIN = set()           # blocks that carry on the paragraph before though set in
 
@@ -602,6 +602,22 @@ def verse_candidate(b):
 def mark_verse(blocks):
     """Lines of verse: two or more lines in a row that stop short of the edge of the column (or turn over, set in)."""
     flow = [b for b in blocks if b.kind != "note"]
+    # lines set in from both edges by the same amount are a poem in a narrow measure, not centred lines: a centred
+    # line's left edge moves with its length
+    single = [b.kind == "p" and b.lay and b.lay["lines"] == 1 for b in flow]
+    aligned = [False] * len(flow)
+    for k in range(len(flow) - 1):
+        if single[k] and single[k + 1] and (flow[k].lay["centred"] or flow[k + 1].lay["centred"]) \
+                and flow[k].lay["indent"] > 0.03 and (abs(flow[k].lay["indent"] - flow[k + 1].lay["indent"]) < 0.004
+                                                     or abs(flow[k].lay["indent"] - flow[k + 1].lay["indent"]) < 0.01
+                                                     and abs(flow[k].lay["gap"] - flow[k + 1].lay["gap"]) > 0.015):
+            aligned[k] = aligned[k + 1] = True
+    for b, a in zip(flow, aligned):
+        if a:
+            b.lay["centred"] = False
+    for b in flow:
+        if b.lay and listed(b, VERSE):
+            b.lay["centred"] = False
     cand = [verse_candidate(b) for b in flow]
     # a line that runs nearly to the edge of the column, between lines of verse, is verse too (up to two in a row)
     def line_like(b):
@@ -616,6 +632,23 @@ def mark_verse(blocks):
                 for g in range(gap):
                     cand[k + g] = True
                 break
+    # a poem set in one measure is in one size of type: a line or two the measures disagree on takes the poem's
+    k = 0
+    while k < len(flow):
+        if not cand[k] or not flow[k].lay:
+            k += 1
+            continue
+        m = k
+        while m + 1 < len(flow) and cand[m + 1] and flow[m + 1].lay and abs(flow[m + 1].lay["indent"] - flow[k].lay["indent"]) < 0.03:
+            m += 1
+        if m > k:
+            votes = {}
+            for b in flow[k:m + 1]:
+                votes[b.size] = votes.get(b.size, 0) + 1 + b.lay["samples"]
+            size = max(votes, key=votes.get)
+            for b in flow[k:m + 1]:
+                b.size = size
+        k = m + 1
     for b, c in zip(flow, cand):
         b.cand = c
     i = 0
