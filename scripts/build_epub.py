@@ -126,6 +126,20 @@ PROOFREADING = [
     (115, "for the kingdom of God's sake,", "for the kingdom of God's¶ sake,"),
     (115, "☿ Tries to enter", "§ Tries to enter"),
     (115, "\nMen with Cosmic Consciousness have generally", "\n¶ Men with Cosmic Consciousness have generally"),
+    (119, 'As he journeyed it came to pass that he drew nigh unto Damascus : and suddenly\n\nthere shone round about him a light out of heaven : and he fell upon the earth and\n\nheard a voice saying unto him, Saul, Saul, why persecutest thou wr? And he said,\n\nWho art thou, Lord? And he said, I am Jesus whom thou persecutest : but rise and\n\nenter into the city, and it shall be told thee what thou must do. And the men that jour-\n\nneyed with him stood speechless, hearing the voice, but beholding no man. And Saul\n\narose from the earth ; and when his eyes were opened, he saw nothing ; and they led\n\nhim by the hand into Damascus. And he was three days without sight, and did neither\n\neat nor drink.\n\n## The second account runs as follows [18 : 22 : 6–11]:\n\nAnd it came to pass, that as I made my journey, and drew nigh unto Damascus,\n\nabout noon, suddenly there shown from heaven a great light round about me. And I\n\nfell unto the ground, and heard a voice saying unto me, Saul, Saul, why persecutest\n\nthou me? And I answered, Who art thou, Lord? And he said unto me, I am Jesus\n\nof Qazarath, whom thou persecutest: And they that were with me beheld indeed the\n\nlight, but they heard not the voice of him that spake to me. And I said, What shall I\n\ndo, Lord? And the Lord said unto me, Arise, and go into Damascus. And there it\n\nshall be told thee of all things which are appointed for thee to do. And when I could not\n\nsee for the glory of that light, being led by the hand of them that were with me, I\n\ncame into Damascus.\n\n## And the third account [18 : 26 : 12–18] is as follows :\n\nAs I journeyed to Damascus with the authority and commission of the chief priests,\n\nat midday, O king, I saw on the way a light from heaven, above the brightness of the\n\nsun, shining round about me and them that journeyed with me. And when we were all\n\nfallen to the earth I heard a voice saying unto me in the Hebrew language, Saul,\n\nSaul, why persecutest thou me? It is hard for thee to kick against the goad. And I said,\n\nWho art thou, Lord! And the Lord said, I am Jesus whom thou persecutest. But arise\n\nand stand upon thy feet; for to this end have I appeared unto thee, to appoint thee a minister and a\n\nwitness both of the things wherein thou hast seen me, and of things wherein I will appear unto\n\nthee; delivering thee from the people and from the Gentiles, unto whom I send thee, to open their\n\neyes, that they may turn from darkness to light, and from the power of Satan unto God.',
+     'As he journeyed it came to pass that he drew nigh unto Damascus : and suddenly there shone round about him a light out of heaven : and he fell upon the earth and heard a voice saying unto him, \x17Saul, Saul, why persecutest thou me?\x18 And he said, Who art thou, Lord? And he said, \x17I am Jesus whom thou persecutest : but rise and enter into the city, and it shall be told thee what thou must do.\x18 And the men that journeyed with him stood speechless, hearing the voice, but beholding no man. And Saul arose from the earth ; and when his eyes were opened, he saw nothing ; and they led him by the hand into Damascus. And he was three days without sight, and did neither eat nor drink.\n\nThe second account runs as follows [18 : 22 : 6–11]:\n\nAnd it came to pass, that as I made my journey, and drew nigh unto Damascus, about noon, suddenly there shown from heaven a great light round about me. And I fell unto the ground, and heard a voice saying unto me, \x17Saul, Saul, why persecutest thou me?\x18 And I answered, Who art thou, Lord? And he said unto me, \x17I am Jesus of Nazareth, whom thou persecutest:\x18 And they that were with me beheld indeed the light, but they heard not the voice of him that spake to me. And I said, What shall I do, Lord? And the Lord said unto me, \x17Arise, and go into Damascus. And there it shall be told thee of all things which are appointed for thee to do.\x18 And when I could not see for the glory of that light, being led by the hand of them that were with me, I came into Damascus.\n\nAnd the third account [18 : 26 : 12–18] is as follows :\n\nAs I journeyed to Damascus with the authority and commission of the chief priests, at midday, O king, I saw on the way a light from heaven, above the brightness of the sun, shining round about me and them that journeyed with me. And when we were all fallen to the earth I heard a voice saying unto me in the Hebrew language, \x17Saul, Saul, why persecutest thou me? It is hard for thee to kick against the goad.\x18 And I said, Who art thou, Lord! And the Lord said, \x17I am Jesus whom thou persecutest. But arise and stand upon thy feet; for to this end have I appeared unto thee, to appoint thee a minister and a witness both of the things wherein thou hast seen me, and of things wherein I will appear unto thee; delivering thee from the people and from the Gentiles, unto whom I send thee, to open their eyes, that they may turn from darkness to light, and from the power of Satan unto God.\x18'),
+    (129, '“Read!” said',
+     '“\x17Read!\x18” said'),
+    (129, '“Read!” repeated the angel, “in the name',
+     '“\x17Read!\x18” repeated the angel, “\x17in the name'),
+    (129, 'he knew not.”',
+     'he knew not.\x18”'),
+    (129, 'announced : "Oh, Mohammed',
+     'announced : "\x17Oh, Mohammed'),
+    (129, 'Angel Gabriel!"',
+     'Angel Gabriel!\x18"'),
+    (295, 'living, palpitation, light, and light.\n\ntating light, the brightness of which out-\n\nshone the brightness of the sun. Its glow,\n\nwarmth and tenderness filling the universe.\n\nThat infinite ocean was the eternal love,\n\nthe soul of nature and all one endless\n\nsmile!\n\nOutshone the brightness of the sun: "Above\n\nthe brightness of the sun," says Paul. Mohammed\n\nsaw "a flood of light of such intolerable\n\nsplendor that he swooned away." Yepes was for\n\nsome days partially blinded by it. In Dante\'s\n\nexperience, "On a sudden, day seemed to be\n\nadded to day, as if He who is able had adorned\n\ndazzled by "Another sun ineffable and all the\n\n\n\nthe heaven with another sun;" and Whitman was dazzled by "Another sun ineffable, and all the orbs I knew, and brighter, unknown orbs."',
+     'living, palpitating light, the brightness of which outshone the brightness of the sun. Its glow, warmth and tenderness filling the universe. That infinite ocean was the eternal love, the soul of nature and all one endless smile!\n\nOutshone the brightness of the sun: "Above the brightness of the sun," says Paul. Mohammed saw "a flood of light of such intolerable splendor that he swooned away." Yepes was for some days partially blinded by it. In Dante\'s experience, "On a sudden, day seemed to be added to day, as if He who is able had adorned the heaven with another sun;" and Whitman was dazzled by "Another sun ineffable, and all the orbs I knew, and brighter, unknown orbs."'),
     (121, " can judge a (self conscious) man. *The merely self conscious man",
      " can judge a (self conscious) man.\n\n* The merely self conscious man"),
     (138, "\nThe desire for God leads", "\n§ The desire for God leads"),
@@ -137,6 +151,30 @@ PROOFREADING = [
     # p. 82: the voice from heaven, which the book sets in blackletter
     (106, "saying Thou art my beloved Son, in thee I am well pleased.",
      "saying \x17Thou art my beloved Son, in thee I am well pleased\x18."),
+    (15, 'Despite', 'Despine'),
+    (59, 'advertised', 'adverted'),
+    (148, 'are advertised to,', 'are adverted to,'),
+    (71, 'statues', 'statures'),
+    (73, "millennium's", 'millenniums'),
+    (80, 'millennium', 'millenniums'),
+    (29, 'millennium', 'millenniums'),
+    (77, 'divine', 'divinest'),
+    (95, 'internal', 'eternal'),
+    (161, 'bacifronoh', 'bacifironoh'),
+    (167, "imprisonment'd", 'imprison’d'),
+    (194, 'olfactoryes', 'olfactories'),
+    (200, 'of the abstractions,', 'of the abstractives,'),
+    (230, 'am mere', 'a mere'),
+    (270, 'doubtless', 'doubleness'),
+    (298, 'typical', 'typal'),
+    (312, 'religion despair—', 'religion despairs—'),
+    (312, 'cand', 'candid'),
+    (333, 'characterised', 'charactered'),
+    (78, 'regarrd', 'regard'),
+    (132, 'selt', 'self'),
+    (136, 'Seakespeare', 'Shakespeare'),
+    (33, 'accom- dated', 'accommodated'),
+    (33, 'ge- erally', 'generally'),
 ]
 
 # Passages to take out, from the first text to the second, both included
@@ -148,12 +186,53 @@ CUT = [
 
 # Misprints in the book, which the OCR silently corrected. The edition keeps them, as printed (see
 # proofreading/book-errors.md); set KEEP_MISPRINTS to False to print the corrected forms instead.
-KEEP_MISPRINTS = True
+KEEP_MISPRINTS = False
 MISPRINTS = [
+    (25, 'Cosmic Consciousness, then', 'Cosmic Conciousness, then'),
+    (19, 'Sutta. Translated from', 'Sutta. Translalated from'),
+    (29, 'millenniums', 'milleniums'),
+    (57, 'Knowledge', 'Knoweledge'),
+    (60, 'analogous', 'analagous'),
+    (78, 'occurred', 'occured'),
+    (88, 'Mahabharata', 'Mahabbharata'),
+    (95, 'eternal', 'enternal'),
+    (101, 'That new individual', 'That new individval'),
+    (103, 'the Sanskrit Parinirvâna', 'the Sanskirt Parinirvâna'),
+    (117, 'usually', 'usualy'),
+    (120, 'which utterances,', 'which utterences,'),
+    (125, 'already', 'alreads'),
+    (136, 'than', 'then'),
+    (140, 'honorable', 'hohorable'),
+    (155, '(especially the', '(epecially the'),
+    (188, 'ultimately', 'altimately'),
+    (197, 'toujours', 'toujour'),
+    (200, 'But', 'Bnt'),
+    (210, 'illumination', 'illlumination'),
+    (223, 'is only the', 'is onlly the'),
+    (244, 'complications', 'cemplications'),
+    (248, 'twilight', 'twlight'),
+    (253, 'philosophy', 'philsophy'),
+    (292, 'inevitable', 'ineviteble'),
+    (296, 'attempts', 'attemps'),
+    (297, 'impression', 'impresson'),
+    (301, 'the Biblical record', 'the Biblcal record'),
+    (303, 'weaknesses', 'weakenesses'),
+    (305, 'delirium', 'delirum'),
+    (306, 'shadow', 'shodow'),
+    (311, 'second experience (April', 'second experence (April'),
+    (327, 'the present, who', 'the pressent, who'),
+    (330, 'felt myself going', 'felt myselt going'),
+    (338, 'anesthesia', 'anesthesis'),
+    (78, 'regard', 'rega rd'),
+    (132, 'self', 'selt'),
+    (136, 'Shakespeare', 'Seakespeare'),
+    (33, 'accommodated', 'accomo-dated'),
 ]
 
 # Words the OCR hyphenated or joined wrongly
 WORD_FIXES = {
+    "receipts": "recepts",         # Romanes's word for a simple idea, which the OCR took for "receipts"
+    "pageination": "pagination", "plagination": "pagination", "paginaion": "pagination",
 }
 WORD_FIX = re.compile(r"\b(" + "|".join(re.escape(w) for w in WORD_FIXES) + r")\b", re.I) if WORD_FIXES else None
 

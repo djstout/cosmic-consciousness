@@ -25,7 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_epub import page_label  # noqa: E402
+from build_epub import page_label, MISPRINTS, KEEP_MISPRINTS  # noqa: E402
 import layout  # noqa: E402
 
 
@@ -177,6 +177,11 @@ def settled():
     if SETTLED.exists():
         for word, page in re.findall(r"Reading: `?([^`,|]+?)`?, p\. ([0-9ivx]+)", SETTLED.read_text(encoding="utf-8")):
             out.add((page, norm_word(word.strip())))
+    # the book's misprints the edition corrects: every word of the corrected form is settled on its page
+    if not KEEP_MISPRINTS:
+        for pdf, right, printed in MISPRINTS:
+            for w in set(re.findall(r"[\w’']+", right)) - set(re.findall(r"[\w’']+", printed)):
+                out.add((page_label(pdf), norm_word(w)))
     return out
 
 

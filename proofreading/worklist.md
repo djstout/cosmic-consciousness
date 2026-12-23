@@ -2,116 +2,31 @@
 
 Written by `scripts/find_ocr_errors.py`: the edition compared word by word with two other readings of the scan (the Internet Archive's OCR and Apple Vision). Check each against the scan. Fix the edition's mistakes in `PROOFREADING` in `scripts/build_epub.py`; record a reading that is right as printed in `proofreading/book-errors.md` as `Reading: word, p. N`.
 
-- Both readings disagree with the edition: **82**
-- Missing from the edition: **223**
-- Only in the edition: **796**
+- Both readings disagree with the edition: **0**
+- Missing from the edition: **217**
+- Only in the edition: **787**
 
-## Both readings disagree with the edition (82)
+## Both readings disagree with the edition (0)
 
-- p. x (scan 14): edition `pageination`, readings `pagination` — 32 34 part ii second **pageination** of vol i of 32
-- p. x (scan 14): edition `pageination`, readings `pagination` — life of jacob behmen separate **pageination** in vol i of 39
-- p. x (scan 14): edition `pageination`, readings `pagination` — day in the east separate **pageination** in vol i of 39
-- p. x (scan 14): edition `pageination`, readings `pagination` — threefold life of man separate **pageination** in vol ii of 39
-- p. x (scan 14): edition `paginaion`, readings `pagination` — 39 49 signatura rerum separate **paginaion** in vol iv of 39
-- p. xi (scan 15): edition `despite`, readings `despine` — 1852 cited 57 57 66 **despite** prosper psychologie naturelle f savy
-- p. xv (scan 19): edition `translated`, readings `translalated` — 163 maha parinibbanasutta **translated** from pali by t rhys
-- p. 1 (scan 25): edition `consciousness`, readings `conciousness` — body of the work cosmic **consciousness** then is a higher form
-- p. 5 (scan 29): edition `millennium`, readings `milleniums` — yet at that time many **millennium** in the future is surely
-- p. 11 (scan 35): edition `receipts`, readings `recepts` — which concepts are substituted for **receipts** increases the efficiency of the
-- p. 11 (scan 35): edition `receipts`, readings `recepts` — very complex mixture of percepts **receipts** and concepts
-- p. 12 (scan 36): edition `receipts`, readings `recepts` — his by means of cumbersome **receipts** the savage is in a
-- p. 13 (scan 37): edition `receipts`, readings `recepts` — made up of these and **receipts** the so called receptual mind
-- p. 13 (scan 37): edition `receipts`, readings `recepts` — mind made up of percepts **receipts** and concepts called sometimes the
-- p. 14 (scan 38): edition `acquisition`, readings `aquisition` — science of humanity since its **acquisition** of self consciousness so it
-- p. 28 (scan 52): edition `receipts`, readings `recepts` — stock of percepts and of **receipts** 134 193 otherwise he could
-- p. 31 (scan 55): edition `sufficiently`, readings `suffciently` — not proved in reference to **sufficiently** large numbers till we had
-- p. 33 (scan 57): edition `knowledge`, readings `knoweledge` — fragrance of the tree of **knowledge** as well as other trees
-- p. 35 (scan 59): edition `advertised`, readings `adverted` — the moral nature thus briefly **advertised** to that decides for each
-- p. 36 (scan 60): edition `analogous`, readings `analagous` — simple matter of growth strictly **analogous** to the unfolding of the
-- p. 38 (scan 62): edition `receipts`, readings `recepts` — possess in dreams are especially **receipts** as distinguished from our waking
-- p. 46 (scan 70): edition `1st`, readings `ist` — it will readily be granted **1st** that the race whose evolution
-- p. 47 (scan 71): edition `statues`, readings `statures` — we look men of all **statues** between these extremes we know
-- p. 49 (scan 73): edition `millennium's`, readings `millenniums` — mental faculties have for some **millennium's** last past developed with great
-- p. 53 (scan 77): edition `divine`, readings `divinest` — conception clothed in beauty and **divine** symmetry yet pined he not
-- p. 54 (scan 78): edition `occurred`, readings `occured` — the period at which it **occurred** iis with some degree of
-- p. 56 (scan 80): edition `millennium`, readings `millenniums` — hundreds in the last few **millennium** of those given above at
-- p. 64 (scan 88): edition `mahabharata`, readings `mahabbharata` — unquestionably illumined writer in the **mahabharata** the devotee whose happiness is
-- p. 71 (scan 95): edition `internal`, readings `enternal` — speaks the vision of the **internal** wheels of dante the knowledge
-- p. 77 (scan 101): edition `individual`, readings `individval` — will be transferred that new **individual** would consist of certain bodily
-- p. 79 (scan 103): edition `sanskrit`, readings `sanskirt` — the chinese version of the **sanskrit** parinirvana sutra has the following
-- p. 93 (scan 117): edition `usually`, readings `usualy` — at which the cosmic sense **usually** shows itself sutherland 171 137
-- p. 96 (scan 120): edition `utterances`, readings `utterences` — of the cosmic sense which **utterances** did they stand alone would
-- p. 98 (scan 122): edition `i`, readings `1` — garden a little money as **i** rendezvous with my poems a
-- p. 101 (scan 125): edition `already`, readings `alreads` — my retirement i am weary **already** of this prisonhouse the body
-- p. 105 (scan 129): edition `ray`, readings `rap` — sheds on his soul the **ray** of knowledge and teaches him
-- p. 105 (scan 129): edition `him`, readings `bim` — ray of knowledge and teaches **him** what before he knew not
-- p. 108 (scan 132): edition `merely`, readings `multiplying` — adornment and insignificance of the **merely** selt conscious life something to
-- p. 108 (scan 132): edition `selt`, readings `of` — and insignificance of the merely **selt** conscious life something to boast
-- p. 108 (scan 132): edition `conscious`, readings `children` — insignificance of the merely selt **conscious** life something to boast of
-- p. 108 (scan 132): edition `life`, readings `is` — of the merely selt conscious **life** something to boast of amongst
-- p. 112 (scan 136): edition `than`, readings `then` — place to a greater work **than** to be begun that the
-- p. 112 (scan 136): edition `i`, readings `1` — thee myself that for myself **i** praise of seakespeare 176 62
-- p. 116 (scan 140): edition `honorable`, readings `hohorable` — not have failed to be **honorable** and noble at first he
-- p. 124 (scan 148): edition `advertised`, readings `adverted` — soul produce whenever they are **advertised** to the divine effects of
-- p. 131 (scan 155): edition `especially`, readings `epecially` — his intellect and moral nature **especially** the latter such as belong
-- p. 137 (scan 161): edition `bacifronoh`, readings `bacifironoh` — you are told you get **bacifronoh** from these letters it is
-- p. 143 (scan 167): edition `imprisonment'd`, readings `imprison'd` — blest by new unfolding his **imprisonment'd** pride blessed are you whose
-- p. 147 (scan 171): edition `iago`, readings `lago` — acts of regan goneril edmund **iago** etc and does not a
-- p. 164 (scan 188): edition `ultimately`, readings `altimately` — illumination by which we can **ultimately** see things as they are
-- p. 170 (scan 194): edition `olfactoryes`, readings `olfactories` — the soup would reach his **olfactoryes** then he would toss back
-- p. 173 (scan 197): edition `toujours`, readings `toujour` — en est apre est presvue **toujours** denuee de grace 143 568
-- p. 176 (scan 200): edition `abstractions`, readings `abstractives` — from the kingdom of the **abstractions** in whom instinctivity mixes with
-- p. 176 (scan 200): edition `but`, readings `bnt` — and often terribly startling jump **but** that the conditions may not
-- p. 176 (scan 200): edition `cosmic`, readings `cos` — what we know him with **cosmic** as says dante even as
-- p. 186 (scan 210): edition `illumination`, readings `illlumination` — the moment when he attained **illumination** and again towards the end
-- p. 199 (scan 223): edition `only`, readings `onlly` — ordinary sense of sound is **only** the first novitiate and initiation
-- p. 206 (scan 230): edition `am`, readings `a` — on to my paper i **am** mere witness but agitated with
-- p. 220 (scan 244): edition `complications`, readings `cemplications` — sharp points and unravel the **complications** of things he will attemper
-- p. 224 (scan 248): edition `twilight`, readings `twlight` — are like bats in the **twilight** the less light there is
-- p. 229 (scan 253): edition `philosophy`, readings `philsophy` — was the founder of modern **philosophy** 133 372 it will not
-- p. 234 (scan 258): edition `blood`, readings `bloodre` — less than a drachm of **blood** remains in me that does
-- p. 234 (scan 258): edition `remains`, readings `mains` — than a drachm of blood **remains** in me that does not
-- p. 246 (scan 270): edition `doubtless`, readings `doubleness` — am sensible of a certain **doubtless** by which i can stand
-- p. 268 (scan 292): edition `inevitable`, readings `ineviteble` — the current religion churches are **inevitable** and doubtless indispensable on the
-- p. 271 (scan 295): edition `palpitation`, readings `palpitating` — became an ocean of living **palpitation** light and light tating light
-- p. 272 (scan 296): edition `attempts`, readings `attemps` — that they were symbols the **attempts** of man to give expression
-- p. 273 (scan 297): edition `impression`, readings `impresson` — appearance made such a deep **impression** on me that i shall
-- p. 274 (scan 298): edition `typical`, readings `typal` — of the past and the **typical** form of the new race
-- p. 277 (scan 301): edition `biblical`, readings `biblcal` — beloved science geology and the **biblical** record but i had to
-- p. 279 (scan 303): edition `weaknesses`, readings `weakenesses` — was not without faults or **weaknesses** either she had good qualities
-- p. 281 (scan 305): edition `delirium`, readings `delirum` — position every night in the **delirium** of her illness she felt
-- p. 282 (scan 306): edition `shadow`, readings `shodow` — she advanced further into the **shadow** of our inevitable parting and
-- p. 284 (scan 308): edition `pioneer`, readings `pionee` — went to kansas as a **pioneer** was a herder a homesteader
-- p. 286 (scan 310): edition `significant`, readings `significent` — interest but perhaps the most **significant** thing about it is the
-- p. 287 (scan 311): edition `experience`, readings `experence` — the occasion of my second **experience** april 1891 which was not
-- p. 288 (scan 312): edition `despair`, readings `despairs` — i saw that no religion **despair** that all religion before it
-- p. 288 (scan 312): edition `cand`, readings `candid` — egotism but they are simply **cand** i am not measuring myself
-- p. 303 (scan 327): edition `present`, readings `pressent` — the past or in the **present** who is or was either
-- p. 306 (scan 330): edition `myself`, readings `myselt` — moments and i then felt **myself** going from it higher and
-- p. 309 (scan 333): edition `characterised`, readings `charactered` — of many races of variously **characterised** self conscious men so it
-- p. 314 (scan 338): edition `anesthesia`, readings `anesthesis` — a patient who said after **anesthesia** i thought i had got
+_None._
 
-## Missing from the edition (223)
+## Missing from the edition (217)
 
 - p. vii (scan 11): readings have `notice` before —  **it** will be observed that this
 - p. ix (scan 13): readings have `list of of the works quoted and referred to in this volume` before —  **reference** numbers in brackets in the
 - p. xi (scan 15): readings have `xi` before —  **55** cyclopedia of biography edited by
 - p. xii (scan 16): readings have `xii` before —  **82a** mohammedanism in vol xvi of
-- p. xii (scan 16): readings have `pagination` before — 100 preface to 97 separate **plagination** cited 317 101 ireland w
 - p. xii (scan 16): readings have `iioa` before — preface to 109 separate pagination **cited** 60 110a lloyd j william
 - p. xiii (scan 17): readings have `xiii` before —  **111** longfellow h w translation of
 - p. xiv (scan 18): readings have `xiv` before —  **133a** phelps elizabeth stuart the story
 - p. xv (scan 19): readings have `xv` before —  **163** maha parinibbanasutta translated from pali
 - p. xvi (scan 20): readings have `xvi` before —  **187** tyner paul the living christ
 - p. 1 (scan 25): readings have `first words` before —  **i** what is cosmic consciousness the
-- p. 9 (scan 33): readings have `accomodated` before — they collected together could be **accom** dated all at one time
-- p. 9 (scan 33): readings have `generally` before — taoism and buddhism and speaking **ge** erally have created through religion
 - p. 11 (scan 35): readings have `first words` before —  **recept** the name that is the
 - p. 17 (scan 41): readings have `evolution and devolution chapter to self consciousness` before —  **it** will be necessary in the
 - p. 19 (scan 43): readings have `the plane of self consciousness and in the first place it would be well to get firm hold of the meaning of the words self consciousness upon the definition of which an excellent writer and most competent thinker has these remarks self con` before — (end of page)
 - p. 45 (scan 69): readings have `devolution` before —  **as** in the evolution of an
 - p. 51 (scan 75): readings have `from self to cosmic consciousness` before —  **i** as the faculties referred to
-- p. 54 (scan 78): readings have `rega rd` before — are the facts in his **regarrd** as to the coming of
 - p. 69 (scan 93): readings have `instances of cosmic consciousness chapter gautama the buddha` before —  **it** is not of course intended
 - p. 71 (scan 95): readings have `to how to make one twain` before — own heart the hearts of **other** beings and of other men
 - p. 71 (scan 95): readings have `understand all minds the passionate the` before — and of other men to **under** stand all minds the passionate
@@ -171,8 +86,8 @@ Written by `scripts/find_ocr_errors.py`: the edition compared word by word with 
 - p. 108 (scan 132): readings have `nearly all of those who have illumination that day` before — shout in truth that is **the** day of coming forth 153
 - p. 108 (scan 132): readings have `definiteness` before — entrance to immortality eternity the **suddenness** and unexpectedness of the oncoming
 - p. 108 (scan 132): readings have `insignificance of the merely conscious life` before — of this world is but **a** sport and a play and
-- p. 108 (scan 132): readings have `something to boast` before — play and an adornment and **insignificance** of the merely selt conscious
-- p. 108 (scan 132): readings have `amongst yourselves and` before — an adornment and insignificance of **the** merely selt conscious life something
+- p. 108 (scan 132): readings have `something to boast` before — play and an adornment and **insignificance** of the merely self conscious
+- p. 108 (scan 132): readings have `amongst yourselves and` before — an adornment and insignificance of **the** merely self conscious life something
 - p. 109 (scan 133): readings have `dante` before —  **born** 1265 died 1321 balzac 9
 - p. 113 (scan 137): readings have `beatrice the cosmic sense says to dante thou shalt be with me without end beatrice says to thou thyself` before — tongue of whitman 193 75 **dante** enters into equality with jesus
 - p. 113 (scan 137): readings have `paul heard unspeakable words and thing` before — glory of him who moves **everything** penetrates through the universe and
@@ -298,8 +213,6 @@ Written by `scripts/find_ocr_errors.py`: the edition compared word by word with 
 - p. 271 (scan 295): readings have `discontent in presence of that serene` before — childish now seemed petulance and **dis** content in presence of that
 - p. 271 (scan 295): readings have `suffering is the price which must` before — learned the grand lesson that **suffer** ing is the price which
 - p. 271 (scan 295): readings have `mysterious way we are refined and` before — worth having that in some **my** sterious way we are refined
-- p. 271 (scan 295): readings have `the brightness of which the` before — ocean of living palpitation light **and** light tating light the brightness
-- p. 271 (scan 295): readings have `the heaven with another sun and whitman was` before — who is able had adorned **dazzled** by another sun ineffable and
 - p. 272 (scan 296): readings have `that fitted every tired spot so that` before — me in the open air **though** i was distinctly conscious of
 - p. 272 (scan 296): readings have `resistance or obstruction to movement and` before — there was not the least **resist** ance or obstruction to movement
 - p. 272 (scan 296): readings have `the sense of immortality eternal life which` before — the consciousness of completeness and **permanence** in myself is one with
@@ -317,7 +230,7 @@ Written by `scripts/find_ocr_errors.py`: the edition compared word by word with 
 - p. 304 (scan 328): readings have `imnatural movement existed no longer pulses` before — duties i give as living **impulses** shall i give the heart's
 - p. 304 (scan 328): readings have `higher power had displaced and occupied` before — heart's action as a duty **193** 190 its room i even
 
-## Only in the edition (796)
+## Only in the edition (787)
 
 - p. ix (scan 13): `cited` — wagon chapman hall london 1888 **cited** 44 2 arena the boston
 - p. ix (scan 13): `cited` — the boston mass february 1893 **cited** 75 3 atlantic monthly october
@@ -362,7 +275,7 @@ Written by `scripts/find_ocr_errors.py`: the edition compared word by word with 
 - p. xi (scan 15): `cited` — 1894 60a conservator may 1894 **cited** 290 61 carpenter edward towards
 - p. xi (scan 15): `cited` — t fisher unwin london 1892 **cited** 108 208 208 209 62
 - p. xi (scan 15): `cited` — cromwell vol xvii of 59 **cited** 310 65 comte auguste catechisme
-- p. xi (scan 15): `cited` — auguste catechisme positiviste paris 1852 **cited** 57 57 66 despite prosper
+- p. xi (scan 15): `cited` — auguste catechisme positiviste paris 1852 **cited** 57 57 66 despine prosper
 - p. xi (scan 15): `cited` — in two volumes vol ii **cited** 45 45 45 68 dante
 - p. xi (scan 15): `cited` — date 70 introduction to 69 **cited** 129 71 dante purgatory same
 - p. xi (scan 15): `cited` — same translator publisher and date **cited** 111 111 112 113 113
@@ -387,8 +300,7 @@ Written by `scripts/find_ocr_errors.py`: the edition compared word by word with 
 - p. xii (scan 16): `cited` — hachette et cie paris 1880 **cited** 57 97 hartman franz the
 - p. xii (scan 16): `cited` — trench trubner co london 1891 **cited** 64 70 100 100 124
 - p. xii (scan 16): `cited` — arthur life of las casas **cited** 115 115 115 99 holmes
-- p. xii (scan 16): `plagination` — 100 preface to 97 separate **plagination** cited 317 101 ireland w
-- p. xii (scan 16): `cited` — preface to 97 separate plagination **cited** 317 101 ireland w w
+- p. xii (scan 16): `cited` — preface to 97 separate pagination **cited** 317 101 ireland w w
 - p. xii (scan 16): `cited` — mohammed bell daldy london 1869 **cited** 105 103 in re walt
 - p. xii (scan 16): `cited` — harned david mckay philadelphia 1893 **cited** 51 313 104 finney charles
 - p. xii (scan 16): `cited` — autobiography hodder stoughton london 1892 **cited** 238 105 jefferies richard the
@@ -475,12 +387,7 @@ Written by `scripts/find_ocr_errors.py`: the edition compared word by word with 
 - p. xvi (scan 20): `cited` — in vol ii of 202 **cited** 126 126 126 206 the
 - p. xvi (scan 20): `cited` — in vol ii of 202 **cited** 83 123 123 126 126
 - p. xvi (scan 20): `cited` — in vol ii of 202 **cited** 127
-- p. 9 (scan 33): `accom` — they collected together could be **accom** dated all at one time
-- p. 9 (scan 33): `dated` — collected together could be accom **dated** all at one time in
-- p. 9 (scan 33): `ge` — taoism and buddhism and speaking **ge** erally have created through religion
-- p. 9 (scan 33): `erally` — and buddhism and speaking ge **erally** have created through religion and
 - p. 36 (scan 60): `91f` — mythical aborham or abraham 137 **91f** these tribes being themselves a
-- p. 54 (scan 78): `regarrd` — are the facts in his **regarrd** as to the coming of
 - p. 71 (scan 95): `v` — and order of edward carpenter **v** again in the akankheyyasutta 161
 - p. 71 (scan 95): `gautama's` — cause a man to become **gautama's** words beloved popular respected among
 - p. 71 (scan 95): `words` — a man to become gautama's **words** beloved popular respected among his
@@ -634,7 +541,7 @@ Written by `scripts/find_ocr_errors.py`: the edition compared word by word with 
 - p. 108 (scan 132): `noted` — oncoming of cosmic consciousness is **noted** in the writings of nearly
 - p. 108 (scan 132): `in` — of cosmic consciousness is noted **in** the writings of nearly all
 - p. 108 (scan 132): `de` — that day the day of **de** liverance shall come to you
-- p. 108 (scan 132): `insignificance` — play and an adornment and **insignificance** of the merely selt conscious
+- p. 108 (scan 132): `insignificance` — play and an adornment and **insignificance** of the merely self conscious
 - p. 110 (scan 134): `this` — that the vision of the **this** is of course necessarily true
 - p. 110 (scan 134): `is` — the vision of the this **is** of course necessarily true of
 - p. 110 (scan 134): `of` — vision of the this is **of** course necessarily true of every
@@ -1025,9 +932,6 @@ Written by `scripts/find_ocr_errors.py`: the edition compared word by word with 
 - p. 271 (scan 295): `all` — to us with tenderest love **all** is well that which i
 - p. 271 (scan 295): `is` — us with tenderest love all **is** well that which i was
 - p. 271 (scan 295): `well` — with tenderest love all is **well** that which i was seeing
-- p. 271 (scan 295): `and` — ocean of living palpitation light **and** light tating light the brightness
-- p. 271 (scan 295): `light` — of living palpitation light and **light** tating light the brightness of
-- p. 271 (scan 295): `tating` — living palpitation light and light **tating** light the brightness of which
 - p. 272 (scan 296): `followed` — very decided and peculiar effect **followed** the phenomena above described that
 - p. 272 (scan 296): `the` — decided and peculiar effect followed **the** phenomena above described that of
 - p. 272 (scan 296): `phenomena` — and peculiar effect followed the **phenomena** above described that of being
