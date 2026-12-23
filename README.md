@@ -32,7 +32,7 @@ rebuilds it from a scan of the 1905 printing, so you can read it comfortably on 
 | File | Description |
 |---|---|
 | [**EPUB**](https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: footnotes pop up, and every reference to the List of Works is a link. |
-| [**PDF**](https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf) | For a computer, or for printing: 475 pages at 6 × 9 inches, with every link working. |
+| [**PDF**](https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf) | For a computer, or for printing: 476 pages at 6 × 9 inches, with every link working. |
 
 ### The original book
 
