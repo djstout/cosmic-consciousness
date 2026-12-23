@@ -154,6 +154,7 @@ PROOFREADING = [
     (15, 'Despite', 'Despine'),
     (59, 'advertised', 'adverted'),
     (148, 'are advertised to,', 'are adverted to,'),
+    (148, 'are advertised to: Compare', 'are adverted to: Compare'),
     (71, 'statues', 'statures'),
     (73, "millennium's", 'millenniums'),
     (80, 'millennium', 'millenniums'),
@@ -287,6 +288,9 @@ PROOFREADING = [
      "Christ* Fourteen years ago (whether in the body I know not or whether out of the\n\nbody I know not; God knoweth) "
      "such a one caught up even to the third heaven. And\n\nI know such a man (whether in the body or apart from the body "
      "I know not; God\n\nknoweth)"),
+    # the comment on "when out of doors", which the OCR ran into the middle of a sentence
+    (296, 'so that When out of doors: So Carpenter [56] tells us that in transcribing the thoughts and emotions of the Cosmic Sense he found it “necessary to write in the open air,” for he says: “What I sought to convey refused itself from me within doors.” So also the Cosmic Sense, speaking through Whitman, says [193:75]: “I will never translate myself at all only to him or to her who privately stays with me in the open air.”\n\n\n\nthough', 'so that though'),
+    (296, 'To something outside myself?\n\n', 'To something outside myself?\n\nWhen out of doors: So Carpenter [56] tells us that in transcribing the thoughts and emotions of the Cosmic Sense he found it “necessary to write in the open air,” for he says: “What I sought to convey refused itself from me within doors.” So also the Cosmic Sense, speaking through Whitman, says [193:75]: “I will never translate myself at all only to him or to her who privately stays with me in the open air.”\n\n'),
     (187, "There exist in that eternal world we see", "There exist in that eternal world the permanent realities of "
      "everything which we see"),
     (242, "I alone am dull and confused. I seem to be\n", "I alone am dull and confused. I seem to be\n\n\x10S“Behold "

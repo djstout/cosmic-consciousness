@@ -3,15 +3,15 @@
 Written by `scripts/find_ocr_errors.py`: the edition compared word by word with two other readings of the scan (the Internet Archive's OCR and Apple Vision). Check each against the scan. Fix the edition's mistakes in `PROOFREADING` in `scripts/build_epub.py`; record a reading that is right as printed in `proofreading/book-errors.md` as `Reading: word, p. N`.
 
 - Both readings disagree with the edition: **0**
-- Missing from the edition: **98**
-- Only in the edition: **682**
+- Missing from the edition: **94**
+- Only in the edition: **681**
 - Words in another order (both readings have them elsewhere on the page; not listed): 658
 
 ## Both readings disagree with the edition (0)
 
 _None._
 
-## Missing from the edition (98)
+## Missing from the edition (94)
 
 - p. vii (scan 11): readings have `notice` before —  **it** will be observed that this
 - p. ix (scan 13): readings have `list of of the works quoted and referred to in this volume` before —  **reference** numbers in brackets in the
@@ -36,9 +36,6 @@ _None._
 - p. 89 (scan 113): readings have `condemned themselves for they said go` before — son go work today in **the** vineyard and he answered and
 - p. 89 (scan 113): readings have `the vineyard and he answered and said he and and he the and said and he answered and said` before — for they said i go **sir** and went not while the
 - p. 90 (scan 114): readings have `man is endowed with self consciousness and must make the most possible of it before he can rise above it or in other words and to convert the proposition into truism man must reach the top of the mental stratum called self consciousness before he can pass into the superimposed stratum called cosmic consciousness jesus in the parable says god has given to each man the self conscious faculties in varying measure whether he any given individual shall pass beyond self consciousness into the kingdom of heaven cosmic consciousness depends not so much upon the measure of these faculties as upon the use made of them that there is much truth in this proposition is certain if on the other hand the cultivation of these faculties is neglected the man remains hopelessly on the self conscious plane there has been is and always will be weeping and gnashing of teeth` before — five talents came and brought **other** five talents saying lord thou
-- p. 96 (scan 120): readings have `or whether out of the body know not` before — the body i know not **god** knoweth such a one i
-- p. 96 (scan 120): readings have `caught up even to the third heaven and` before — god knoweth such a one **i** know such a man whether
-- p. 96 (scan 120): readings have `or apart from the body know not god` before — man whether in the body **knoweth** how that he was caught
 - p. 96 (scan 120): readings have `to cosmic consciousness` before — that are alive that are **left** unto the coming of the
 - p. 97 (scan 121): readings have `the merely self conscious man cannot be the the` before — we have the mind of **christ** and i brethren could not
 - p. 97 (scan 121): readings have `but he that has the cosmic sense being nal` before — unto spiritual but as unto **carnal** as unto babes in christ
@@ -65,7 +62,6 @@ _None._
 - p. 121 (scan 145): readings have `of and of and of of and of of cosmic consciousness of it cosmic and of of cosmic consciousness method of attainment of cosmic consciousness and general description of it` before — on the true way or **to** speak more correctly to pass
 - p. 122 (scan 146): readings have `consciousupon it and preserving to it` before — and the life of cosmic **consciousness** does not always communicate the
 - p. 124 (scan 148): readings have `to to to to to its will not be obedient to its organs become dumb man` before — relates to the creator the **other** to creatures and though both
-- p. 124 (scan 148): readings have `adverted to the divine effects of love sweetness the of are to the to whenever they are adverted` before — 8 18 whenever they are **advertised** to compare bacon so am
 - p. 127 (scan 151): readings have `summary in the case of` before — understanding all science transcending 208 **624** 5 summary a in the
 - p. 134 (scan 158): readings have `cosmic sense it does not seem very` before — since it marks the distinction **so** truly it cannot be that
 - p. 142 (scan 166): readings have `with with` before — sonnet xxxiii refers to the **intermittent** character of illumination which holds
@@ -112,7 +108,7 @@ _None._
 - p. 304 (scan 328): readings have `what others give as duties give as living imnatural` before — appeared as though all such **natural** movement existed no longer a
 - p. 304 (scan 328): readings have `pulses shall give the action as duty` before — movement existed no longer a **higher** power had displaced and occupied
 
-## Only in the edition (682)
+## Only in the edition (681)
 
 - p. xvi (scan 20): `first` — in vol ii of 202 **first** words
 - p. xvi (scan 20): `words` — vol ii of 202 first **words** 
@@ -260,7 +256,6 @@ _None._
 - p. 122 (scan 146): `presence` — preserving to it by his **presence** its natural being yet for
 - p. 122 (scan 146): `consciousness` — and the life of cosmic **consciousness** does not always communicate the
 - p. 123 (scan 147): `experience` — words this is the universal **experience** so whitman tells us as
-- p. 124 (scan 148): `advertised` — 8 18 whenever they are **advertised** to compare bacon so am
 - p. 124 (scan 148): `he` — to his sweet uplocked treasure **he** tells of the passage from
 - p. 124 (scan 148): `tells` — his sweet uplocked treasure he **tells** of the passage from self
 - p. 124 (scan 148): `of` — sweet uplocked treasure he tells **of** the passage from self consciousness

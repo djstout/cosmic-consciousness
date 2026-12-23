@@ -2,7 +2,7 @@
 
 Written by `scripts/find_italics.py` from the slant of each word on the scan (`scripts/read_slant.py`). The build sets each phrase in italics: the given occurrence of that text on that scan page. Mark a wrong row `drop` in the last column, and add a missed one marked `keep`: a rerun remembers both.
 
-202 phrases.
+246 phrases.
 
 ## Phrases
 
@@ -77,6 +77,14 @@ Written by `scripts/find_italics.py` from the slant of each word on the scan (`s
 | 137 | 1 | but they do cease to guide us | |
 | 143 | 1 | Glory be to God | |
 | 143 | 1 | Lord, into thy hands I commend my soul | |
+| 145 | 1 | all ways at the same time | |
+| 148 | 1 | Whenever they are adverted to | |
+| 148 | 1 | whenever they are adverted to | |
+| 151 | 1 | sense of the essence of God | |
+| 151 | 2 | peace | |
+| 153 | 1 | intention | |
+| 159 | 1 | and always from the same point of view | |
+| 162 | 1 | Somebody | |
 | 166 | 1 | his own writings | |
 | 167 | 1 | second existence | |
 | 168 | 1 | one that is born of the spirit | |
@@ -111,6 +119,24 @@ Written by `scripts/find_italics.py` from the slant of each word on the scan (`s
 | 201 | 1 | et verbo caro factum | |
 | 201 | 1 | natural | |
 | 201 | 1 | not | |
+| 211 | 1 | Man | |
+| 211 | 1 | Titan | |
+| 211 | 1 | immediately | |
+| 212 | 1 | it held his feet | |
+| 213 | 1 | Self | |
+| 213 | 1 | interior consciousness | |
+| 213 | 1 | whence? whither | |
+| 214 | 1 | All | |
+| 214 | 1 | Nature | |
+| 214 | 1 | life | |
+| 214 | 2 | All | |
+| 215 | 2 | not | |
+| 218 | 1 | knowledge | |
+| 218 | 1 | sees | |
+| 220 | 1 | widened from the inside | |
+| 221 | 2 | one | |
+| 221 | 3 | common | |
+| 222 | 1 | you become | |
 | 223 | 1 | as they are | |
 | 223 | 1 | is known for the moment | |
 | 230 | 1 | interior | |
@@ -128,7 +154,13 @@ Written by `scripts/find_italics.py` from the slant of each word on the scan (`s
 | 257 | 1 | religion is a good one; you need not look for another, nor doubt that you may be saved in it provided while you apply yourself to piety you live at the same time a peaceable and quiet life | |
 | 258 | 1 | sight | |
 | 258 | 2 | knowledge | |
-| 261 | 1 | Charles G. Finney | |
+| 261 | 1 | Charles G. Finney | drop |
+| 265 | 1 | him | |
+| 266 | 1 | the single syllable | |
+| 272 | 1 | best | |
+| 272 | 1 | knowledge | |
+| 273 | 1 | actual knowledge | |
+| 281 | 1 | before | |
 | 286 | 1 | and body, too | |
 | 286 | 1 | marvelous | |
 | 287 | 1 | and that he knows it | |
@@ -150,8 +182,10 @@ Written by `scripts/find_italics.py` from the slant of each word on the scan (`s
 | 295 | 1 | shadowy unreality | |
 | 295 | 2 | Every longing of the heart was satisfied | |
 | 295 | 2 | every | |
-| 296 | 1 | When out of doors | |
+| 296 | 1 | When out of doors | keep |
+| 296 | 1 | centred | |
 | 296 | 1 | deep within me | |
+| 296 | 1 | every tired spot | |
 | 296 | 1 | majesty | |
 | 296 | 1 | more room | |
 | 296 | 1 | must | |
@@ -210,6 +244,16 @@ Written by `scripts/find_italics.py` from the slant of each word on the scan (`s
 | 320 | 1 | religion | |
 | 325 | 1 | harmony | |
 | 325 | 1 | seeing inwardly | |
+| 327 | 1 | summer | |
+| 327 | 1 | thirty-third | |
+| 331 | 4 | not | |
+| 331 | 5 | not | |
+| 332 | 8 | not | |
+| 338 | 1 | I thought I had got at the bottom of the | |
+| 339 | 1 | I cannot describe the ecstasy I felt | |
+| 339 | 1 | Life and death seemed mere names | |
+| 339 | 1 | secrets of nature | |
+| 339 | 1 | you will never sin and weep and wail in madness any more | |
 
 ## Whole paragraphs
 
