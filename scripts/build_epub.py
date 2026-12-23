@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Reader's Edition EPUB of *Cosmic Consciousness* (Richard Maurice Bucke; the 1905 printing of the 1901 edition).
+"""Build the Anamnesis Edition EPUB of *Cosmic Consciousness* (Richard Maurice Bucke; the 1905 printing of the 1901 edition).
 
     python3 scripts/build_epub.py      # writes build/Cosmic Consciousness.epub
 
@@ -31,8 +31,8 @@ CSS = Path(__file__).resolve().parent / "book.css"
 OUT = ROOT / "build" / "Cosmic Consciousness.epub"
 BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "reader-edition/cosmic-consciousness/1905"))
 
-# The Reader's Edition: its number (raise it for each release) and who prepared it
-EDITION, EDITION_YEAR, EDITOR = "1.0", "2026", "Daniel Stout II"
+# The Anamnesis Edition: its number (raise it for each release) and who prepared it
+EDITION, EDITION_YEAR, EDITOR = "1.1", "2026", "Daniel Stout II"
 REPO = "https://github.com/djstout/cosmic-consciousness"
 
 
@@ -1582,7 +1582,7 @@ def header(h1, kicker=None):
 
 def title_page():
     return page_doc("Cosmic Consciousness", f"""<div class="title-page" epub:type="titlepage">{front_marks(5, 6, 9)}
-  <p class="edition-tag">1905 · Reader’s Edition</p>
+  <p class="edition-tag">1905 · Anamnesis Edition</p>
   <h1 class="book-title">Cosmic<br/>Consciousness</h1>
   <p class="book-subtitle">A Study in the Evolution of the Human Mind</p>
   <hr class="ornament-rule"/>
@@ -1590,7 +1590,7 @@ def title_page():
   <p class="book-author">Richard Maurice Bucke, M.D.</p>
   <p class="title-epigraph">“Verily, verily I say unto thee, except a man be born anew<br/>he cannot see the kingdom of God.”</p>
   <p class="colophon-small">Philadelphia: Innes &amp; Sons · 1905 Edition</p>
-  <p class="colophon-small">Reader’s Edition {EDITION} · Prepared by {EDITOR}</p>
+  <p class="colophon-small">Anamnesis Edition {EDITION} · Prepared by {EDITOR}</p>
   <p class="colophon-note">{front_marks(10)}Copyright, 1901, by Innes &amp; Sons. All rights reserved.</p>
 </div>""")
 
@@ -1733,7 +1733,7 @@ def contents_page(sections):
                     f'<span class="toc-pg">p. {s.start}</span></li>')
         if k + 1 == len(sections) or sections[k + 1].part != s.part:
             rows.append("</ul>")
-    rows.append('<h2 class="toc-group">Reader’s Edition</h2><ul class="toc-list">'
+    rows.append('<h2 class="toc-group">Anamnesis Edition</h2><ul class="toc-list">'
                 '<li><a href="about.xhtml">About This Edition</a></li></ul>')
     rows.append(front_marks(22))
     return page_doc("Contents", header("Contents") + "\n".join(rows))
@@ -1782,7 +1782,7 @@ def nav_doc(sections, page_targets):
 
 def edition_credit():
     return (f'<h2 class="section-heading">This Edition</h2>'
-            f'<p class="first">Reader’s Edition {EDITION}, {EDITION_YEAR}. Prepared by {EDITOR}.</p>'
+            f'<p class="first">Anamnesis Edition {EDITION}, {EDITION_YEAR}. Prepared by {EDITOR}.</p>'
             f'<p>The latest version, the scan it was made from and the scripts that build it are at '
             f'<a href="{REPO}">{REPO.removeprefix("https://")}</a>, where you can also report a mistake.</p>')
 
@@ -1818,7 +1818,7 @@ def opf(files, images):
 <meta refines="#editor" property="role" scheme="marc:relators">edt</meta>
 <dc:language>en</dc:language>
 <dc:date>1905</dc:date>
-<dc:publisher>Reader's Edition</dc:publisher>
+<dc:publisher>Anamnesis Edition</dc:publisher>
 <dc:description>A Study in the Evolution of the Human Mind. The 1905 printing (Philadelphia: Innes &amp; Sons) of the 1901 first edition, rebuilt from a scan, keeping its three sizes of type and its page numbers, with its references linked to its list of works.</dc:description>
 <dc:source>https://archive.org/details/cosmicconsciousn01buck</dc:source>
 <meta property="dcterms:modified">{modified}</meta>

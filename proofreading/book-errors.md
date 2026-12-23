@@ -5,7 +5,7 @@ Archive's copy of the 1905 first edition).
 
 ## Corrected
 
-Misprints in the 1905 edition. The Reader's Edition corrects obvious typographical errors, and lists every one here so
+Misprints in the 1905 edition. The Anamnesis Edition corrects obvious typographical errors, and lists every one here so
 that the book's own text can be recovered. The OCR had corrected most of them without saying so. `MISPRINTS` in
 `scripts/build_epub.py` records them, and setting `KEEP_MISPRINTS` to `True` there prints them as the book has them.
 (The note on p. 234 is retyped in `DROPPED_FOOTNOTES`, so its misprint has to be put back there by hand.) Many of

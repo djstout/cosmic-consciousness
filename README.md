@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="artwork/cover.jpg" alt="Cover of the Reader's Edition: Cosmic Consciousness, by Richard Maurice Bucke, 1905" width="260">
+  <img src="artwork/cover.jpg" alt="Cover of the Anamnesis Edition: Cosmic Consciousness, by Richard Maurice Bucke, 1905" width="260">
 </p>
 
 <h1 align="center">Cosmic Consciousness</h1>
@@ -7,12 +7,12 @@
 <p align="center">
   <em>A Study in the Evolution of the Human Mind, by Richard Maurice Bucke<br>
   1905 edition (Philadelphia: Innes &amp; Sons), printed from the plates of the first edition of 1901</em><br>
-  A Reader's Edition for phones, e-readers and print
+  An Anamnesis Edition for phones, e-readers and print
 </p>
 
 <p align="center">
-  <a href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.epub"><b>Reader's Edition EPUB</b></a> ·
-  <a href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf"><b>Reader's Edition PDF</b></a><br>
+  <a href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.epub"><b>Anamnesis Edition EPUB</b></a> ·
+  <a href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf"><b>Anamnesis Edition PDF</b></a><br>
   <a href="https://archive.org/download/cosmicconsciousn01buck/cosmicconsciousn01buck.pdf">Original book (PDF)</a> ·
   <a href="https://github.com/djstout/cosmic-consciousness/releases">All releases</a>
 </p>
@@ -27,7 +27,7 @@ rebuilds it from a scan of the 1905 printing, so you can read it comfortably on 
 
 ## Downloads
 
-### The Reader's Edition
+### The Anamnesis Edition
 
 | File | Description |
 |---|---|

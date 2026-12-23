@@ -1,4 +1,4 @@
-# Plan: Cosmic Consciousness — Reader's Edition
+# Plan: Cosmic Consciousness — Anamnesis Edition
 
 Folder: `~/Projects/Readers Editions/Bucke - Cosmic Consciousness (1905)`. Modelled on Tertium Organum (also an
 Internet Archive scan with hOCR).
