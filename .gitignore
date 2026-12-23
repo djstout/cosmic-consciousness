@@ -2,7 +2,7 @@
 __pycache__/
 *.pyc
 build/*.tmp.epub
-build/ocr-pack/
+build/ocr-pack*/
 
 # Full-resolution page images of the 1905 scan (over GitHub's file limit), from the Internet Archive item
 # cosmicconsciousn01buck (cosmicconsciousn01buck_jp2.zip). Used only for close-up crops.
