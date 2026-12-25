@@ -13,8 +13,9 @@ original/pages/
 # cosmicconsciousn0000buck_r0n1. Its OCR text is kept; the scan is not.
 original/*1923, 4th ed.) - scan.pdf
 
-# The typeset PDF, rebuilt from the EPUB
+# The typeset PDF and the Kindle MOBI, rebuilt from the EPUB
 build/*.pdf
+build/*.mobi
 
 # Scan crops handed to Antigravity as cover references
 build/cover-ref/

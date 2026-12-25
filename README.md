@@ -12,7 +12,8 @@
 
 <p align="center">
   <a href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.epub"><b>Anamnesis Edition EPUB</b></a> ·
-  <a href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf"><b>Anamnesis Edition PDF</b></a><br>
+  <a href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf"><b>Anamnesis Edition PDF</b></a> ·
+  <a href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.mobi"><b>Kindle MOBI</b></a><br>
   <a href="https://archive.org/download/cosmicconsciousn01buck/cosmicconsciousn01buck.pdf">Original book (PDF)</a> ·
   <a href="https://github.com/djstout/cosmic-consciousness/releases">All releases</a>
 </p>
@@ -33,6 +34,7 @@ rebuilds it from a scan of the 1905 printing, so you can read it comfortably on 
 |---|---|
 | [**EPUB**](https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: footnotes pop up, and every reference to the List of Works is a link. |
 | [**PDF**](https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf) | For a computer, or for printing: 476 pages at 6 × 9 inches, with every link working. |
+| [**MOBI**](https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB, with the same links and notes. |
 
 ### The original book
 
